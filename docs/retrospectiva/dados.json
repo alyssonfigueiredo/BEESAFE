@@ -1,1 +1,4 @@
-{"avaliacoes":"00","bairros":"00","medalhas":"00","eixo":"Afeto","categoria":"Bar","nivel":"Do Babado","mes":"Mês mais colorido: outubro"}
+{"irise":11,"forma":"o","avaliacoes":47,"comentarios":12,"bairros":18,"cidades":3,"nota_media":4.2,"eixo":"Afeto",
+ "categorias":["bar","restaurante","cafe"],
+ "top_bairros":[{"bairro":"Centro","cidade":"Curitiba","n":9},{"bairro":"Mercês","cidade":"Curitiba","n":6},{"bairro":"Batel","cidade":"Curitiba","n":5},{"bairro":"Rebouças","cidade":"Curitiba","n":4},{"bairro":"São Francisco","cidade":"Curitiba","n":3}],
+ "mes":"outubro","periodo":"Noite","desde":"setembro de 2026","medalhas":21,"dias":64,"reacoes":30,"gomos":14}
