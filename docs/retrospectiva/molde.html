@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Retrospectiva Irisa 2026</title>
+<style>
+BASE_CSS
+.sl.story{padding:0}
+.wrap{position:absolute;inset:0;padding:230px 72px 0;display:flex;flex-direction:column;gap:34px}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.hero .big{font-size:124px}
+.av{flex:none;width:340px;height:340px;border-radius:50%;padding:12px;background:conic-gradient(from 200deg,var(--coral),var(--orange),var(--yellow),var(--turq),var(--blue),var(--lilac),var(--coral))}
+.av div{width:100%;height:100%;border-radius:50%;overflow:hidden;background:#1E2340;display:flex;justify-content:center}
+.av img{width:118%;margin-top:6px;align-self:flex-start}
+.mega{display:flex;align-items:flex-end;gap:28px;margin-top:6px}
+.mega b{font-family:var(--display);font-weight:700;font-size:300px;line-height:.9}
+.mega span{font-family:var(--display);text-transform:uppercase;font-size:64px;line-height:1.14;padding-bottom:22px}
+.mega span i{font-style:normal;font-weight:400;display:block;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.t{border-radius:var(--r-lg);padding:28px 30px 30px;color:#141829;display:flex;flex-direction:column;gap:6px;min-height:200px;justify-content:flex-end}
+.t small{font-family:var(--body);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:24px;opacity:.8}
+.t b{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:84px;line-height:1.05}
+.t b.s{font-size:58px;line-height:1.15}
+.t:nth-child(1){background:var(--coral);transform:rotate(-1.5deg)}
+.t:nth-child(2){background:var(--yellow);transform:rotate(1.2deg)}
+.t:nth-child(3){background:var(--turq);transform:rotate(1deg)}
+.t:nth-child(4){background:var(--lilac);transform:rotate(-1.2deg)}
+.lvl{display:flex;align-items:center;gap:22px;padding:24px 30px;border-radius:var(--r-lg);background:rgba(255,255,255,.08);box-shadow:var(--glass-inset)}
+.lvl small{display:block;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:24px;color:var(--dim)}
+.lvl b{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:56px;line-height:1.15}
+.lvl .n{margin-left:auto;font-family:var(--body);font-weight:600;font-size:30px;color:var(--muted)}
+.tag2{position:absolute;bottom:200px;left:0;right:0;text-align:center;font-size:30px;color:var(--muted)}
+</style></head><body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>RADAR</defs></svg>
+<section class="sl story night">
+  <div class="bg"></div>
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--turqInk)">Retrospectiva Irisa · 2026</div>
+    <div class="hero">
+      <p class="big"><span class="lt">Meu ano</span><br><span class="rainbow">em cor.</span></p>
+      <div class="av"><div><img src="leo.webp" alt=""></div></div>
+    </div>
+    <div class="mega"><b class="rainbow" id="avaliacoes"></b><span><i>lugares</i>irisados</span></div>
+    <div class="tiles">
+      <div class="t"><small>Bairros por onde passei</small><b id="bairros"></b></div>
+      <div class="t"><small>Conquistas</small><b id="medalhas"></b></div>
+      <div class="t"><small>Onde mais dei cor</small><b class="s" id="eixo"></b></div>
+      <div class="t"><small>Meu rolê do ano</small><b class="s" id="categoria"></b></div>
+    </div>
+    <div class="lvl"><div><small>Nível</small><b id="nivel"></b></div><span class="n" id="mes"></span></div>
+  </div>
+  <div class="tag2">O mapa dos lugares onde a gente é bem-vinde</div>
+  <div class="brand"><svg class="mark" viewBox="0 0 100 100"><use href="#radarmin"></use></svg><span>Iris<b>a</b></span></div>
+</section>
+<script>
+const D = DADOS;
+for (const k of ["avaliacoes","bairros","medalhas","eixo","categoria","nivel","mes"]) document.getElementById(k).textContent = D[k];
+</script>
+</body></html>
