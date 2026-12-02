@@ -1522,5 +1522,18 @@
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-confra.jpg",
   "nota": "Criado em 02/12 (plano de dezembro). Reels de reconhecimento com o clipe da cadeira vazia (Gemini, gerado pelo Leandro em 02/12). Análise: reels emocional com época foi o formato que mais gerou envio na conta; pede envio por DM. Esperando o ok dele. Aprovado no chat pelo Leandro em 02/12 (publicar 03/12 às 18h)."
+ },
+ {
+  "id": "reels-qual-irise",
+  "quando": "2026-12-05T18:00:00-03:00",
+  "tipo": "REELS",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-qual-irise.mp4"
+  ],
+  "legenda": "Qual irise é você? 🌈\n\nKai sabe a playlist de cada balada. Léo avisa antes: \"lá é furado\". Ali escuta tudo e não julga nada. Bento chega e já conhece metade do bar. Dante acompanha até a porta sem drama. Rafa sabe a nota de cada bairro. Yara vive achando lugar novo. Dandara cobra água e pergunta se você chegou bem.\n\nNa Irisa, o irise que você escolhe anda com você: missão do dia, lugar de verdade do mapa, aviso quando falta pouco pra uma conquista.\n\nComenta o seu. E marca quem é o Bento da sua turma.\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #QualVoceE",
+  "primeiro_comentario": "appirisa.com.br",
+  "aprovado": false,
+  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-qual-irise.jpg",
+  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). Teste de personalidade com os 8 irises: frase-gatilho em segunda pessoa, depois o personagem. Análise: formato de 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Esperando o ok dele."
  }
 ]
