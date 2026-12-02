@@ -1460,7 +1460,7 @@
   "legenda": "Indetectável = intransmissível.\n\nPessoa que vive com HIV, em tratamento e com carga viral indetectável, não transmite o vírus pelo sexo. Isso é consenso científico, reconhecido pelo Ministério da Saúde e pela UNAIDS.\n\nNo SUS, de graça:\n• teste de HIV, sem pedido médico\n• PrEP, pra prevenir antes\n• PEP, em até 72 h depois de uma exposição de risco\n• tratamento\n\nE discriminar alguém por viver com HIV é crime (Lei 12.984/2014).\n\nTodo mundo precisa saber. Compartilha.\n\nOnde testar e onde pegar PrEP ou PEP? Tá na aba Apoio da Irisa.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #DezembroVermelho",
   "primeiro_comentario": "",
   "aprovado": false,
-  "publicado": false,
+  "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\").",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
   "tentativas": 2
@@ -1476,7 +1476,7 @@
   ],
   "legenda": "",
   "primeiro_comentario": "",
-  "publicado": false,
+  "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo.",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
   "tentativas": 2
@@ -1492,7 +1492,7 @@
   ],
   "legenda": "",
   "primeiro_comentario": "",
-  "publicado": false,
+  "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz.",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
   "tentativas": 2
