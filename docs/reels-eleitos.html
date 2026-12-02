@@ -71,6 +71,8 @@ body{display:flex;align-items:center;justify-content:center;height:100vh;font-fa
 #dots{position:absolute;inset:0}
 #dots i{position:absolute;left:-29px;top:-29px;width:58px;height:58px;border-radius:50%;opacity:0;box-shadow:0 6px 14px rgba(20,24,41,.14)}
 .scene.up{padding-bottom:960px}
+#clip{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;opacity:0}
+#shade{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(20,24,41,.55) 0%,rgba(20,24,41,.25) 45%,rgba(20,24,41,.6) 100%)}
 </style>
 </head>
 <body><div id="stage">
@@ -83,6 +85,7 @@ body{display:flex;align-items:center;justify-content:center;height:100vh;font-fa
     <path d="M40 1090 L250 1010" stroke-width="18"/><path d="M700 1420 L1040 1100" stroke-width="18"/>
   </svg>
   <div id="dots"></div>
+  <video id="clip" src="clipes/maos-soltam.mp4" muted playsinline preload="auto"></video><div id="shade"></div>
   <div class="scene up" id="s0">
     <div class="small c" id="e0">Eleições · 2022</div>
     <div class="slam c" id="n0" style="font-size:330px;margin-top:10px">18</div>
@@ -96,9 +99,9 @@ body{display:flex;align-items:center;justify-content:center;height:100vh;font-fa
   <div class="scene up" id="s2">
     <h1 class="disp c" id="h2" style="font-size:150px"><span class="w" style="font-weight:300">A gente</span><br><span class="w rainbow">chegou lá.</span></h1>
   </div>
-  <div class="scene up" id="s3">
-    <h1 class="disp c" id="h3" style="font-size:150px"><span class="w" style="font-weight:300">E na</span><br><span class="w" style="color:var(--coralInk)">calçada?</span></h1>
-    <p class="body c" id="b3" style="margin-top:50px">Já dá pra andar de mão dada até a esquina?</p>
+  <div class="scene" id="s3" style="padding-bottom:540px;z-index:2">
+    <h1 class="disp c" id="h3" style="font-size:150px"><span class="w" style="font-weight:300;color:#fff">E na</span><br><span class="w" style="color:#FF8D89">calçada?</span></h1>
+    <p class="body c" id="b3" style="margin-top:50px;color:#fff">Já dá pra andar de mão dada até a esquina?</p>
   </div>
   <div class="scene up" id="s4">
     <h1 class="disp c" id="h4" style="font-size:112px"><span class="w" style="font-weight:300">Lei se faz lá.</span><br><span class="w rainbow">Mapa se faz aqui.</span></h1>
@@ -127,7 +130,7 @@ const confetti=(box,start)=>{let s=11;const r=()=>(s=s*17387%2147483647)/2147483
   const dx=(r()-.5)*1300,dy=-(300+r()*600),rot=(r()-.5)*900,d=2200+r()*1200;
   A(c,[{opacity:0,transform:"translate(0,0) rotate(0)"},{opacity:1,transform:"translate("+dx*.5+"px,"+dy+"px) rotate("+rot/2+"deg)",offset:.35},{opacity:0,transform:"translate("+dx+"px,"+(dy+1500)+"px) rotate("+rot+"deg)"}],start+r()*400,d,"cubic-bezier(.2,.7,.3,1)")}};
 [$("#col")].forEach(el=>A(el,[{filter:"grayscale(1)"},{filter:"grayscale(1)",offset:0.86},{filter:"grayscale(0)"}],0,4600,"linear",{composite:"add"}));
-const TOTAL=19000;
+const TOTAL=23500;
 A($("#brand"),[{opacity:0},{opacity:1}],300,500,"linear");
 scene("#s0",0,3800);
 A($("#e0"),IN_BLUR,100,500);A($("#n0"),SLAM,250,450,"cubic-bezier(.2,.9,.3,1)");A($("#b0"),IN_BLUR,900,600);
@@ -135,23 +138,25 @@ scene("#s1",3800,8000);
 A($("#e1"),IN_BLUR,3900,500);words("#h1",4000,160,600);A($("#b1"),IN_BLUR,5200,700);
 scene("#s2",8000,11000);
 words("#h2",8150,500,700);
-scene("#s3",11000,14500);
-words("#h3",11150,500,700);A($("#b3"),IN_BLUR,12300,700);
-scene("#s4",14500,TOTAL+1000);
-words("#h4",14650,700,800);A($("#b4"),IN_BLUR,16000,700);A($("#f4"),IN_BLUR,16700,700);
+scene("#s3",11000,17500,600);
+A($("#clip"),[{opacity:0},{opacity:1},{opacity:1,offset:.9},{opacity:0}],11000,6500,"linear");A($("#shade"),[{opacity:0},{opacity:1},{opacity:1,offset:.9},{opacity:0}],11000,6500,"linear");
+A($("#brand"),[{color:"#141829"},{color:"#fff"},{color:"#fff",offset:.9},{color:"#141829"}],11000,6500,"linear");
+words("#h3",11600,1700,700);A($("#b3"),IN_BLUR,14400,700);
+scene("#s4",17500,TOTAL+1000);
+words("#h4",17700,700,800);A($("#b4"),IN_BLUR,19300,700);A($("#f4"),IN_BLUR,20100,700);
 // pontos: cada eleito é um ponto; depois os mesmos pontos viram pinos no mapa da rua
-(function(){const T=19000,cs=["#FF6964","#FFA353","#FFD066","#49DCC0","#59A7FF","#A889FF"],box=$("#dots");
+(function(){const T=23500,cs=["#FF6964","#FFA353","#FFD066","#49DCC0","#59A7FF","#A889FF"],box=$("#dots");
  let sd=7;const r=()=>(sd=sd*16807%2147483647)/2147483647;const mp=[];
  while(mp.length<32){const x=120+r()*840,y=900+r()*450;if(mp.every(q=>Math.hypot(q[0]-x,q[1]-y)>72))mp.push([x,y])}
  for(let i=0;i<32;i++){const d=document.createElement("i");d.style.background=cs[i%6];box.appendChild(d);
   const gx=190+(i%8)*100,gy=980+Math.floor(i/8)*100,[mx,my]=mp[i];
   const g=(sc)=>"translate("+gx+"px,"+gy+"px) scale("+sc+")",m=(sc)=>"translate("+mx+"px,"+my+"px) scale("+sc+")";
-  const tin=i<18?400+i*120:4300+(i-18)*130,tp=8300+(i%8)*90+Math.floor(i/8)*60,tl=14900+((i*13)%32)*95;
-  const kf=[[0,0,g(.2),0],[tin,0,g(.2),0],[tin+350,1,g(1),0],[tp,1,g(1),0],[tp+250,1,g(1.3),0],[tp+500,1,g(1),0],[11000,1,g(1),0],[12100,1,m(.72),1],[tl,1,m(.72),1],[tl+300,1,m(1.2),0],[tl+550,1,m(1),0],[T,1,m(1),0]]
+  const tin=i<18?400+i*120:4300+(i-18)*130,tp=8300+(i%8)*90+Math.floor(i/8)*60,tl=18300+((i*13)%32)*95;
+  const kf=[[0,0,g(.2),0],[tin,0,g(.2),0],[tin+350,1,g(1),0],[tp,1,g(1),0],[tp+250,1,g(1.3),0],[tp+500,1,g(1),0],[10500,1,g(1),0],[11000,0,g(1),1],[17400,0,m(.72),1],[17900,1,m(.72),1],[tl,1,m(.72),1],[tl+300,1,m(1.2),0],[tl+550,1,m(1),0],[T,1,m(1),0]]
    .map(([t,o,tr,gs])=>({offset:t/T,opacity:o,transform:tr,filter:"grayscale("+gs+")",easing:"cubic-bezier(.3,1.2,.4,1)"}));
   d.animate(kf,{duration:T*K,fill:"both"})}
- A($("#roads"),[{opacity:0},{opacity:1}],11000,1100,"linear")})();
-window.__setT=function(t){document.getAnimations().forEach(a=>{a.pause();a.currentTime=t});ticks.forEach(f=>f(t))};
+ A($("#roads"),[{opacity:0},{opacity:1}],17500,800,"linear")})();
+window.__setT=function(t){document.getAnimations().forEach(a=>{a.pause();a.currentTime=t});ticks.forEach(f=>f(t));const v=$("#clip"),ct=Math.max(0,Math.min(9.9,(t/K-11000)/1000+1.8));if(Math.abs(v.currentTime-ct)>0.01){return new Promise(r=>{v.onseeked=()=>r();v.currentTime=ct})}};
 window.__TOTAL=TOTAL*K;
 const fit=()=>{const k=Math.min(innerWidth/1080,innerHeight/1920);$("#stage").style.transform="scale("+k+")"};
 if(Q.has("capture")){document.documentElement.classList.add("capture");window.__setT(0)}
