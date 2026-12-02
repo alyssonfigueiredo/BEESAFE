@@ -9,8 +9,9 @@ Então o único jeito de tirar a transcrição manual mantendo o artefato é uma
 
 Mandar esta mensagem numa sessão do Claude Code no repositório BEESAFE:
 
-> Cria uma tarefa agendada a cada hora (minuto 20), sessão nova a cada disparo, com o prompt
-> do arquivo docs/legendas/SINCRONIZAR-ARTEFATO.md, seção "Prompt da tarefa", copiado inteiro.
+> Cria uma tarefa agendada a cada hora (minuto 20), sessão nova a cada disparo, com notificação push
+> ligada, com o prompt do arquivo docs/legendas/SINCRONIZAR-ARTEFATO.md, seção "Prompt da tarefa",
+> copiado inteiro.
 
 ## Prompt da tarefa
 
@@ -28,7 +29,13 @@ Instagram". Faça, nesta ordem, sem perguntar nada:
      primeiro comentário e nota atrás de dia da semana, data, "hoje", "amanhã", "essa semana"**; se citar,
      não puxe e anote no relatório.
    - `arquivado: true` → `arquivado: true` na fila (nunca apague a peça).
-   - Nunca passe `aprovado` de true para false por aqui.
+   - **Desfazer vale e tem que ser possível** (pedido do Leandro, 02/12/2026): `aprovado: false` com a
+     fila em `true`, ou `arquivado: false` com a fila em `true` ("Reaproveitar"), é uma decisão de
+     desfazer. Aplique na fila, desde que o `ts` do documento seja mais novo que a marca "Painel (" /
+     "aprovado no chat" da `nota`, e que a peça ainda não tenha `publicado: true` (publicada não
+     se desfaz; anote). Toda ação desfeita entra no relatório em linha própria começando com
+     **DESFEITO:** peça, o que era e o que ficou, e vai também na `nota` da peça como
+     "Artefato (data): desfez aprovação." — assim quem olhar depois sabe que não foi erro.
 4. `publicados/<id>` → `publicado: true` na fila, se ainda não estiver.
 5. `pedidos` com `resolvido == false` → espelhe em `docs/legendas/pedidos.json` (mesmo formato do que já está lá).
 6. Mudou `fila.json` ou `pedidos.json`: commit "Artefato → fila: <resumo>" e push na branch
@@ -43,5 +50,6 @@ Instagram". Faça, nesta ordem, sem perguntar nada:
 8. Termine com um relatório de até 5 linhas: o que mudou na fila, o que ficou pendente (STORY aprovada,
    publicar-agora com data citada) e se republicou. Sem mudança, uma linha: "nada a sincronizar".
 
-Nunca crie pull request, nunca mexa em `aprovado` de peça que o painel decidiu, e nunca publique
-nada no Instagram: isso é do robô "Publicar Instagram".
+Nunca crie pull request, nunca sobrescreva decisão mais recente do painel, e nunca publique nada no
+Instagram: isso é do robô "Publicar Instagram". Se o relatório tiver qualquer linha **DESFEITO:**, ele
+precisa chegar ao Alysson (notificação da tarefa ligada), para ele conferir que foi de propósito.
