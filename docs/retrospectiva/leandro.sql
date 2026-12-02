@@ -33,6 +33,11 @@ select jsonb_build_object(
                    group by 1 order by count(*) desc limit 1),
   'desde',      to_char((select created_at from eu) at time zone 'America/Sao_Paulo', 'TMMonth "de" YYYY'),
   'lugares_cadastrados', (select count(*) from places where created_by = (select id from eu) and created_at >= '2026-01-01'),
+  'por_mes',    (select jsonb_agg(coalesce((select count(*) from r where extract(month from created_at) = m), 0) order by m)
+                   from generate_series(1, 12) m),
+  'eixos',      jsonb_build_object('Atendimento', round((select avg(welcome) from r), 1), 'Afeto', round((select avg(affection) from r), 1),
+                   'Banheiro', round((select avg(restroom) from r), 1), 'Clientela', round((select avg(crowd) from r), 1)),
+  'medalhas_ids', (select jsonb_agg(medal_id order by unlocked_at desc) from user_medals where user_id = (select id from eu)),
   'medalhas',   (select count(*) from user_medals where user_id = (select id from eu)),
   'dias',       (select count(*) from user_days where user_id = (select id from eu) and day >= '2026-01-01'),
   'reacoes',    (select count(*) from support_reactions sr join support_messages m on m.id = sr.message_id

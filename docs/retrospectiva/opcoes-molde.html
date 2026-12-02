@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Retrospectiva Irisa · opções</title>
+<style>
+BASE_CSS
+.sl.story{padding:0;overflow:hidden;background:#F7F6F3}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.18;mix-blend-mode:multiply;z-index:50;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.blob{position:absolute;border-radius:50%;filter:blur(70px)}
+.ab{position:absolute}
+.G{font-family:var(--body);font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+.cap{font-family:var(--body);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:22px;color:var(--dim)}
+.sl.story .brand{z-index:40}
+/* ===== A · bento ===== */
+.bento{position:absolute;top:210px;left:48px;right:48px;bottom:220px;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:1fr;gap:18px;z-index:2}
+.c{text-align:left;position:relative;border-radius:34px;background:rgba(255,255,255,.72);box-shadow:0 1px 2px rgba(20,24,41,.05),0 14px 34px rgba(20,24,41,.08),inset 0 1px 0 #fff;padding:26px;overflow:hidden;display:flex;flex-direction:column}
+.c.dk{background:#141829;color:#fff}.c.dk .cap{color:#8E96AE}
+.bars{display:flex;align-items:flex-end;gap:7px;height:110px;margin-top:auto}
+.bars i{flex:1;border-radius:6px 6px 3px 3px;background:#E6ECF3}
+.bars i.on{background:linear-gradient(180deg,var(--coral),var(--orange))}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;background:#fff;font-family:var(--body);font-weight:600;font-size:26px;color:var(--ink);box-shadow:0 6px 16px rgba(20,24,41,.10)}
+/* ===== B · colagem ===== */
+.mq{position:absolute;left:-100px;right:-100px;height:96px;display:flex;align-items:center;white-space:nowrap;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:50px;letter-spacing:.04em;color:#fff;z-index:6;box-shadow:0 10px 26px rgba(20,24,41,.18)}
+.stk{position:absolute;z-index:8;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 14px 30px rgba(20,24,41,.2);color:#141829}
+.stk b{font-family:var(--body);font-weight:700;letter-spacing:-.05em;line-height:.9}
+.stk span{font-family:var(--body);font-weight:600;font-size:22px;text-transform:uppercase;letter-spacing:.08em;margin-top:6px}
+.tape{position:absolute;width:150px;height:44px;background:rgba(255,255,255,.6);box-shadow:0 2px 6px rgba(0,0,0,.08);z-index:9}
+.card{position:absolute;background:#fff;border-radius:22px;box-shadow:0 18px 40px rgba(20,24,41,.16);padding:26px 30px;z-index:7}
+/* ===== C · recibo ===== */
+.rc{position:absolute;left:110px;right:110px;top:300px;background:#fff;border-radius:22px 22px 0 0;padding:44px 50px 40px;z-index:5;box-shadow:0 30px 60px rgba(20,24,41,.18);font-family:"Space Mono",ui-monospace,monospace;color:#141829}
+.rc::after{content:"";position:absolute;left:0;right:0;bottom:-28px;height:28px;background:radial-gradient(circle at 18px 0,#fff 18px,transparent 19px) 0 0/36px 28px repeat-x}
+.rc .ln{display:flex;gap:10px;font-size:28px;line-height:1.75}
+.rc .ln span:nth-child(2){flex:1;border-bottom:3px dotted #C9CED9;margin-bottom:14px}
+.rc hr{border:0;border-top:3px dashed #C9CED9;margin:18px 0}
+.bc{height:90px;margin-top:18px;background:repeating-linear-gradient(90deg,#141829 0 3px,transparent 3px 7px,#141829 7px 8px,transparent 8px 12px,#141829 12px 17px,transparent 17px 20px)}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head><body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>RADAR</defs></svg>
+
+<!-- ================= A · BENTO ================= -->
+<section class="sl story" id="A">
+  <div class="blob" style="width:700px;height:700px;left:-260px;top:-200px;background:var(--turq);opacity:.35"></div>
+  <div class="blob" style="width:700px;height:700px;right:-280px;top:500px;background:var(--lilac);opacity:.32"></div>
+  <div class="blob" style="width:700px;height:600px;left:-200px;bottom:-200px;background:var(--coral);opacity:.25"></div>
+  <div class="ab" style="top:120px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:3">
+    <div class="cap" style="color:var(--ink)">Retrospectiva Irisa</div>
+    <div class="G" style="font-size:44px;background:var(--rb);-webkit-background-clip:text;color:transparent">2026</div>
+  </div>
+  <div class="bento">
+    <!-- irise -->
+    <div class="c" style="grid-column:span 4;grid-row:span 3;background:linear-gradient(160deg,#FFF 0%,#EEF4FF 100%)">
+      <div class="cap">Meu ano em cor</div>
+      <div class="G" style="font-size:78px;margin-top:14px;position:relative;z-index:2">Close<br>Certo</div>
+      <div class="chip" style="margin-top:18px;align-self:flex-start"><img src="img/nivel-3.png" style="width:44px">Nível <b id="A_nv"></b> de 8</div>
+      <img src="img/irise-11-0.webp" style="position:absolute;right:-30px;bottom:-230px;height:640px">
+    </div>
+    <div class="c dk" style="grid-column:span 2;grid-row:span 3;justify-content:space-between">
+      <div class="cap">Lugares irisados</div>
+      <div class="G" style="font-size:150px;color:#fff" id="A_av"></div>
+      <div><div class="bars" id="A_bars"></div><div class="cap" style="margin-top:10px;font-size:18px">jan → dez</div></div>
+    </div>
+    <!-- donut -->
+    <div class="c" style="grid-column:span 3;grid-row:span 3;align-items:center;justify-content:center">
+      <div class="cap" style="align-self:flex-start">Onde mais dei cor</div>
+      <div style="position:relative;width:250px;height:250px;margin-top:14px">
+        <svg viewBox="0 0 42 42" style="width:100%;height:100%;transform:rotate(-90deg)" id="A_donut"></svg>
+        <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="G" style="font-size:46px" id="A_ei"></div><div class="cap" style="font-size:18px" id="A_eiv"></div></div>
+      </div>
+    </div>
+    <!-- bairros -->
+    <div class="c" style="grid-column:span 3;grid-row:span 3;background:linear-gradient(150deg,#FFD066,#FFA353)">
+      <div class="cap" style="color:#7a4a00">Top bairros</div>
+      <div id="A_tb" style="margin-top:14px;display:flex;flex-direction:column;gap:12px"></div>
+    </div>
+    <!-- medalhas -->
+    <div class="c" style="grid-column:span 4;grid-row:span 2">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><div class="cap">Conquistas</div><div class="G" style="font-size:56px" id="A_me"></div></div>
+      <div id="A_meds" style="display:flex;gap:6px;margin-top:auto;justify-content:space-between"></div>
+    </div>
+    <div class="c" style="grid-column:span 2;grid-row:span 2;background:linear-gradient(160deg,#6FE7D0,#49DCC0);justify-content:space-between">
+      <div class="cap" style="color:#0a5a4f">Costumo irisar</div>
+      <div class="G" style="font-size:66px" id="A_pe"></div>
+    </div>
+    <div class="c" style="grid-column:span 2;grid-row:span 2;justify-content:space-between">
+      <div class="cap">Dias no app</div><div class="G" style="font-size:96px;color:var(--lilacInk)" id="A_di"></div>
+    </div>
+    <div class="c" style="grid-column:span 2;grid-row:span 2;justify-content:space-between">
+      <div class="cap">Cidades</div><div class="G" style="font-size:96px;color:var(--coralInk)" id="A_ci"></div>
+    </div>
+    <div class="c dk" style="grid-column:span 2;grid-row:span 2;justify-content:space-between">
+      <div class="cap">Mês mais colorido</div><div class="G" style="font-size:58px;color:#FFDE95" id="A_mes"></div>
+    </div>
+  </div>
+  <div class="brand"><svg class="mark" viewBox="0 0 100 100"><use href="#radarmin"></use></svg><span>Iris<b>a</b></span></div>
+  <div class="grain"></div>
+</section>
+
+<!-- ================= B · COLAGEM ================= -->
+<section class="sl story" id="B" style="background:#FAF9F6">
+  <div class="blob" style="width:800px;height:800px;left:140px;top:560px;background:conic-gradient(var(--coral),var(--orange),var(--yellow),var(--turq),var(--blue),var(--lilac),var(--coral));opacity:.55"></div>
+  <div class="ab G" style="top:190px;left:40px;font-size:330px;color:transparent;-webkit-text-stroke:4px #141829;letter-spacing:-.06em;z-index:1;opacity:.9">2026</div>
+  <div class="ab" style="top:600px;left:60px;z-index:3"><div class="cap" style="color:var(--coralInk)">Retrospectiva Irisa</div>
+    <div class="G" style="font-size:118px;margin-top:10px">Meu ano<br><span style="background:var(--rb);-webkit-background-clip:text;color:transparent;padding:0 .02em .1em">em cor.</span></div></div>
+  <img src="img/irise-11-0.webp" class="ab" style="z-index:5;height:1080px;right:20px;top:640px">
+  <div class="mq" style="top:1330px;transform:rotate(-6deg);background:var(--ink)" id="mq1"></div>
+  <div class="mq" style="top:1440px;transform:rotate(4deg);background:var(--coral);color:#141829;z-index:5" id="mq2"></div>
+  <div class="stk" style="width:290px;height:290px;left:70px;top:960px;background:var(--yellow);transform:rotate(-10deg)"><b style="font-size:120px" id="B_av"></b><span>lugares<br>irisados</span></div>
+  <div class="stk" style="width:210px;height:210px;left:370px;top:1120px;background:var(--turq);transform:rotate(8deg)"><b style="font-size:84px" id="B_ba"></b><span>bairros</span></div>
+  <div class="card" style="left:60px;top:1590px;transform:rotate(-3deg);width:430px"><div class="tape" style="left:140px;top:-22px;transform:rotate(-4deg)"></div>
+    <div class="cap">Onde mais dei cor</div><div class="G" style="font-size:72px;margin-top:8px;color:var(--orangeInk)" id="B_ei"></div></div>
+  <div class="card" style="right:50px;top:490px;transform:rotate(5deg);padding:20px 24px"><div class="tape" style="left:60px;top:-22px;transform:rotate(6deg)"></div>
+    <div class="cap">Nível</div><div style="display:flex;align-items:center;gap:12px;margin-top:6px"><img src="img/nivel-3.png" style="width:80px"><div class="G" style="font-size:46px">Close<br>Certo</div></div></div>
+  <div id="B_meds" style="position:absolute;inset:0;z-index:10;pointer-events:none"></div>
+  <svg class="ab" style="left:560px;top:1050px;z-index:9" width="180" height="120" viewBox="0 0 180 120" fill="none" stroke="#141829" stroke-width="5" stroke-linecap="round"><path d="M10 100 C 60 20, 120 10, 160 40"/><path d="M140 22 L162 41 L136 52"/></svg>
+  <svg class="ab" style="left:60px;top:430px;z-index:9" width="90" height="90" viewBox="0 0 24 24"><path d="M12 1l2.6 8.4H23l-6.8 5 2.6 8.4L12 17.8 5.2 22.8l2.6-8.4L1 9.4h8.4z" fill="#FF6964"/></svg>
+  <svg class="ab" style="left:900px;top:1720px;z-index:9" width="70" height="70" viewBox="0 0 24 24"><path d="M12 1l2.6 8.4H23l-6.8 5 2.6 8.4L12 17.8 5.2 22.8l2.6-8.4L1 9.4h8.4z" fill="#A889FF"/></svg>
+  <div class="brand" style="bottom:70px"><svg class="mark" viewBox="0 0 100 100"><use href="#radarmin"></use></svg><span>Iris<b>a</b></span></div>
+  <div class="grain"></div>
+</section>
+
+<!-- ================= C · RECIBO ================= -->
+<section class="sl story" id="C" style="background:#141829">
+  <div class="blob" style="width:900px;height:900px;left:-350px;top:-250px;background:var(--turq);opacity:.55"></div>
+  <div class="blob" style="width:900px;height:900px;right:-400px;top:700px;background:var(--lilac);opacity:.6"></div>
+  <div class="blob" style="width:800px;height:700px;left:-200px;bottom:-350px;background:var(--coral);opacity:.55"></div>
+  <div class="ab" style="top:170px;left:0;right:0;text-align:center;z-index:5"><div class="cap" style="color:#fff">Retrospectiva Irisa · 2026</div></div>
+  <div class="rc">
+    <div style="text-align:center"><div style="font-family:var(--wordmark);letter-spacing:.3em;font-size:44px;font-weight:600">IRIS<span style="color:var(--amber)">A</span></div>
+    <div style="font-size:22px;color:#7C8296;margin-top:6px">RECIBO DO ANO · 01/01 – 31/12/2026</div></div>
+    <hr>
+    <div id="C_ln"></div>
+    <hr>
+    <div style="font-size:22px;color:#7C8296">TOP BAIRROS</div>
+    <div id="C_tb"></div>
+    <hr>
+    <div class="ln" style="font-size:38px;font-weight:700"><span>TOTAL</span><span style="border:0"></span><span id="C_tot"></span></div>
+    <div class="ln" style="font-size:26px"><span>Nível</span><span></span><span id="C_nv"></span></div>
+    <div class="bc"></div>
+    <div style="text-align:center;font-size:20px;color:#7C8296;margin-top:10px">OBRIGADE POR DAR COR AO MAPA</div>
+  </div>
+  <div id="C_meds" style="position:absolute;inset:0;z-index:10;pointer-events:none"></div>
+  <div class="brand" style="color:#fff"><svg class="mark" viewBox="0 0 100 100"><use href="#radarmin"></use></svg><span>Iris<b>a</b></span></div>
+  <div class="grain" style="mix-blend-mode:overlay;opacity:.35"></div>
+</section>
+
+<script>
+const D = DADOS, $ = (i) => document.getElementById(i), cap = (s) => s ? s[0].toUpperCase() + s.slice(1) : "";
+const tb = D.top_bairros ?? [], meds = D.medalhas_ids ?? [], mes = D.por_mes ?? [];
+const EI = D.eixos ?? {}, EIC = {Atendimento:"#FF6964",Afeto:"#FFA353",Banheiro:"#FFD066",Clientela:"#49DCC0"};
+// A
+$("A_av").textContent = D.avaliacoes; $("A_nv").textContent = 4; $("A_me").textContent = D.medalhas;
+$("A_pe").textContent = D.periodo; $("A_di").textContent = D.dias; $("A_ci").textContent = D.cidades; $("A_mes").textContent = cap(D.mes);
+const mx = Math.max(1, ...mes); $("A_bars").innerHTML = mes.map(v => `<i class="${v === mx ? "on" : ""}" style="height:${Math.max(6, v / mx * 100)}%;${v && v !== mx ? "background:#59A7FF" : ""}"></i>`).join("");
+let off = 0; const tot = Object.values(EI).reduce((a, b) => a + b, 0) || 1;
+$("A_donut").innerHTML = Object.entries(EI).map(([k, v]) => { const p = v / tot * 100, s = `<circle r="15.9" cx="21" cy="21" fill="none" stroke="${EIC[k]}" stroke-width="6" stroke-dasharray="${p - 1.2} ${100 - p + 1.2}" stroke-dashoffset="${-off}" stroke-linecap="round"/>`; off += p; return s; }).join("");
+$("A_ei").textContent = D.eixo; $("A_eiv").textContent = `média ${EI[D.eixo]?.toFixed(1)}`;
+$("A_tb").innerHTML = tb.slice(0, 4).map((b, i) => `<div style="display:flex;align-items:baseline;gap:14px"><span class="G" style="font-size:30px;color:#7a4a00">${i + 1}</span><span class="G" style="font-size:44px">${b.bairro}</span></div>`).join("");
+$("A_meds").innerHTML = meds.slice(0, 5).map(m => `<img src="img/${m}.png" style="width:118px;height:118px;object-fit:contain">`).join("");
+// B
+$("B_av").textContent = D.avaliacoes; $("B_ba").textContent = D.bairros; $("B_ei").textContent = D.eixo;
+const W1 = ` ${D.periodo} ✦ ${tb[0]?.bairro} ✦ ${cap(D.mes)} ✦ ${D.dias} dias ✦ ${D.medalhas} conquistas ✦`.repeat(3);
+$("mq1").textContent = W1; $("mq2").textContent = ` Bem-vinde ✦ Quanta cor tem esse lugar? ✦`.repeat(4);
+const MB = [[560, 840, -12, 150], [560, 1620, 10, 150], [40, 1780, -8, 120]];
+$("B_meds").innerHTML = meds.slice(0, 3).map((m, i) => { const [x, y, r, w] = MB[i]; return `<img src="img/${m}.png" class="ab" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);z-index:10;filter:drop-shadow(0 12px 18px rgba(20,24,41,.25))">`; }).join("");
+// C
+const L = [["Lugares irisados", D.avaliacoes], ["Bairros", D.bairros], ["Cidades", D.cidades], ["Comentários", D.comentarios], ["Dias no app", D.dias], ["Conquistas", D.medalhas], ["Horário", D.periodo], ["Eixo favorito", D.eixo], ["Mês mais colorido", cap(D.mes)]];
+$("C_ln").innerHTML = L.map(([a, b]) => `<div class="ln"><span>${a}</span><span></span><span><b>${b}</b></span></div>`).join("");
+$("C_tb").innerHTML = tb.slice(0, 3).map((b, i) => `<div class="ln"><span>${i + 1}. ${b.bairro}</span><span></span><span>x${b.n}</span></div>`).join("");
+$("C_tot").textContent = `${D.gomos} gomos`; $("C_nv").textContent = "Close Certo";
+const MC = [[30, 1480, -14, 210], [840, 1360, 12, 200], [860, 200, 10, 160]];
+$("C_meds").innerHTML = meds.slice(0, 3).map((m, i) => { const [x, y, r, w] = MC[i]; return `<img src="img/${m}.png" class="ab" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);z-index:8;filter:drop-shadow(0 14px 22px rgba(0,0,0,.35))">`; }).join("");
+</script>
+</body></html>
