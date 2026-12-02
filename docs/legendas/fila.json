@@ -1499,15 +1499,15 @@
  },
  {
   "id": "reels-eleitos",
-  "quando": "2026-12-02T19:00:00-03:00",
+  "quando": "2026-12-02T18:00:00-03:00",
   "tipo": "REELS",
   "midias": [
    "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-eleitos.mp4"
   ],
   "legenda": "Em 2022, 18 pessoas LGBTQIA+ foram eleitas no Brasil. Em 2026, mais de 30. Na Câmara dos Deputados, de 4 para 13. 🌈\n\nA gente chegou lá.\n\nE na calçada? Na porta do bar? No caminho de volta?\n\nLei se faz lá. Mapa se faz aqui: quem esteve no lugar conta quanta cor ele tem, e quem passou por algo na rua registra sem nome.\n\nComenta a sua cidade. E manda pra quem anda de mão dada com você.\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\nContagens de eleitos: 32 (Diadorim) a 35 (Instituto Plena Cidadania), conforme o critério.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Representatividade",
   "primeiro_comentario": "appirisa.com.br",
-  "aprovado": false,
+  "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-eleitos.jpg",
-  "nota": "Criado em 02/12 a pedido do Leandro (gancho dos eleitos LGBTQIA+ em 2026, apartidário, sem nome de pessoa nem partido). Números conferidos em Diadorim, Observatório G e Times Brasil: 18 em 2022; 32 a 35 em 2026; Câmara de 4 para 13. Esperando o ok dele para aprovar. Versão com o clipe das mãos que se soltam (Gemini, gerado pelo Leandro em 02/12) na cena da calçada; 23,5 s."
+  "nota": "Criado em 02/12 a pedido do Leandro (gancho dos eleitos LGBTQIA+ em 2026, apartidário, sem nome de pessoa nem partido). Números conferidos em Diadorim, Observatório G e Times Brasil: 18 em 2022; 32 a 35 em 2026; Câmara de 4 para 13. Esperando o ok dele para aprovar. Versão com o clipe das mãos que se soltam (Gemini, gerado pelo Leandro em 02/12) na cena da calçada; 23,5 s. Aprovado no chat pelo Leandro em 02/12 (publicar às 18h)."
  }
 ]
