@@ -1041,14 +1041,6 @@ lâmina (a `carrossel-anonimato` saiu com "Android em fase de testes" em 10/11 e
 
 ### Como republicar o artefato (para a sessão da conta dele)
 
-**Artefato lê a fila ao vivo (02/12/2026, pedido do Leandro: "como automatizar"):** o `index.html` gerado
-busca `docs/legendas/fila.json` da branch padrão no GitHub a cada abertura e mostra as artes pelos links
-`raw` que a fila já tem (`midias`, `capa`); `FEED`/`STORIES` embutidos viraram só reserva, com um aviso
-amarelo no topo quando o GitHub não responde. Depois de **uma** republicação com essa versão (ainda só da
-conta do Alysson), peça nova ou texto corrigido na branch padrão aparece sozinho em minutos, sem republicar.
-Republicar só volta a ser necessário se o layout mudar. O que ainda não é automático: a transcrição das
-decisões do artefato para o `fila.json` (continua com a sessão dele).
-
 **Regra dele (10/11/2026): republicar NA HORA.** Toda vez que a sessão da conta dele mudar `docs/legendas/fila.json`
 (data, legenda, peça nova, aprovação), no mesmo turno ela gera a página e republica o artefato, sem esperar
 ele pedir e sem esperar a rotina das 8h/16h. A fila no repositório e a página que ele vê têm que estar iguais.

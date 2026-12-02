@@ -278,7 +278,6 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;margin:0}
 
 footer{max-width:470px;margin:16px auto 0;padding:0 16px;color:var(--dim);font-size:12px;line-height:1.6}
 footer code{background:var(--surface);padding:2px 6px;border-radius:6px;color:var(--muted)}
-.nota-off{max-width:860px;margin:12px auto 0;padding:10px 14px;border-radius:12px;background:#FFF3C4;color:#7A5600;font-size:13px}
 </style>
 </head><body>
 <div class="wrap">
@@ -405,43 +404,9 @@ footer code{background:var(--surface);padding:2px 6px;border-radius:6px;color:va
 </div></div>
 
 <script>
-// A fila vem do GitHub a cada abertura (branch padrão, a mesma que o robô lê), então a página
-// nunca fica atrasada em relação ao repositório. O que o script embutiu abaixo é só reserva,
-// para quando o GitHub não responder.
-const FILA_URL = "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/legendas/fila.json";
-const FEED_EMBUTIDO = __FEED_JSON__;
-const STORIES_EMBUTIDO = __STORIES_JSON__;
+const FEED = __FEED_JSON__;
+const STORIES = __STORIES_JSON__;
 function urlFor(p){ return p; }
-const EH_IMG = u => /\.(png|jpe?g|webp)(\?|$)/i.test(u);
-function montarDaFila(fila){
-  const FEED=[], STORIES=[];
-  for(const item of fila){
-    const midias = item.midias||[];
-    const base = { id:item.id, quando:item.quando, legenda:item.legenda||"", fixado:item.primeiro_comentario||"",
-      nota:item.nota||"", publicado:!!item.publicado, aprovado:!!item.aprovado,
-      publicar_agora:!!item.publicar_agora, arquivado:!!item.arquivado };
-    if(item.tipo==="STORY"){ STORIES.push({...base, tipo:"STORY", arquivo: midias.find(EH_IMG)||""}); continue; }
-    if(item.tipo==="REELS"){ FEED.push({...base, tipo:"REELS", video: midias.find(u=>/\.mp4(\?|$)/i.test(u))||"", capa:item.capa||""}); continue; }
-    FEED.push({...base, tipo:"POST", arquivos: midias.filter(EH_IMG)});
-  }
-  const porData=(a,b)=>new Date(a.quando)-new Date(b.quando);
-  FEED.sort(porData); STORIES.sort(porData);
-  return {FEED, STORIES};
-}
-async function carregarFila(){
-  try{
-    const r = await fetch(FILA_URL+"?t="+Date.now(), {cache:"no-store"});
-    if(!r.ok) throw new Error("HTTP "+r.status);
-    const fila = await r.json();
-    if(!Array.isArray(fila)) throw new Error("fila inesperada");
-    return { ...montarDaFila(fila), aoVivo:true };
-  }catch(e){
-    console.warn("fila.json do GitHub não veio ("+e.message+"); usando a cópia embutida");
-    return { FEED:FEED_EMBUTIDO, STORIES:STORIES_EMBUTIDO, aoVivo:false };
-  }
-}
-(async()=>{
-const { FEED, STORIES, aoVivo } = await carregarFila();
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 
 const $=id=>document.getElementById(id);
@@ -596,8 +561,8 @@ FEED.map((p,i)=>({p,i})).slice().reverse().forEach(({p,i})=>{
   const b=document.createElement('button'); b.className='tile'; b.dataset.id=p.id;
   const isReels = p.tipo==='REELS';
   const thumb = isReels
-    ? (p.video ? `<video src="${urlFor(p.video)}" ${p.capa?`poster="${urlFor(p.capa)}"`:''} muted preload="${p.capa?'none':'metadata'}"></video>` : '')
-    : (p.arquivos && p.arquivos.length ? `<img src="${urlFor(p.arquivos[0])}" loading="lazy" alt="">` : '');
+    ? (p.video ? `<video src="${urlFor(p.video)}" muted preload="metadata"></video>` : '')
+    : (p.arquivos && p.arquivos.length ? `<img src="${urlFor(p.arquivos[0])}" alt="">` : '');
   const icon = isReels ? icReels : (p.arquivos && p.arquivos.length>1?icCar:'');
   b.innerHTML=`${thumb}${icon}<span class="badge pend">pendente</span>`;
   b.addEventListener('click',()=>abrir(i));
@@ -761,7 +726,7 @@ pedBtn.addEventListener('click', async()=>{
 const rings=$('rings');
 STORIES.forEach((s,i)=>{
   const b=document.createElement('button'); b.className='ring'; b.dataset.id=s.id;
-  b.innerHTML=`<div class="c"><img src="${s.arquivo?urlFor(s.arquivo):''}" loading="lazy" alt=""></div><span class="mono">${s.id.replace('story-','')}</span>`;
+  b.innerHTML=`<div class="c"><img src="${s.arquivo?urlFor(s.arquivo):''}" alt=""></div><span class="mono">${s.id.replace('story-','')}</span>`;
   b.addEventListener('click',()=>abrirS(i));
   rings.appendChild(b);
 });
@@ -869,7 +834,7 @@ function calThumb(item){
   return src ? `<img class="cal-fullthumb" src="${urlFor(src)}" alt="">` : '';
 }
 function calThumbSmall(item){
-  if(item.tipo==='REELS') return item.video ? `<video class="cal-thumb" src="${urlFor(item.video)}" ${item.capa?`poster="${urlFor(item.capa)}"`:''} muted autoplay loop playsinline preload="auto"></video>` : '<span class="cal-thumb"></span>';
+  if(item.tipo==='REELS') return item.video ? `<video class="cal-thumb" src="${urlFor(item.video)}" muted autoplay loop playsinline preload="auto"></video>` : '<span class="cal-thumb"></span>';
   const src = item.tipo==='STORY' ? item.arquivo : (item.arquivos&&item.arquivos[0]);
   return src ? `<img class="cal-thumb" src="${urlFor(src)}" alt="">` : '<span class="cal-thumb"></span>';
 }
@@ -1112,7 +1077,5 @@ LIST_ITEMS.forEach(item => listEl.appendChild(buildListCard(item)));
 $('btnArq').onclick = ()=>{ verArquivadas = !verArquivadas; aplicarArquivadas(); };
 
 initDb();
-if(!aoVivo){ const n=document.createElement('p'); n.className='nota-off'; n.textContent='O GitHub não respondeu: esta é a cópia da fila embutida na última publicação da página, pode estar atrasada.'; document.body.prepend(n); }
-})();
 </script>
 </body></html>
