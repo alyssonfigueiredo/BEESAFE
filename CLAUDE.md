@@ -1041,6 +1041,12 @@ lâmina (a `carrossel-anonimato` saiu com "Android em fase de testes" em 10/11 e
 
 ### Como republicar o artefato (para a sessão da conta dele)
 
+**Automatizar a transcrição artefato → fila (02/12/2026, pedido do Leandro):** o sandbox do artefato
+bloqueia fetch e mídia de fora (CSP), então a página não consegue ler o GitHub nem gravar na Supabase —
+uma tentativa de "fila ao vivo" foi feita e desfeita no mesmo dia. O caminho que funciona é uma tarefa
+agendada criada pela conta do Alysson, roteiro em `docs/legendas/SINCRONIZAR-ARTEFATO.md`. Alternativa
+sem trabalho novo: aprovar pelo painel (`#instagram`), que já é automático.
+
 **Regra dele (10/11/2026): republicar NA HORA.** Toda vez que a sessão da conta dele mudar `docs/legendas/fila.json`
 (data, legenda, peça nova, aprovação), no mesmo turno ela gera a página e republica o artefato, sem esperar
 ele pedir e sem esperar a rotina das 8h/16h. A fila no repositório e a página que ele vê têm que estar iguais.
