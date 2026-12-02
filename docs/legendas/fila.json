@@ -1460,7 +1460,9 @@
   "primeiro_comentario": "",
   "aprovado": true,
   "publicado": false,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\")."
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\").",
+  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 16:01:18 PST. (código 190, subcódigo 463)",
+  "tentativas": 1
  },
  {
   "id": "story-pep-quiz",
@@ -1474,7 +1476,9 @@
   "legenda": "",
   "primeiro_comentario": "",
   "publicado": false,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo."
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo.",
+  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 16:01:18 PST. (código 190, subcódigo 463)",
+  "tentativas": 1
  },
  {
   "id": "story-pep-resposta",
@@ -1488,6 +1492,8 @@
   "legenda": "",
   "primeiro_comentario": "",
   "publicado": false,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz."
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz.",
+  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 16:01:19 PST. (código 190, subcódigo 463)",
+  "tentativas": 1
  }
 ]
