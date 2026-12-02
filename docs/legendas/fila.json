@@ -1463,7 +1463,9 @@
   "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\").",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
+  "tentativas": 2,
+  "confirmado": false,
+  "confirmado_erro": "undefined: Unsupported get request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (código 100, subcódigo 33)"
  },
  {
   "id": "story-pep-quiz",
@@ -1479,7 +1481,9 @@
   "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo.",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
+  "tentativas": 2,
+  "confirmado": false,
+  "confirmado_erro": "undefined: Unsupported get request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (código 100, subcódigo 33)"
  },
  {
   "id": "story-pep-resposta",
@@ -1495,7 +1499,9 @@
   "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz.",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
+  "tentativas": 2,
+  "confirmado": false,
+  "confirmado_erro": "undefined: Unsupported get request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (código 100, subcódigo 33)"
  },
  {
   "id": "reels-eleitos",
@@ -1508,7 +1514,18 @@
   "primeiro_comentario": "appirisa.com.br",
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-eleitos.jpg",
-  "nota": "Criado em 02/12 a pedido do Leandro (gancho dos eleitos LGBTQIA+ em 2026, apartidário, sem nome de pessoa nem partido). Números conferidos em Diadorim, Observatório G e Times Brasil: 18 em 2022; 32 a 35 em 2026; Câmara de 4 para 13. Esperando o ok dele para aprovar. Versão com o clipe das mãos que se soltam (Gemini, gerado pelo Leandro em 02/12) na cena da calçada; 23,5 s. Aprovado no chat pelo Leandro em 02/12 (publicar às 18h)."
+  "nota": "Criado em 02/12 a pedido do Leandro (gancho dos eleitos LGBTQIA+ em 2026, apartidário, sem nome de pessoa nem partido). Números conferidos em Diadorim, Observatório G e Times Brasil: 18 em 2022; 32 a 35 em 2026; Câmara de 4 para 13. Esperando o ok dele para aprovar. Versão com o clipe das mãos que se soltam (Gemini, gerado pelo Leandro em 02/12) na cena da calçada; 23,5 s. Aprovado no chat pelo Leandro em 02/12 (publicar às 18h).",
+  "publicado": true,
+  "publicado_em": "2026-12-02T21:02:49.130Z",
+  "media_id": "17917748892519235",
+  "confirmacao": {
+   "id": "17917748892519235",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgdeZU0ByrV/",
+   "timestamp": "2026-12-02T21:03:19+0000"
+  },
+  "confirmado": true,
+  "confirmado_em": "2026-12-02T21:03:28.618Z"
  },
  {
   "id": "reels-confra",
