@@ -872,8 +872,18 @@
   ],
   "legenda": "Todo grupo tem essa conversa na sexta.\nManda pro seu e resolve antes.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Sextou",
   "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-grupo-sexta.jpg"
+  "publicado": true,
+  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-grupo-sexta.jpg",
+  "publicado_em": "2026-11-28T01:53:54.044Z",
+  "media_id": "17971273143209360",
+  "confirmacao": {
+   "id": "17971273143209360",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgRHu98B-3t/",
+   "timestamp": "2026-11-28T01:54:25+0000"
+  },
+  "confirmado": true,
+  "confirmado_em": "2026-11-28T01:54:34.406Z"
  },
  {
   "id": "story-enquete-role",
@@ -962,9 +972,19 @@
   ],
   "legenda": "A checklist completa.\nO último item é o que mais importa.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Role",
   "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
+  "publicado": true,
   "nota": "Adiado de 14/11 para 21/11 a pedido do Leandro (14/11), para a semana ficar só na temática da Visibilidade Trans. Passou de 21/11 para 22/11 às 19h para dar o sábado ao carrossel Eu em novembro.",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-checklist.jpg"
+  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-checklist.jpg",
+  "publicado_em": "2026-11-22T22:25:57.965Z",
+  "media_id": "17919386127497467",
+  "confirmacao": {
+   "id": "17919386127497467",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgD3-iVgkZx/",
+   "timestamp": "2026-11-22T22:26:39+0000"
+  },
+  "confirmado": true,
+  "confirmado_em": "2026-11-22T22:26:50.146Z"
  },
  {
   "id": "story-caixinha-bolsa",
@@ -1438,14 +1458,16 @@
   ],
   "legenda": "Indetectável = intransmissível.\n\nPessoa que vive com HIV, em tratamento e com carga viral indetectável, não transmite o vírus pelo sexo. Isso é consenso científico, reconhecido pelo Ministério da Saúde e pela UNAIDS.\n\nNo SUS, de graça:\n• teste de HIV, sem pedido médico\n• PrEP, pra prevenir antes\n• PEP, em até 72 h depois de uma exposição de risco\n• tratamento\n\nE discriminar alguém por viver com HIV é crime (Lei 12.984/2014).\n\nTodo mundo precisa saber. Compartilha.\n\nOnde testar e onde pegar PrEP ou PEP? Tá na aba Apoio da Irisa.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #DezembroVermelho",
   "primeiro_comentario": "",
-  "aprovado": true,
+  "aprovado": false,
   "publicado": false,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\")."
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\").",
+  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
+  "tentativas": 2
  },
  {
   "id": "story-pep-quiz",
   "automatico": true,
-  "aprovado": true,
+  "aprovado": false,
   "quando": "2026-12-01T20:51:19-03:00",
   "tipo": "STORY",
   "midias": [
@@ -1454,12 +1476,14 @@
   "legenda": "",
   "primeiro_comentario": "",
   "publicado": false,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo."
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo.",
+  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
+  "tentativas": 2
  },
  {
   "id": "story-pep-resposta",
   "automatico": true,
-  "aprovado": true,
+  "aprovado": false,
   "quando": "2026-12-01T20:52:19-03:00",
   "tipo": "STORY",
   "midias": [
@@ -1468,6 +1492,8 @@
   "legenda": "",
   "primeiro_comentario": "",
   "publicado": false,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz."
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz.",
+  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
+  "tentativas": 2
  }
 ]
