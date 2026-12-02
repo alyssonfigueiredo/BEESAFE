@@ -1448,5 +1448,46 @@
   },
   "confirmado": true,
   "confirmado_em": "2026-11-16T22:47:22.006Z"
+ },
+ {
+  "id": "post-hiv",
+  "quando": "2026-12-01T20:50:19-03:00",
+  "tipo": "POST",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-hiv/01.png"
+  ],
+  "legenda": "Indetectável = intransmissível.\n\nPessoa que vive com HIV, em tratamento e com carga viral indetectável, não transmite o vírus pelo sexo. Isso é consenso científico, reconhecido pelo Ministério da Saúde e pela UNAIDS.\n\nNo SUS, de graça:\n• teste de HIV, sem pedido médico\n• PrEP, pra prevenir antes\n• PEP, em até 72 h depois de uma exposição de risco\n• tratamento\n\nE discriminar alguém por viver com HIV é crime (Lei 12.984/2014).\n\nTodo mundo precisa saber. Compartilha.\n\nOnde testar e onde pegar PrEP ou PEP? Tá na aba Apoio da Irisa.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #DezembroVermelho",
+  "primeiro_comentario": "",
+  "aprovado": true,
+  "publicado": false,
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\")."
+ },
+ {
+  "id": "story-pep-quiz",
+  "automatico": true,
+  "aprovado": true,
+  "quando": "2026-12-01T20:51:19-03:00",
+  "tipo": "STORY",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-dezembro/story-01-pep-quiz.png"
+  ],
+  "legenda": "",
+  "primeiro_comentario": "",
+  "publicado": false,
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo."
+ },
+ {
+  "id": "story-pep-resposta",
+  "automatico": true,
+  "aprovado": true,
+  "quando": "2026-12-01T20:52:19-03:00",
+  "tipo": "STORY",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-dezembro/story-01-pep-resposta.png"
+  ],
+  "legenda": "",
+  "primeiro_comentario": "",
+  "publicado": false,
+  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz."
  }
 ]
