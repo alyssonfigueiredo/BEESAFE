@@ -52,7 +52,7 @@ BASE_CSS
       <div class="cap">Meu ano em cor</div>
       <div class="G" style="font-size:78px;margin-top:14px;position:relative;z-index:2">Close<br>Certo</div>
       <div class="chip" style="margin-top:18px;align-self:flex-start"><img src="img/nivel-3.png" style="width:44px">Nível <b id="A_nv"></b> de 8</div>
-      <img src="img/irise-11-0.webp" style="position:absolute;right:-30px;bottom:-230px;height:640px">
+      <img src="img/ali.webp" style="position:absolute;right:-40px;bottom:-260px;height:720px">
     </div>
     <div class="c dk" style="grid-column:span 2;grid-row:span 3;justify-content:space-between">
       <div class="cap">Lugares irisados</div>
@@ -101,7 +101,7 @@ BASE_CSS
   <div class="ab G" style="top:190px;left:40px;font-size:330px;color:transparent;-webkit-text-stroke:4px #141829;letter-spacing:-.06em;z-index:1;opacity:.9">2026</div>
   <div class="ab" style="top:600px;left:60px;z-index:3"><div class="cap" style="color:var(--coralInk)">Retrospectiva Irisa</div>
     <div class="G" style="font-size:118px;margin-top:10px">Meu ano<br><span style="background:var(--rb);-webkit-background-clip:text;color:transparent;padding:0 .02em .1em">em cor.</span></div></div>
-  <img src="img/irise-11-0.webp" class="ab" style="z-index:5;height:1080px;right:20px;top:640px">
+  <img src="img/ali.webp" class="ab" style="z-index:5;height:1020px;right:-40px;top:700px">
   <div class="mq" style="top:1330px;transform:rotate(-6deg);background:var(--ink)" id="mq1"></div>
   <div class="mq" style="top:1440px;transform:rotate(4deg);background:var(--coral);color:#141829;z-index:5" id="mq2"></div>
   <div class="stk" style="width:290px;height:290px;left:70px;top:960px;background:var(--yellow);transform:rotate(-10deg)"><b style="font-size:120px" id="B_av"></b><span>lugares<br>irisados</span></div>
@@ -160,7 +160,7 @@ $("A_meds").innerHTML = meds.slice(0, 5).map(m => `<img src="img/${m}.png" style
 $("B_av").textContent = D.avaliacoes; $("B_ba").textContent = D.bairros; $("B_ei").textContent = D.eixo;
 const W1 = ` ${D.periodo} ✦ ${tb[0]?.bairro} ✦ ${cap(D.mes)} ✦ ${D.dias} dias ✦ ${D.medalhas} conquistas ✦`.repeat(3);
 $("mq1").textContent = W1; $("mq2").textContent = ` Bem-vinde ✦ Quanta cor tem esse lugar? ✦`.repeat(4);
-const MB = [[560, 840, -12, 150], [560, 1620, 10, 150], [40, 1780, -8, 120]];
+const MB = [[410, 900, -12, 140], [560, 1620, 10, 150], [40, 1780, -8, 120]];
 $("B_meds").innerHTML = meds.slice(0, 3).map((m, i) => { const [x, y, r, w] = MB[i]; return `<img src="img/${m}.png" class="ab" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);z-index:10;filter:drop-shadow(0 12px 18px rgba(20,24,41,.25))">`; }).join("");
 // C
 const L = [["Lugares irisados", D.avaliacoes], ["Bairros", D.bairros], ["Cidades", D.cidades], ["Comentários", D.comentarios], ["Dias no app", D.dias], ["Conquistas", D.medalhas], ["Horário", D.periodo], ["Eixo favorito", D.eixo], ["Mês mais colorido", cap(D.mes)]];
