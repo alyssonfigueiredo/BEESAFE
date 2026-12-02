@@ -1137,7 +1137,7 @@ quando o repositório passa a trazer `publicado: true`. A aba "Lista, dia a dia"
   "API access blocked". Desde 30/09 o script passa todo erro por `semSegredo()`. O token segue no
   histórico do git: tem que ser revogado e trocado, não basta apagar do arquivo. `post-bemvinde`
   ficou com `aprovado: false` até o token novo entrar. **Token novo (usuário, longo, app Irisa
-  2296597601132815) gravado e testado em 30/09/2026; vence por volta de 29/11/2026.** Para testar sem
+  2296597601132815) gravado e testado em 30/09/2026; venceu em 29/11/2026 e o robô ficou parado até 02/12/2026. Token renovado pelo Alysson em 02/12/2026 (validade ~60 dias: vence por volta de 31/01/2027; renovar uma semana antes — Graph API Explorer → estender no Debug de token → secret `META_ACCESS_TOKEN`).** Para testar sem
   publicar: Actions → Publicar Instagram → Run workflow com "Só testar o token" marcado.
 - O aviso "Security Definer View" do linter da Supabase nas views `public_*` é proposital, não bug:
   as tabelas-base não têm policy de leitura para usuário comum, e a view é o único caminho — ela
