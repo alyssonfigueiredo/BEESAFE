@@ -1322,6 +1322,7 @@
  {
   "id": "reels-nome-certo",
   "aprovado": true,
+  "arquivado": true,
   "quando": "2026-11-18T19:00:00-03:00",
   "tipo": "REELS",
   "midias": [
