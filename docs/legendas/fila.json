@@ -1509,5 +1509,18 @@
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-eleitos.jpg",
   "nota": "Criado em 02/12 a pedido do Leandro (gancho dos eleitos LGBTQIA+ em 2026, apartidário, sem nome de pessoa nem partido). Números conferidos em Diadorim, Observatório G e Times Brasil: 18 em 2022; 32 a 35 em 2026; Câmara de 4 para 13. Esperando o ok dele para aprovar. Versão com o clipe das mãos que se soltam (Gemini, gerado pelo Leandro em 02/12) na cena da calçada; 23,5 s. Aprovado no chat pelo Leandro em 02/12 (publicar às 18h)."
+ },
+ {
+  "id": "reels-confra",
+  "quando": "2026-12-03T19:00:00-03:00",
+  "tipo": "REELS",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-confra.mp4"
+  ],
+  "legenda": "Confra da firma. Você leva quem você ama? 🎄\n\nMetade da mesa levou. A outra metade inventou um compromisso, foi sozinhe, ou levou e passou a noite inteira medindo cada gesto.\n\nNinguém devia ter que escolher.\n\nA gente está mapeando onde não precisa: quem esteve no lugar conta quanta cor ele tem.\n\nManda pra quem vai sozinhe esse ano. E comenta: você leva?\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Confraternizacao",
+  "primeiro_comentario": "appirisa.com.br",
+  "aprovado": false,
+  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-confra.jpg",
+  "nota": "Criado em 02/12 (plano de dezembro). Reels de reconhecimento com o clipe da cadeira vazia (Gemini, gerado pelo Leandro em 02/12). Análise: reels emocional com época foi o formato que mais gerou envio na conta; pede envio por DM. Esperando o ok dele."
  }
 ]
