@@ -1543,7 +1543,7 @@
   {
     "id": "carrossel-retrospectiva",
     "aprovado": false,
-    "quando": "2026-12-04T19:00:00-03:00",
+    "quando": "2026-12-06T19:00:00-03:00",
     "tipo": "POST",
     "midias": [
       "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/01.png",
@@ -1556,5 +1556,19 @@
     "primeiro_comentario": "appirisa.com.br",
     "publicado": false,
     "nota": "Anúncio da retrospectiva no app (update de 03/12). 5 lâminas, capa clara (depois do post-hiv escuro). Story de exemplo com números fictícios na capa."
+  },
+  {
+    "id": "reels-retrospectiva",
+    "aprovado": false,
+    "quando": "2026-12-04T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-retrospectiva.mp4"
+    ],
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/reels-retrospectiva/capa.jpg",
+    "legenda": "Quantos lugares você irisou em 2026? 🌈\n\nA retrospectiva chegou na Irisa. O app monta um story com o seu ano em cor: os lugares que você irisou, quantas pessoas abriram a ficha depois da sua avaliação e as suas conquistas.\n\nSem nome. Sem endereço. O mapa é desenho. Os números são seus.\n\nAbre a Irisa e toca em \"Ver minha retrospectiva\". Posta o seu e marca a @appirisa.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Retrospectiva2026",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "nota": "Reels de 21 s anunciando a retrospectiva (números de exemplo no story mostrado). Vai antes do carrossel-retrospectiva (06/12)."
   }
 ]
