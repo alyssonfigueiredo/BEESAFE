@@ -1532,8 +1532,8 @@
   ],
   "legenda": "Qual irise é você? 🌈\n\nKai sabe a playlist de cada balada. Léo avisa antes: \"lá é furado\". Ali não resolve sua vida, mas fica do lado. Bento chega e já conhece metade do bar. Dante acompanha até a porta sem drama. Rafa sabe a nota de cada bairro. Yara vive achando lugar novo. Dandara cobra água e pergunta se você chegou bem.\n\nNa Irisa, o irise que você escolhe anda com você: missão do dia, lugar de verdade do mapa, aviso quando falta pouco pra uma conquista.\n\nComenta o seu. E marca quem é o Bento da sua turma.\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #QualVoceE",
   "primeiro_comentario": "appirisa.com.br",
-  "aprovado": false,
+  "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-qual-irise.jpg",
-  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). v2 em 03/12: a v1 em letreiro + poses estáticas ficou rápida demais (retorno dele); agora são 8 clipes gerados no Gemini (docs/clipes/irise-*.mp4), 4,5 s por irise, frase-gatilho em cima e nome no final, 46 s. Kai com zoom para esconder o logo do equipamento. Análise: formato 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Esperando o ok dele."
+  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). v2 em 03/12: a v1 em letreiro + poses estáticas ficou rápida demais (retorno dele); agora são 8 clipes gerados no Gemini (docs/clipes/irise-*.mp4), 4,5 s por irise, frase-gatilho em cima e nome no final, 46 s. Kai com zoom para esconder o logo do equipamento. Análise: formato 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Aprovado no chat em 03/12 pelo Leandro para sábado 05/12 18h."
  }
 ]
