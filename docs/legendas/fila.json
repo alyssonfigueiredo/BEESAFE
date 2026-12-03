@@ -1463,7 +1463,9 @@
   "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\").",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
+  "tentativas": 2,
+  "confirmado": false,
+  "confirmado_erro": "undefined: Unsupported get request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (código 100, subcódigo 33)"
  },
  {
   "id": "story-pep-quiz",
@@ -1479,7 +1481,9 @@
   "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo.",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
+  "tentativas": 2,
+  "confirmado": false,
+  "confirmado_erro": "undefined: Unsupported get request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (código 100, subcódigo 33)"
  },
  {
   "id": "story-pep-resposta",
@@ -1495,7 +1499,9 @@
   "publicado": true,
   "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz.",
   "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
+  "tentativas": 2,
+  "confirmado": false,
+  "confirmado_erro": "undefined: Unsupported get request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (código 100, subcódigo 33)"
  },
  {
   "id": "reels-eleitos",
@@ -1508,7 +1514,18 @@
   "primeiro_comentario": "appirisa.com.br",
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-eleitos.jpg",
-  "nota": "Criado em 02/12 a pedido do Leandro (gancho dos eleitos LGBTQIA+ em 2026, apartidário, sem nome de pessoa nem partido). Números conferidos em Diadorim, Observatório G e Times Brasil: 18 em 2022; 32 a 35 em 2026; Câmara de 4 para 13. Esperando o ok dele para aprovar. Versão com o clipe das mãos que se soltam (Gemini, gerado pelo Leandro em 02/12) na cena da calçada; 23,5 s. Aprovado no chat pelo Leandro em 02/12 (publicar às 18h)."
+  "nota": "Criado em 02/12 a pedido do Leandro (gancho dos eleitos LGBTQIA+ em 2026, apartidário, sem nome de pessoa nem partido). Números conferidos em Diadorim, Observatório G e Times Brasil: 18 em 2022; 32 a 35 em 2026; Câmara de 4 para 13. Esperando o ok dele para aprovar. Versão com o clipe das mãos que se soltam (Gemini, gerado pelo Leandro em 02/12) na cena da calçada; 23,5 s. Aprovado no chat pelo Leandro em 02/12 (publicar às 18h).",
+  "publicado": true,
+  "publicado_em": "2026-12-02T21:02:49.130Z",
+  "media_id": "17917748892519235",
+  "confirmacao": {
+   "id": "17917748892519235",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgdeZU0ByrV/",
+   "timestamp": "2026-12-02T21:03:19+0000"
+  },
+  "confirmado": true,
+  "confirmado_em": "2026-12-02T21:03:28.618Z"
  },
  {
   "id": "reels-confra",
@@ -1522,6 +1539,37 @@
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-confra.jpg",
   "nota": "Criado em 02/12 (plano de dezembro). Reels de reconhecimento com o clipe da cadeira vazia (Gemini, gerado pelo Leandro em 02/12). Análise: reels emocional com época foi o formato que mais gerou envio na conta; pede envio por DM. Esperando o ok dele. Aprovado no chat pelo Leandro em 02/12 (publicar 03/12 às 18h)."
+ },
+ {
+  "id": "carrossel-retrospectiva",
+  "aprovado": false,
+  "quando": "2026-12-06T19:00:00-03:00",
+  "tipo": "POST",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/01.png",
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/02.png",
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/03.png",
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/04.png",
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/05.png"
+  ],
+  "legenda": "Seu ano em cor. 🌈\n\nA retrospectiva da Irisa chegou. Em um toque, o app monta um story com o seu 2026:\n\n• quantos lugares você irisou e a cidade onde mais deu cor\n• quantas pessoas abriram a ficha depois da sua avaliação\n• suas três conquistas mais recentes, com o seu irise junto\n\nSem seu apelido e sem nenhum endereço. O mapa é desenho. Os números são seus.\n\nComo gerar: abre a Irisa, toca em \"Ver minha retrospectiva\" no Início (ou no Perfil) e depois em \"Story do Instagram\". Se o cartão não aparecer, fecha o app e abre de novo. Aparece pra quem irisou pelo menos um lugar em 2026, até janeiro.\n\nQuantos lugares você irisou esse ano? Posta o seu e marca a @appirisa.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Retrospectiva2026",
+  "primeiro_comentario": "appirisa.com.br",
+  "publicado": false,
+  "nota": "Anúncio da retrospectiva no app (update de 03/12). 5 lâminas, capa clara (depois do post-hiv escuro). Story de exemplo com números fictícios na capa."
+ },
+ {
+  "id": "reels-retrospectiva",
+  "aprovado": false,
+  "quando": "2026-12-04T19:00:00-03:00",
+  "tipo": "REELS",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-retrospectiva.mp4"
+  ],
+  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/reels-retrospectiva/capa.jpg",
+  "legenda": "Quantos lugares você irisou em 2026? 🌈\n\nA retrospectiva chegou na Irisa. O app monta um story com o seu ano em cor: os lugares que você irisou, quantas pessoas abriram a ficha depois da sua avaliação e as suas conquistas.\n\nSem nome. Sem endereço. O mapa é desenho. Os números são seus.\n\nAbre a Irisa e toca em \"Ver minha retrospectiva\". Posta o seu e marca a @appirisa.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Retrospectiva2026",
+  "primeiro_comentario": "appirisa.com.br",
+  "publicado": false,
+  "nota": "Reels de 21 s anunciando a retrospectiva (números de exemplo no story mostrado). Vai antes do carrossel-retrospectiva (06/12)."
  },
  {
   "id": "reels-qual-irise",
