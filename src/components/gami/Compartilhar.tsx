@@ -39,7 +39,8 @@ import { NivelIcone } from "@/components/gami/NivelIcone";
 import { MedalView } from "@/components/gami/MedalView";
 import { MEDALHA_IMG, NIVEL_IMG } from "@/lib/medalImagens";
 import { useFolhaAberta } from "@/hooks/useDiscovery";
-import { useForma } from "@/hooks/useGamification";
+import { useForma, type Retrospectiva } from "@/hooks/useGamification";
+import { RetroCartao } from "@/components/gami/RetroCartao";
 import { getMedalha, nomeDa, type Banho } from "@/lib/medals";
 import { nomeNivel, NIVEIS_EVO } from "@/lib/niveis";
 import { colors } from "@/theme/tokens";
@@ -53,7 +54,8 @@ import { colors } from "@/theme/tokens";
 export type Compartilhavel =
   | { tipo: "medalha"; id: string; banho?: Banho | null }
   | { tipo: "nivel"; k: number }
-  | { tipo: "pilula"; id: number; line1: string; line2: string };
+  | { tipo: "pilula"; id: number; line1: string; line2: string }
+  | { tipo: "retrospectiva"; r: Retrospectiva };
 
 const W = 360;
 const H = 640;
@@ -142,7 +144,7 @@ function arco(r1: number, r2: number, a0: number, a1: number) {
 }
 
 /** #radarmin: só o anel de gomos, centro vazio (a assinatura dos posts). */
-function RadarMin({ size }: { size: number }) {
+export function RadarMin({ size }: { size: number }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
       {Array.from({ length: 48 }, (_, i) => {
@@ -412,6 +414,7 @@ function Destaque({ c }: { c: Compartilhavel }) {
  * stories da marca.
  */
 function Cartao({ c, forma }: { c: Compartilhavel; forma: number }) {
+  if (c.tipo === "retrospectiva") return <RetroCartao r={c.r} forma={forma} />;
   if (c.tipo === "pilula") {
     return (
       <View style={{ width: W, height: H, overflow: "hidden" }}>
@@ -560,7 +563,9 @@ export function CompartilharSheet({
       ? c.id
       : c.tipo === "nivel"
         ? `nivel-${c.k}`
-        : `pilula-${c.id}`
+        : c.tipo === "pilula"
+          ? `pilula-${c.id}`
+          : `retro-${c.r.ano}`
     : "";
 
   async function capturar() {

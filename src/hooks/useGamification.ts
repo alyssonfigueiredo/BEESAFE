@@ -400,3 +400,42 @@ export function useRewardOpen() {
     () => folhaAberta,
   );
 }
+
+export type Retrospectiva = {
+  ano: number;
+  lugares: number;
+  bairros: number;
+  cidades: number;
+  cidade: string | null;
+  uf: string | null;
+  primeiras: number;
+  selos: number;
+  ajudou: number;
+  medalhas_ano: number;
+  medalhas: string[];
+};
+
+/** Ano da retrospectiva aberta agora: dezembro mostra o próprio ano; janeiro ainda mostra o anterior. */
+export function anoDaRetrospectiva(agora = new Date()): number | null {
+  const m = agora.getMonth();
+  if (m === 11) return agora.getFullYear();
+  if (m === 0) return agora.getFullYear() - 1;
+  return null;
+}
+
+/** Números do story "Meu ano em cor" (migration 88). Sem a migration ou fora da época: null. */
+export function useRetrospectiva() {
+  const { session } = useAuth();
+  const ano = anoDaRetrospectiva();
+  return useQuery({
+    queryKey: ["retrospectiva", ano],
+    enabled: !!session && ano != null,
+    retry: false,
+    staleTime: 5 * 60_000,
+    queryFn: async () => {
+      const { data, error } = await supabase.rpc("my_retrospectiva", { p_ano: ano });
+      if (error || !data) return null;
+      return data as Retrospectiva;
+    },
+  });
+}

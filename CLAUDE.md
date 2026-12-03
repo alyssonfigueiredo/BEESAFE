@@ -862,6 +862,15 @@ Nome: **Irisa** (INPI livre; @appirisa livre). Bundle id Android `br.com.irisa.a
   "Cidade · UF ⌄" virou "UF ⌄" ao lado do nome (o toque para trocar de cidade é nessa linha do título, que encolhe
   a fonte em nome comprido); o fio arco-íris saiu. Balão mais rente ao cabeçalho (`marginTop` 10 → 2).
 
+- **Retrospectiva "Meu ano em cor" (03/12/2026, pedido do Leandro, modelo aprovado por ele):** migration 88
+  (`my_retrospectiva(p_ano)`: lugares avaliados no ano, cidade/UF onde mais avaliou, bairros, cidades, primeiras cores,
+  selos, "ajudou" com a regra da migration 64 e as 3 medalhas mais recentes do ano). Cartão de story em
+  `src/components/gami/RetroCartao.tsx` (tipo `retrospectiva` no `CompartilharSheet`); entrada em
+  `src/components/gami/Retrospectiva.tsx`: cartão escuro no Início e linha compacta no Perfil, só em dezembro e
+  janeiro (`anoDaRetrospectiva`), só para quem avaliou no ano e só em build com as peças de compartilhar. O mapa e o
+  caminho do cartão são desenho de propósito: os lugares reais num story público exporiam a rotina da pessoa.
+  Só JS: sai por EAS Update.
+
 ## Stack
 
 Expo SDK 57, Expo Router, NativeWind v4, TypeScript, TanStack Query, MapLibre React Native v11 com tiles Esri
