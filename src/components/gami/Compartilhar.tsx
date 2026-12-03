@@ -17,6 +17,7 @@ import Animated, {
   Easing,
   useAnimatedStyle,
   useReducedMotion,
+  type SharedValue,
   useSharedValue,
   withDelay,
   withRepeat,
@@ -40,7 +41,7 @@ import { MedalView } from "@/components/gami/MedalView";
 import { MEDALHA_IMG, NIVEL_IMG } from "@/lib/medalImagens";
 import { useFolhaAberta } from "@/hooks/useDiscovery";
 import { useForma, type Retrospectiva } from "@/hooks/useGamification";
-import { RetroCartao } from "@/components/gami/RetroCartao";
+import { RETRO_TOTAL, RetroCartao, useRelogioRetro } from "@/components/gami/RetroCartao";
 import { getMedalha, nomeDa, type Banho } from "@/lib/medals";
 import { nomeNivel, NIVEIS_EVO } from "@/lib/niveis";
 import { colors } from "@/theme/tokens";
@@ -413,8 +414,8 @@ function Destaque({ c }: { c: Compartilhavel }) {
  * fora das faixas que o Instagram cobre; a assinatura fica a 40 (120 em 1080) do fundo, como nos
  * stories da marca.
  */
-function Cartao({ c, forma }: { c: Compartilhavel; forma: number }) {
-  if (c.tipo === "retrospectiva") return <RetroCartao r={c.r} forma={forma} />;
+function Cartao({ c, forma, relogio }: { c: Compartilhavel; forma: number; relogio?: SharedValue<number> }) {
+  if (c.tipo === "retrospectiva") return <RetroCartao r={c.r} forma={forma} relogio={relogio} />;
   if (c.tipo === "pilula") {
     return (
       <View style={{ width: W, height: H, overflow: "hidden" }}>
@@ -567,8 +568,24 @@ export function CompartilharSheet({
           ? `pilula-${c.id}`
           : `retro-${c.r.ano}`
     : "";
+  // Retrospectiva: o cartão se monta em ~10 s; o relógio é daqui, para a captura pular ao fim.
+  const retro = c?.tipo === "retrospectiva";
+  const { rel: relogio, pular } = useRelogioRetro(retro);
+  // O confete da retrospectiva espera a montagem terminar (nas outras prévias explode ao abrir).
+  const [confetePronto, setConfetePronto] = useState("");
+  useEffect(() => {
+    if (!retro) return;
+    const id = setTimeout(() => setConfetePronto(chave), RETRO_TOTAL - 300);
+    return () => clearTimeout(id);
+  }, [retro, chave]);
+  const confete = !retro || confetePronto === chave;
 
   async function capturar() {
+    if (retro) {
+      // a imagem sai com o cartão completo, não no meio da animação
+      pular();
+      await new Promise((r) => setTimeout(r, 200));
+    }
     const { captureRef } =
       // eslint-disable-next-line @typescript-eslint/no-require-imports
       require("react-native-view-shot") as typeof import("react-native-view-shot");
@@ -647,13 +664,13 @@ export function CompartilharSheet({
               >
                 <View style={{ transform: [{ scale: escala }], transformOrigin: "top left" }}>
                   <View ref={ref} collapsable={false}>
-                    <Cartao c={c} forma={forma} />
+                    <Cartao c={c} forma={forma} relogio={retro ? relogio : undefined} />
                   </View>
                 </View>
               </View>
             </FadeUp>
             {/* Fora da captura: o confete é da tela, não entra na imagem do story. */}
-            <Confete key={chave} x={(W * escala) / 2} y={HALO_Y * escala} />
+            {confete && <Confete key={chave} x={(W * escala) / 2} y={HALO_Y * escala} />}
           </View>
           <View className="mt-6 w-full gap-2 px-8">
             <Pressable

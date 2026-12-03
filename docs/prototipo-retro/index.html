@@ -136,7 +136,7 @@ h2{font-family:var(--disp);text-transform:uppercase;font-weight:500;font-size:22
 </div></div></div>
 </div></section>
 
-<section><h2>2 · O story se montando</h2><p class="lead">Na prévia, em vez de aparecer pronto, o cartão se constrói em ~5 s. Quem vê sente o ano passando; depois disso a pessoa toca em "Story do Instagram" e manda a imagem final.</p>
+<section><h2>2 · O story se montando</h2><p class="lead">Na prévia, em vez de aparecer pronto, o cartão se constrói em ~10 s. Quem vê sente o ano passando; depois disso a pessoa toca em "Story do Instagram" e manda a imagem final.</p>
 <div class="row">
 <div class="story" id="story"><button class="replay" onclick="playS()">Rever</button>
 <div class="manchas"></div>
@@ -148,7 +148,7 @@ h2{font-family:var(--disp);text-transform:uppercase;font-weight:500;font-size:22
 <path id="rotaS3" d="M38 392 C 70 388, 92 392, 112 360 C 130 330, 140 318, 160 322 C 182 326, 186 380, 206 392 C 222 400, 236 392, 252 372 C 262 360, 276 352, 292 348" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0"/>
 <circle class="dS" cx="38" cy="392" r="6" fill="#FF6964" stroke="#fff" stroke-width="2.4"/><circle class="dS" cx="160" cy="322" r="6" fill="#49DCC0" stroke="#fff" stroke-width="2.4"/><circle class="dS" cx="236" cy="390" r="6" fill="#59A7FF" stroke="#fff" stroke-width="2.4"/>
 </svg>
-<div class="top"><div class="marca"><svg width="17" height="17" viewBox="0 0 100 100"><use href="#radarmin"/></svg>Iris<b>a</b></div><div class="ano">Retrospectiva 2026</div></div>
+<div class="top"><div class="marca"><svg width="17" height="17" viewBox="0 0 100 100"><use href="#radarmin"/></svg><span>Iris<b>a</b></span></div><div class="ano">Retrospectiva 2026</div></div>
 <div class="tit"><span class="w">Meu</span> <span class="w">ano</span><br><span class="w">em</span> <span class="w cor">cor.</span></div>
 <div class="nums"><div><span class="n" id="numS">0</span><span class="nl">lugares</span></div><div class="n2">irisados</div><div class="cid">Curitiba, PR e mais 2</div></div>
 <div class="ali"><img src="ali.webp" alt=""></div>
@@ -158,14 +158,14 @@ h2{font-family:var(--disp);text-transform:uppercase;font-weight:500;font-size:22
 </div>
 <div><ul class="timeline">
 <li><b>0,0 s</b> · papel com as manchas; a marca e "Retrospectiva 2026" surgem.</li>
-<li><b>0,3 s</b> · "Meu ano em cor." entra palavra por palavra; "cor." chega por último, já em arco-íris.</li>
-<li><b>1,2 s</b> · o número conta de 0 a 200 (eases no fim), "lugares irisados" e a cidade aparecem embaixo.</li>
-<li><b>1,8 s</b> · o mapa clareia e o caminho arco-íris se traça da esquerda para a direita; cada ponto pisca quando o traço passa por ele.</li>
-<li><b>3,2 s</b> · o irise pousa no fim do caminho (escala 0,6 → 1, com um pulinho curto).</li>
-<li><b>3,6 s</b> · a frase do meio sobe suave.</li>
-<li><b>4,1 s</b> · as três conquistas caem uma a uma, com 150 ms entre elas.</li>
-<li><b>4,8 s</b> · confete uma vez, fora da imagem capturada (como já é na comemoração de medalha).</li>
-<li>Depois de pronto, o caminho continua com um brilho correndo devagar (loop lento, 6 s), para o cartão não ficar morto enquanto a pessoa decide compartilhar.</li>
+<li><b>0,4 s</b> · "Meu ano em cor." entra palavra por palavra (uma a cada 0,3 s); "cor." chega por último, já em arco-íris.</li>
+<li><b>2,3 s</b> · o número conta de 0 a 200 em 2,2 s, "lugares irisados" e a cidade aparecem embaixo.</li>
+<li><b>3,4 s</b> · o mapa clareia e o caminho arco-íris se traça em 2,6 s; cada ponto pisca quando o traço passa.</li>
+<li><b>6,2 s</b> · o irise pousa no fim do caminho (escala 0,4 → 1, pulinho curto).</li>
+<li><b>7,0 s</b> · a frase do meio sobe suave.</li>
+<li><b>8,0 s</b> · as três conquistas caem uma a uma, 0,26 s entre elas.</li>
+<li><b>9,5 s</b> · confete uma vez, fora da imagem capturada.</li>
+<li>Depois de pronto, um brilho corre no caminho em loop lento (7 s).</li>
 </ul>
 <div class="note" style="margin-top:14px"><b>No app:</b> a sequência é Reanimated na prévia do <code>CompartilharSheet</code>; a captura (react-native-view-shot) acontece no estado final, então o story que sai é a imagem completa. Com "reduzir movimento" ligado, aparece pronto. <b>Vídeo para o story</b> (a animação de verdade no Instagram) só gravando quadro a quadro no aparelho, o que não existe hoje; fica como etapa seguinte se valer a pena.</div></div>
 </div></section>
@@ -184,21 +184,21 @@ function playC(){draw($("#rotaC"),300,1100);count($("#numC"),200,200,1000);$(".c
 let shineAnim;
 function playS(){
  if(shineAnim)shineAnim.cancel();
- up($(".story .top"),0,400);
- $$(".story .tit .w").forEach((w,i)=>w.animate([{opacity:0,transform:"translateY(26px)",filter:"blur(10px)"},{opacity:1,transform:"none",filter:"blur(0)"}],{delay:300+i*180,duration:650,easing:EO,fill:"both"}));
- up($(".story .nums"),1200,500);count($("#numS"),200,1250,1300);
- $("#ruas").animate([{opacity:0},{opacity:1}],{delay:1800,duration:600,fill:"both"});
- draw($("#rotaS"),1900,1500);draw($("#rotaS2"),1900,1500);
- $$(".dS").forEach((d,i)=>pop(d,2000+i*560));
- pop($(".story .ali"),3200,520);
- up($(".story .frase"),3600);
- up($(".story .conq hr"),3900,400);up($(".story .conq .lb"),3950,400);
- $$(".story .med").forEach((m,i)=>m.animate([{opacity:0,transform:"translateY(-18px) scale(.8)"},{opacity:1,transform:"none"}],{delay:4100+i*150,duration:520,easing:"cubic-bezier(.25,1.2,.4,1)",fill:"both"}));
+ const K=1.9; // mais lento (retorno do Leandro)
+ up($(".story .top"),0,500);
+ $$(".story .tit .w").forEach((w,i)=>w.animate([{opacity:0,transform:"translateY(26px)",filter:"blur(10px)"},{opacity:1,transform:"none",filter:"blur(0)"}],{delay:400+i*320,duration:900,easing:EO,fill:"both"}));
+ up($(".story .nums"),1200*K,700);count($("#numS"),200,1250*K,2200);
+ $("#ruas").animate([{opacity:0},{opacity:1}],{delay:1800*K,duration:900,fill:"both"});
+ draw($("#rotaS"),1900*K,2600);draw($("#rotaS2"),1900*K,2600);
+ $$(".dS").forEach((d,i)=>pop(d,2000*K+i*980,520));
+ pop($(".story .ali"),3250*K,700);
+ up($(".story .frase"),3700*K,700);
+ up($(".story .conq hr"),4000*K,500);up($(".story .conq .lb"),4050*K,500);
+ $$(".story .med").forEach((m,i)=>m.animate([{opacity:0,transform:"translateY(-18px) scale(.8)"},{opacity:1,transform:"none"}],{delay:4200*K+i*260,duration:700,easing:"cubic-bezier(.25,1.2,.4,1)",fill:"both"}));
  const c=$("#conf");c.innerHTML="";const cols=["#FF6964","#FFA353","#FFD066","#49DCC0","#59A7FF","#A889FF"];
- for(let i=0;i<40;i++){const e=document.createElement("i");e.style.left=(20+Math.random()*320)+"px";e.style.top="-10px";e.style.background=cols[i%6];c.appendChild(e);e.animate([{opacity:0,transform:"translateY(0) rotate(0)"},{opacity:1,offset:.1},{opacity:1,offset:.8},{opacity:0,transform:`translateY(${500+Math.random()*160}px) rotate(${360+Math.random()*360}deg)`}],{delay:4800+Math.random()*400,duration:1800+Math.random()*800,easing:"cubic-bezier(.2,.6,.4,1)",fill:"both"})}
- // brilho correndo no caminho depois de pronto
+ for(let i=0;i<40;i++){const e=document.createElement("i");e.style.left=(20+Math.random()*320)+"px";e.style.top="-10px";e.style.background=cols[i%6];c.appendChild(e);e.animate([{opacity:0,transform:"translateY(0) rotate(0)"},{opacity:1,offset:.1},{opacity:1,offset:.8},{opacity:0,transform:`translateY(${500+Math.random()*160}px) rotate(${360+Math.random()*360}deg)`}],{delay:5000*K+Math.random()*400,duration:2200+Math.random()*800,easing:"cubic-bezier(.2,.6,.4,1)",fill:"both"})}
  const p=$("#rotaS3"),L=p.getTotalLength();p.style.strokeDasharray=`${L*.14} ${L}`;p.style.opacity=".75";
- setTimeout(()=>{shineAnim=p.animate([{strokeDashoffset:L*.14+L},{strokeDashoffset:-L}],{duration:6000,iterations:Infinity,easing:"linear"})},3500);
+ setTimeout(()=>{shineAnim=p.animate([{strokeDashoffset:L*.14+L},{strokeDashoffset:-L}],{duration:7000,iterations:Infinity,easing:"linear"})},4600*K);
 }
 playA();playB();playC();playS();
 </script></body></html>
