@@ -663,7 +663,7 @@ export function CompartilharSheet({
                 }}
               >
                 <View style={{ transform: [{ scale: escala }], transformOrigin: "top left" }}>
-                  <View ref={ref} collapsable={false}>
+                  <View ref={ref} collapsable={false} style={{ width: W, height: H }}>
                     <Cartao c={c} forma={forma} relogio={retro ? relogio : undefined} />
                   </View>
                 </View>
