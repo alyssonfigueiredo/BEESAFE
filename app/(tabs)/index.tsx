@@ -18,6 +18,7 @@ import { PlaceCard } from "@/components/PlaceCard";
 import { RainbowLine } from "@/components/Rainbow";
 import { SearchField } from "@/components/SearchField";
 import { SemanaTransCard } from "@/components/SemanaTrans";
+import { RetrospectivaCard } from "@/components/gami/Retrospectiva";
 import { StatCard } from "@/components/StatCard";
 import { TourTarget } from "@/components/Tour";
 import { useAlgumNudgeVisivel } from "@/hooks/useDiscovery";
@@ -301,6 +302,7 @@ export default function HomeScreen() {
 
         {/* Semana da Visibilidade Trans: logo abaixo do cartão principal (pedido do Leandro, 14/11). */}
         <SemanaTransCard />
+        <RetrospectivaCard />
 
         {/* Gamificação: semana, cidade, caixinha e a medalha mais perto. Some se o banco não tiver. */}
         <View style={{ marginBottom: -4 }}>
