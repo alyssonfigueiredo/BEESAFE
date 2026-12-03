@@ -185,10 +185,16 @@ export function RetroCartao({ r, forma }: { r: Retrospectiva; forma: number }) {
       </View>
       {/* número do ano */}
       <View style={{ position: "absolute", top: 210, left: 26, right: 26 }}>
-        <Text className="font-body-bold text-ink" style={{ fontSize: 30, lineHeight: 34, letterSpacing: -1.2 }}>
-          <Text style={{ fontSize: 60, letterSpacing: -3 }}>{r.lugares}</Text> {r.lugares === 1 ? "lugar" : "lugares"}
-        </Text>
-        <Text className="font-body-bold text-ink" style={{ fontSize: 40, lineHeight: 44, letterSpacing: -1.6, marginTop: -6 }}>
+        {/* o número fica em Text próprio: aninhado num Text de lineHeight menor, o iOS corta o glifo em cima */}
+        <View style={{ flexDirection: "row", alignItems: "baseline", gap: 8 }}>
+          <Text className="font-body-bold text-ink" style={{ fontSize: 60, lineHeight: 64, letterSpacing: -3 }}>
+            {r.lugares}
+          </Text>
+          <Text className="font-body-bold text-ink" style={{ fontSize: 30, lineHeight: 36, letterSpacing: -1.2 }}>
+            {r.lugares === 1 ? "lugar" : "lugares"}
+          </Text>
+        </View>
+        <Text className="font-body-bold text-ink" style={{ fontSize: 40, lineHeight: 44, letterSpacing: -1.6, marginTop: -10 }}>
           {r.lugares === 1 ? "irisado" : "irisados"}
         </Text>
         {lugar && (
