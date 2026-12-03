@@ -1534,6 +1534,6 @@
   "primeiro_comentario": "appirisa.com.br",
   "aprovado": false,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-qual-irise.jpg",
-  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). Teste de personalidade com os 8 irises: frase-gatilho em segunda pessoa, depois o personagem. Análise: formato de 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Esperando o ok dele."
+  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). v2 em 03/12: a v1 em letreiro + poses estáticas ficou rápida demais (retorno dele); agora são 8 clipes gerados no Gemini (docs/clipes/irise-*.mp4), 4,5 s por irise, frase-gatilho em cima e nome no final, 46 s. Kai com zoom para esconder o logo do equipamento. Análise: formato 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Esperando o ok dele."
  }
 ]
