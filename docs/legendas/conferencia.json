@@ -1,10 +1,5 @@
 {
- "alertas": {
-  "__consulta__": {
-   "em": "2026-12-02T11:45:18.811Z",
-   "motivo": "consulta"
-  }
- },
+ "alertas": {},
  "confirmados": {
   "post-cardapio": {
    "permalink": "https://www.instagram.com/p/DfVkLZkjbCR/",
@@ -89,7 +84,12 @@
   "reels-grupo-sexta": {
    "permalink": "https://www.instagram.com/reel/DgRHu98B-3t/",
    "timestamp": "2026-11-28T01:54:25+0000",
-   "conferido_em": "2026-11-29T21:15:25.734Z"
+   "conferido_em": "2026-12-03T15:49:28.813Z"
+  },
+  "reels-eleitos": {
+   "permalink": "https://www.instagram.com/reel/DgdeZU0ByrV/",
+   "timestamp": "2026-12-02T21:03:19+0000",
+   "conferido_em": "2026-12-03T15:49:28.813Z"
   }
  }
 }
