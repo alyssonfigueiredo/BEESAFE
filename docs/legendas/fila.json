@@ -1538,7 +1538,18 @@
   "primeiro_comentario": "appirisa.com.br",
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-confra.jpg",
-  "nota": "Criado em 02/12 (plano de dezembro). Reels de reconhecimento com o clipe da cadeira vazia (Gemini, gerado pelo Leandro em 02/12). Análise: reels emocional com época foi o formato que mais gerou envio na conta; pede envio por DM. Esperando o ok dele. Aprovado no chat pelo Leandro em 02/12 (publicar 03/12 às 18h)."
+  "nota": "Criado em 02/12 (plano de dezembro). Reels de reconhecimento com o clipe da cadeira vazia (Gemini, gerado pelo Leandro em 02/12). Análise: reels emocional com época foi o formato que mais gerou envio na conta; pede envio por DM. Esperando o ok dele. Aprovado no chat pelo Leandro em 02/12 (publicar 03/12 às 18h).",
+  "publicado": true,
+  "publicado_em": "2026-12-03T21:02:38.844Z",
+  "media_id": "17924732283543965",
+  "confirmacao": {
+   "id": "17924732283543965",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DggDRLXBG_2/",
+   "timestamp": "2026-12-03T21:03:56+0000"
+  },
+  "confirmado": true,
+  "confirmado_em": "2026-12-03T21:04:04.283Z"
  },
  {
   "id": "carrossel-retrospectiva",
