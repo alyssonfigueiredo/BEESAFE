@@ -1,1500 +1,1517 @@
 [
- {
-  "id": "story-hoje",
-  "aprovado": false,
-  "quando": "2026-09-26T18:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-hoje.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "publicado_em": "2026-09-26T21:10:00.000Z",
-  "publicado_manual": "adesivo de link (bit.ly/appirisa), postado direto pelo app",
-  "confirmado": false,
-  "confirmado_erro": "undefined: Unsupported get request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
- },
- {
-  "id": "story-arcoiris",
-  "aprovado": false,
-  "quando": "2026-10-14T12:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-arcoiris.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Aprovado pelo Alysson, mas tem adesivo (caixa de pergunta) — precisa ir manual pelo app, igual story-hoje. Não deixar o script publicar sozinho."
- },
- {
-  "id": "carrossel-3",
-  "aprovado": true,
-  "quando": "2026-09-28T09:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/07.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/08.png"
-  ],
-  "legenda": "Quem registra tem medo de uma coisa: que alguém descubra que foi ela.\n\nPor isso a Irisa foi feita pra não saber quem você é.\n\nSem nome — seu relato aparece sem autor, pra quem lê, pro lugar, pra gente.\nSem perfil — não existe página de usuário, ninguém abre seu histórico.\nSem rastro — o ponto do relato de hoje sai deslocado, ninguém te acha pela localização.\n\nExcluir a conta apaga tudo, na hora, dentro do app. Anônimo de verdade não é promessa: é como o banco de dados foi construído.\n\nO que te faria registrar sem medo? Conta aqui embaixo — e salva esse post pra quando precisar explicar isso pra alguém. 🌈\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Anonimato",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "publicado_em": "2026-09-28T22:26:04.897Z",
-  "media_id": "18633766786028633",
-  "confirmacao": {
-   "id": "18633766786028633",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/Dd2QW7kF74h/",
-   "timestamp": "2026-09-28T22:27:10+0000"
+  {
+    "id": "story-hoje",
+    "aprovado": false,
+    "quando": "2026-09-26T18:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-hoje.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "publicado_em": "2026-09-26T21:10:00.000Z",
+    "publicado_manual": "adesivo de link (bit.ly/appirisa), postado direto pelo app",
+    "confirmado": false,
+    "confirmado_erro": "undefined: Unsupported get request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-09-28T22:27:14.943Z"
- },
- {
-  "id": "story-cidades",
-  "aprovado": true,
-  "quando": "2026-09-28T12:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-cidades.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "publicado_em": "2026-10-05T15:41:06.363Z",
-  "media_id": "17997170462825139",
-  "confirmacao": {
-   "id": "17997170462825139",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/4001322787223216448",
-   "timestamp": "2026-10-05T15:41:15+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "story-arcoiris",
+    "aprovado": false,
+    "quando": "2026-10-14T12:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-arcoiris.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Aprovado pelo Alysson, mas tem adesivo (caixa de pergunta) — precisa ir manual pelo app, igual story-hoje. Não deixar o script publicar sozinho."
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-05T15:41:18.968Z"
- },
- {
-  "id": "story-eixos",
-  "aprovado": true,
-  "quando": "2026-09-28T15:01:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-eixos.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "ultimo_erro": "***/media: Unsupported post request. Object with ID '***' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-  "publicado_em": "2026-09-28T18:23:46.921Z",
-  "media_id": "18108605300334854",
-  "confirmacao": {
-   "id": "18108605300334854",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/3996331237149509729",
-   "timestamp": "2026-09-28T18:23:53+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "carrossel-3",
+    "aprovado": true,
+    "quando": "2026-09-28T09:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/07.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-3/08.png"
+    ],
+    "legenda": "Quem registra tem medo de uma coisa: que alguém descubra que foi ela.\n\nPor isso a Irisa foi feita pra não saber quem você é.\n\nSem nome — seu relato aparece sem autor, pra quem lê, pro lugar, pra gente.\nSem perfil — não existe página de usuário, ninguém abre seu histórico.\nSem rastro — o ponto do relato de hoje sai deslocado, ninguém te acha pela localização.\n\nExcluir a conta apaga tudo, na hora, dentro do app. Anônimo de verdade não é promessa: é como o banco de dados foi construído.\n\nO que te faria registrar sem medo? Conta aqui embaixo — e salva esse post pra quando precisar explicar isso pra alguém. 🌈\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Anonimato",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "publicado_em": "2026-09-28T22:26:04.897Z",
+    "media_id": "18633766786028633",
+    "confirmacao": {
+      "id": "18633766786028633",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dd2QW7kF74h/",
+      "timestamp": "2026-09-28T22:27:10+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-09-28T22:27:14.943Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-09-28T18:30:26.642Z"
- },
- {
-  "id": "story-irisar",
-  "aprovado": false,
-  "quando": "2026-09-29T17:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-irisar/01.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "nota": "Tem adesivo de quiz (O que é irisar? → Dar cor a um lugar / Brilhar na balada / Sair do armário). Precisa ir manual pelo app; não deixar o script publicar sozinho. Detalhes em docs/legendas/story-irisar.md.",
-  "publicado_em": "2026-09-29T22:10:00.000Z",
-  "publicado_manual": "postado à mão pelo app",
-  "confirmado": false,
-  "confirmado_erro": "undefined: API access blocked."
- },
- {
-  "id": "post-irisar",
-  "aprovado": false,
-  "quando": "2026-09-29T18:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-irisar/01.png"
-  ],
-  "legenda": "Irisar: verbo.\n\nDar cor a um lugar respondendo quatro perguntas sobre como ele recebe a gente — atendimento, afeto, banheiro, clientela. Quem esteve lá responde. As respostas viram nota, e a nota vira cor.\n\nEstrela não diz nada pra gente. Cinco estrelas num lugar onde a recepção te olha torto continuam sendo cinco estrelas.\n\nQual lugar da sua cidade você irisaria hoje? 🌈\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Dicionario",
-  "primeiro_comentario": "bit.ly/appirisa",
-  "publicado": true,
-  "nota": "Publicação manual pelo app, decisão dele (29/09). Não deixar o script publicar sozinho.",
-  "publicado_em": "2026-09-29T22:10:00.000Z",
-  "publicado_manual": "postado à mão pelo app",
-  "confirmado": false,
-  "confirmado_erro": "undefined: API access blocked."
- },
- {
-  "id": "post-bemvinde",
-  "aprovado": true,
-  "quando": "2026-09-30T18:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-bemvinde/01.png"
-  ],
-  "legenda": "Uma escolha de palavra: bem-vinde.\n\n\"Bem-vindo\" deixa gente de fora. O mapa é de todo mundo que entra pela porta — e a linguagem do app segue essa regra em tudo: identificade, questionade, recebide.\n\nQual foi a primeira vez que alguém usou uma palavra assim com você? 🌈\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #BemVinde",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "tentativas": 1,
-  "nota": "Publicado à mão em 30/09 enquanto o token da Meta era trocado.",
-  "publicado_em": "2026-09-30T21:30:00.000Z",
-  "publicado_manual": "postado à mão pelo app (API bloqueada pelo token vazado)",
-  "confirmado": false,
-  "confirmado_erro": "publicação manual, sem media_id para conferir"
- },
- {
-  "id": "reels-apple",
-  "aprovado": false,
-  "quando": "2026-10-01T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [],
-  "legenda": "Não foi a gente que pintou a maçã. 🍎\n\nEla já era assim. Só tinham esquecido. 🌈\n\nÉ mais ou menos o que a Irisa faz com a sua cidade: o lugar não vira acolhedor porque a gente disse. Ele já era — faltava quem contasse. ✨\n\nAgora no iPhone. 📲 O link está na bio.\n\nQual vai ser o primeiro lugar que você vai irisar? 👇\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #iPhone",
-  "primeiro_comentario": "🔗 bit.ly/appirisa",
-  "publicado": true,
-  "publicado_em": "2026-10-01T22:00:00.000Z",
-  "publicado_manual": "Reels de lançamento no iOS (vídeo de desenho à mão, fecho 'A maçã já foi arco-íris'), postado direto pelo app",
-  "confirmado": false
- },
- {
-  "id": "story-01",
-  "aprovado": true,
-  "quando": "2026-10-02T12:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/01.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "publicado_em": "2026-10-05T15:41:06.363Z",
-  "media_id": "17911074270548721",
-  "confirmacao": {
-   "id": "17911074270548721",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/4001322885009195932",
-   "timestamp": "2026-10-05T15:41:23+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "story-cidades",
+    "aprovado": true,
+    "quando": "2026-09-28T12:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-cidades.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "publicado_em": "2026-10-05T15:41:06.363Z",
+    "media_id": "17997170462825139",
+    "confirmacao": {
+      "id": "17997170462825139",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/4001322787223216448",
+      "timestamp": "2026-10-05T15:41:15+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-05T15:41:18.968Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-05T15:41:26.167Z"
- },
- {
-  "id": "carrossel-4",
-  "aprovado": true,
-  "quando": "2026-10-02T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/07.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/08.png"
-  ],
-  "legenda": "Aconteceu agora. Quatro números que valem em qualquer cidade do Brasil — salva este post.\n\n190 e 192: polícia e SAMU. 100: denúncia de LGBTIfobia, 24h, de graça. 188: CVV, pra quem precisa conversar, a qualquer hora.\n\nNo app é um botão na tela inicial: toca, escolhe o número, liga — sem cadastro, sem tela no meio.\n\nDepois da emergência, a aba Apoio tem endereço e contato de cada serviço em Curitiba, Recife, João Pessoa, Joinville, Natal, Rio e São Paulo. Conferimos os contatos a cada seis meses.\n\nQual desses números você já conhecia? 🚨\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Disque100",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Remarcado: 01/10 saiu o reels de lançamento do iOS, postado à mão.",
-  "publicado_em": "2026-10-04T01:53:50.248Z",
-  "media_id": "18073525397496393",
-  "confirmacao": {
-   "id": "18073525397496393",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/DeDgGGIFBq5/",
-   "timestamp": "2026-10-04T01:54:48+0000"
+  {
+    "id": "story-eixos",
+    "aprovado": true,
+    "quando": "2026-09-28T15:01:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-eixos.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "ultimo_erro": "***/media: Unsupported post request. Object with ID '***' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "publicado_em": "2026-09-28T18:23:46.921Z",
+    "media_id": "18108605300334854",
+    "confirmacao": {
+      "id": "18108605300334854",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/3996331237149509729",
+      "timestamp": "2026-09-28T18:23:53+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-09-28T18:30:26.642Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-04T01:54:54.242Z"
- },
- {
-  "id": "story-02",
-  "aprovado": true,
-  "quando": "2026-10-06T12:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/02.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "publicado_em": "2026-10-06T16:10:50.901Z",
-  "media_id": "18343435882268824",
-  "confirmacao": {
-   "id": "18343435882268824",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/4002062533868042431",
-   "timestamp": "2026-10-06T16:11:00+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "story-irisar",
+    "aprovado": false,
+    "quando": "2026-09-29T17:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/story-irisar/01.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "nota": "Tem adesivo de quiz (O que é irisar? → Dar cor a um lugar / Brilhar na balada / Sair do armário). Precisa ir manual pelo app; não deixar o script publicar sozinho. Detalhes em docs/legendas/story-irisar.md.",
+    "publicado_em": "2026-09-29T22:10:00.000Z",
+    "publicado_manual": "postado à mão pelo app",
+    "confirmado": false,
+    "confirmado_erro": "undefined: API access blocked."
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-06T16:11:03.294Z"
- },
- {
-  "id": "reels-6",
-  "aprovado": true,
-  "quando": "2026-10-03T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-6.mp4"
-  ],
-  "legenda": "Você já soltou a mão em público?\n\nNa rua, quando o grupo se aproximou. No ônibus, quando alguém ficou olhando. Na porta do bar, antes de saber se dava.\n\nA gente está mapeando onde não precisa.\n\nComenta \"eu\" se já soltou. E manda para quem segurou a sua. 🌈\n\n#LGBTQIA #Orgulho #CasalLGBT #Irisa #Curitiba",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "publicado_em": "2026-10-03T22:21:18.642Z",
-  "media_id": "18093453287410400",
-  "confirmacao": {
-   "id": "18093453287410400",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DeDHrzkkp9n/",
-   "timestamp": "2026-10-03T22:21:50+0000"
+  {
+    "id": "post-irisar",
+    "aprovado": false,
+    "quando": "2026-09-29T18:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-irisar/01.png"
+    ],
+    "legenda": "Irisar: verbo.\n\nDar cor a um lugar respondendo quatro perguntas sobre como ele recebe a gente — atendimento, afeto, banheiro, clientela. Quem esteve lá responde. As respostas viram nota, e a nota vira cor.\n\nEstrela não diz nada pra gente. Cinco estrelas num lugar onde a recepção te olha torto continuam sendo cinco estrelas.\n\nQual lugar da sua cidade você irisaria hoje? 🌈\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Dicionario",
+    "primeiro_comentario": "bit.ly/appirisa",
+    "publicado": true,
+    "nota": "Publicação manual pelo app, decisão dele (29/09). Não deixar o script publicar sozinho.",
+    "publicado_em": "2026-09-29T22:10:00.000Z",
+    "publicado_manual": "postado à mão pelo app",
+    "confirmado": false,
+    "confirmado_erro": "undefined: API access blocked."
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-03T22:22:00.509Z",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-6.jpg"
- },
- {
-  "id": "story-03",
-  "aprovado": true,
-  "quando": "2026-10-03T12:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/03.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "publicar_agora": true,
-  "nota": "Publicar agora (pedido dele, 03/10): furou a fila pro horário de hoje. STORY é sempre manual.",
-  "publicado_em": "2026-10-03T17:55:28.053Z",
-  "media_id": "18097785689356462",
-  "confirmacao": {
-   "id": "18097785689356462",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/3999940864180539225",
-   "timestamp": "2026-10-03T17:55:36+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "post-bemvinde",
+    "aprovado": true,
+    "quando": "2026-09-30T18:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-bemvinde/01.png"
+    ],
+    "legenda": "Uma escolha de palavra: bem-vinde.\n\n\"Bem-vindo\" deixa gente de fora. O mapa é de todo mundo que entra pela porta — e a linguagem do app segue essa regra em tudo: identificade, questionade, recebide.\n\nQual foi a primeira vez que alguém usou uma palavra assim com você? 🌈\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #BemVinde",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "tentativas": 1,
+    "nota": "Publicado à mão em 30/09 enquanto o token da Meta era trocado.",
+    "publicado_em": "2026-09-30T21:30:00.000Z",
+    "publicado_manual": "postado à mão pelo app (API bloqueada pelo token vazado)",
+    "confirmado": false,
+    "confirmado_erro": "publicação manual, sem media_id para conferir"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-03T17:55:39.126Z"
- },
- {
-  "id": "carrossel-5",
-  "aprovado": true,
-  "quando": "2026-10-04T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/07.png"
-  ],
-  "legenda": "Uma dúvida que todo mundo tem: se rolou uma confusão perto de um bar, a culpa é do bar?\n\nNão. A violência acontece no beco, na praça, no ponto de ônibus — quem está perto não é culpado por ela.\n\nA regra da Irisa, em duas frases: o lugar recebe cor (quatro perguntas, respondidas por quem entrou — atendimento, afeto, banheiro, clientela) e a rua recebe aviso (relatos num raio de 100 m viram nível de atenção da região, visível no mapa e na ficha do bairro).\n\nA nota só cai quando o relato aponta o lugar. Fora disso, o bar aparece com o contexto da região — nunca com a punição. E sem relato não quer dizer sem violência: quer dizer que ninguém registrou ainda. Por isso a Irisa nunca diz \"aqui é tranquilo\".\n\nOs dois juntos fazem o mapa. Um sem o outro é metade da história.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #LGBTfobia",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "publicado_em": "2026-10-05T00:33:38.813Z",
-  "media_id": "18135341146642980",
-  "confirmacao": {
-   "id": "18135341146642980",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/DeF7szZjN7V/",
-   "timestamp": "2026-10-05T00:34:28+0000"
+  {
+    "id": "reels-apple",
+    "aprovado": false,
+    "quando": "2026-10-01T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [],
+    "legenda": "Não foi a gente que pintou a maçã. 🍎\n\nEla já era assim. Só tinham esquecido. 🌈\n\nÉ mais ou menos o que a Irisa faz com a sua cidade: o lugar não vira acolhedor porque a gente disse. Ele já era — faltava quem contasse. ✨\n\nAgora no iPhone. 📲 O link está na bio.\n\nQual vai ser o primeiro lugar que você vai irisar? 👇\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #iPhone",
+    "primeiro_comentario": "🔗 bit.ly/appirisa",
+    "publicado": true,
+    "publicado_em": "2026-10-01T22:00:00.000Z",
+    "publicado_manual": "Reels de lançamento no iOS (vídeo de desenho à mão, fecho 'A maçã já foi arco-íris'), postado direto pelo app",
+    "confirmado": false
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-05T00:34:37.565Z"
- },
- {
-  "id": "story-04",
-  "aprovado": false,
-  "quando": "2026-10-16T12:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/04.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false
- },
- {
-  "id": "story-05",
-  "aprovado": true,
-  "quando": "2026-10-04T09:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/05-urna.jpg"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "nota": "Dia da eleição (pedido e aprovado por ele no chat, 03/10). Arte da urna com arco-íris, enviada por ele em 03/10 — substitui a lâmina gerada em stories-2.html. Sem citar partido/candidato. Sem adesivo, publicação automática pelo robô igual as outras stories-2.",
-  "publicado_em": "2026-10-04T13:17:18.452Z",
-  "media_id": "18040767230831938",
-  "confirmacao": {
-   "id": "18040767230831938",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/4000525629631885551",
-   "timestamp": "2026-10-04T13:17:23+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "story-01",
+    "aprovado": true,
+    "quando": "2026-10-02T12:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/01.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "publicado_em": "2026-10-05T15:41:06.363Z",
+    "media_id": "17911074270548721",
+    "confirmacao": {
+      "id": "17911074270548721",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/4001322885009195932",
+      "timestamp": "2026-10-05T15:41:23+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-05T15:41:26.167Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-04T13:17:27.075Z"
- },
- {
-  "id": "reels-9",
-  "aprovado": false,
-  "quando": "2026-10-31T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-9.mp4"
-  ],
-  "legenda": "Sua cidade está no mapa?\n\nCuritiba, Recife, João Pessoa, Joinville, Natal, São Paulo e Rio já estão. A próxima sai dos comentários.\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Na App Store e no Google Play.\n\nComenta a sua cidade. 🌈\n\n#LGBTQIA #Orgulho #AppLGBT #Irisa #Curitiba",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-9.jpg"
- },
- {
-  "id": "carrossel-6",
-  "aprovado": false,
-  "quando": "2026-10-23T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/07.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/08.png"
-  ],
-  "legenda": "O que perguntam no direct. Seis dúvidas sobre a Irisa, respondidas sem rodeio.\n\n\"Se eu registrar, o bar fica sabendo que fui eu.\" Mito. Ninguém vê quem registrou — nem o bar, nem outra pessoa, nem a gente.\n\n\"Preciso criar perfil, colocar foto, nome…\" Mito. Só um e-mail pra conta existir.\n\n\"Se um bairro não tem relato, ele é tranquilo.\" Mito. Sem relato quer dizer que ninguém registrou ainda — o app nunca diz \"região tranquila\", de propósito.\n\n\"Um lugar só ganha selo depois de cinco avaliações.\" Verdade. Antes disso ele mostra a nota que já tem, mas sem selo.\n\n\"Relato na esquina derruba a nota do bar.\" Mito. Na esquina, vira aviso da região.\n\n\"Só tem no iPhone.\" Mito: está nas duas lojas, App Store e Google Play, aberta pra todo mundo.\n\nManda nos comentários: qual mito você também já acreditou? A próxima rodada sai daqui. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #MitoOuVerdade",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false
- },
- {
-  "id": "reels-7",
-  "aprovado": false,
-  "quando": "2026-10-20T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-7.mp4"
-  ],
-  "legenda": "Mudei de calçada 4 vezes hoje.\n\nGrupo na esquina. Ponto de ônibus de noite. Um carro que diminuiu. A rua do bar, sempre a rua do bar.\n\nNinguém conta. Então ninguém sabe.\n\nUm app da comunidade está juntando essas ruas num mapa, sem nome e sem perfil. Quantas vezes você mudou hoje? 🌈\n\n#LGBTQIA #Orgulho #LGBTfobia #Irisa #Curitiba",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-7.jpg"
- },
- {
-  "id": "carrossel-7",
-  "aprovado": true,
-  "quando": "2026-11-12T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/07.png"
-  ],
-  "legenda": "Dá pra saber como é um bairro antes de chegar?\n\nA ficha do bairro é onde os dois lados do mapa se encontram: os lugares avaliados pela comunidade e os relatos registrados na região, numa tela só.\n\nEla mostra o total de relatos (e quantos foram graves), o tipo, onde e quando aconteceram, e o nível de atenção da área — atenção ou alerta, pelo peso dos relatos nos últimos 180 dias. Os lugares que já têm nota de acolhimento aparecem primeiro.\n\nUma coisa que ela nunca diz: que um bairro sem relato é um bairro seguro. Sem relato quer dizer que ninguém registrou ainda — dizer o contrário seria a falha mais perigosa que o app poderia cometer.\n\nJá testou a ficha do seu bairro? Abre o app, confere e comenta o que apareceu. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Curitiba",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "publicado_em": "2026-11-12T22:38:43.376Z",
-  "media_id": "18145186780606946",
-  "confirmacao": {
-   "id": "18145186780606946",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/DfqJkcTmo4x/",
-   "timestamp": "2026-11-12T22:39:46+0000"
+  {
+    "id": "carrossel-4",
+    "aprovado": true,
+    "quando": "2026-10-02T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/07.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-4/08.png"
+    ],
+    "legenda": "Aconteceu agora. Quatro números que valem em qualquer cidade do Brasil — salva este post.\n\n190 e 192: polícia e SAMU. 100: denúncia de LGBTIfobia, 24h, de graça. 188: CVV, pra quem precisa conversar, a qualquer hora.\n\nNo app é um botão na tela inicial: toca, escolhe o número, liga — sem cadastro, sem tela no meio.\n\nDepois da emergência, a aba Apoio tem endereço e contato de cada serviço em Curitiba, Recife, João Pessoa, Joinville, Natal, Rio e São Paulo. Conferimos os contatos a cada seis meses.\n\nQual desses números você já conhecia? 🚨\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Disque100",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Remarcado: 01/10 saiu o reels de lançamento do iOS, postado à mão.",
+    "publicado_em": "2026-10-04T01:53:50.248Z",
+    "media_id": "18073525397496393",
+    "confirmacao": {
+      "id": "18073525397496393",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DeDgGGIFBq5/",
+      "timestamp": "2026-10-04T01:54:48+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-04T01:54:54.242Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-12T22:39:52.920Z"
- },
- {
-  "id": "reels-8",
-  "aprovado": false,
-  "quando": "2026-10-24T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-8.mp4"
-  ],
-  "legenda": "A bandeira na porta não diz nada.\n\nO que diz é o garçom, o banheiro e a mesa ao lado. Quem te tratou bem, se deu para ficar à vontade, quem estava lá dentro.\n\nBandeira é promessa. Cor é medida. Um lugar só ganha cor quando quem esteve lá responde.\n\nConcorda, ou para você a bandeira já basta? Comenta. 🌈\n\n#LGBTQIA #Orgulho #BarLGBT #Irisa #Curitiba",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-8.jpg"
- },
- {
-  "id": "carrossel-8",
-  "aprovado": true,
-  "quando": "2026-10-13T16:15:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/07.png"
-  ],
-  "legenda": "Sair do armário é um dia. Escolher onde ir de mão dada é todo fim de semana.\n\n11 de outubro é o Dia de Sair do Armário. E a Irisa quer falar do lado de fora da porta: o bar, o café, o hotel, o banheiro.\n\nNão é fase. É endereço.\n\nAntes, a pergunta ficava no grupo: \"aquele lugar é de boa pra gente?\". Agora quem esteve lá responde em quatro perguntas: atendimento, afeto, banheiro, clientela.\n\nNão é a bandeira na porta que diz. É a gente.\n\nE se hoje ainda não dá para sair do armário, você também conta: sem nome, sem perfil, ninguém sabe quem avaliou.\n\nQual foi o primeiro lugar onde você se sentiu bem-vinde depois de sair do armário? Conta aqui. 🌈\n\nO link está na bio. Na App Store. Android em fase de testes.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #DiaDeSairDoArmário",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "arquivado": true,
-  "publicado_em": "2026-10-13T21:26:46.012Z",
-  "media_id": "18135957799631676",
-  "confirmacao": {
-   "id": "18135957799631676",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/DecxdxyDQpS/",
-   "timestamp": "2026-10-13T21:27:36+0000"
+  {
+    "id": "story-02",
+    "aprovado": true,
+    "quando": "2026-10-06T12:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/02.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "publicado_em": "2026-10-06T16:10:50.901Z",
+    "media_id": "18343435882268824",
+    "confirmacao": {
+      "id": "18343435882268824",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/4002062533868042431",
+      "timestamp": "2026-10-06T16:11:00+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-06T16:11:03.294Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-13T21:27:43.166Z"
- },
- {
-  "id": "reels-ombro",
-  "aprovado": false,
-  "quando": "2026-10-12T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-ombro.mp4"
-  ],
-  "legenda": "Tem um momento exato em que o corpo relaxa.\n\nNão é a bebida. É perceber que ali, naquela mesa, ninguém tá contando quantas vezes vocês se tocaram.\n\nIsso tem nome: acolhimento. E devia acontecer em qualquer lugar, não só naquele.\n\nOnde foi a última vez que seu ombro relaxou assim? Comenta. 🌈\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Acolhimento",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "arquivado": true,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-ombro.jpg"
- },
- {
-  "id": "carrossel-9",
-  "aprovado": false,
-  "quando": "2026-10-13T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/06.png"
-  ],
-  "legenda": "3 coisas que ninguém te conta sobre viajar em casal.\n\n1. A reserva. \"Cama de casal ou duas de solteiro?\" vem no check-in, na frente de todo mundo. Um hotel que insiste já respondeu por si.\n2. O café da manhã. Ninguém fala nada, mas todo mundo olha. Clientela é um dos quatro eixos da Irisa por isso.\n3. A rua do hotel. O hotel pode ser ótimo e a quadra, não. O lugar recebe cor, a rua recebe aviso: você olha os dois antes de reservar.\n\nQuem esteve lá responde: atendimento, afeto, banheiro, clientela.\n\nQual hotel te tratou como casal? Conta aqui e salva para quem vai viajar. 🌈\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #CasalLGBT #ViagemLGBT",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "arquivado": true
- },
- {
-  "id": "reels-nota",
-  "aprovado": false,
-  "quando": "2026-10-14T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-nota.mp4"
-  ],
-  "legenda": "Uma nota de cinco estrelas não muda a vida de ninguém.\n\nMas um \"atendimento\", um \"afeto\" bem marcado, numa sexta-feira — isso já é o \"pode ir\" que alguém precisava antes de sair de casa.\n\nSua nota de hoje é a coragem de alguém amanhã.\n\nJá avaliou o lugar que te acolheu? Comenta. 🌈\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Avaliacao",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "arquivado": true,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-nota.jpg"
- },
- {
-  "id": "carrossel-10",
-  "aprovado": true,
-  "quando": "2026-10-19T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/07.png"
-  ],
-  "legenda": "Por que banheiro pesa 25% da nota?\n\nPorque para muita gente é a parte do lugar que decide se dá para ficar.\n\nNa Irisa, quem esteve lá responde quatro perguntas — e cada uma pesa diferente:\n\nAtendimento, 30%. O garçom que trata vocês como casal, ou o que chama de \"amigos\". É a primeira coisa que acontece e a que mais pesa.\n\nAfeto, 30%. Se dá para dar a mão sem medir a sala antes. Pesa igual ao atendimento porque é por isso que a gente sai de casa.\n\nBanheiro, 25%. Para pessoa trans e não-binárie, escolher a porta é a parte mais tensa do lugar. Por isso vale um quarto da nota, não uma nota de rodapé.\n\nClientela, 15%. O bar pode treinar a equipe, mas não escolhe quem senta ali. Conta, mas não é culpa do lugar.\n\nAs quatro viram uma nota só. E a nota vira cor.\n\nQual desses quatro pesa mais pra você? Comenta aqui embaixo — a gente leva em conta na hora de ajustar os pesos. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Acolhimento",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "confirmado": true,
-  "publicado_em": "2026-10-20T00:58:14.645Z",
-  "media_id": "18116614357999524",
-  "confirmacao": {
-   "id": "18116614357999524",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/Desmay2DhI8/",
-   "timestamp": "2026-10-20T00:58:52+0000"
+  {
+    "id": "reels-6",
+    "aprovado": true,
+    "quando": "2026-10-03T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-6.mp4"
+    ],
+    "legenda": "Você já soltou a mão em público?\n\nNa rua, quando o grupo se aproximou. No ônibus, quando alguém ficou olhando. Na porta do bar, antes de saber se dava.\n\nA gente está mapeando onde não precisa.\n\nComenta \"eu\" se já soltou. E manda para quem segurou a sua. 🌈\n\n#LGBTQIA #Orgulho #CasalLGBT #Irisa #Curitiba",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "publicado_em": "2026-10-03T22:21:18.642Z",
+    "media_id": "18093453287410400",
+    "confirmacao": {
+      "id": "18093453287410400",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DeDHrzkkp9n/",
+      "timestamp": "2026-10-03T22:21:50+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-03T22:22:00.509Z",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-6.jpg"
   },
-  "confirmado_em": "2026-10-20T00:59:01.951Z"
- },
- {
-  "id": "reels-olhar",
-  "aprovado": false,
-  "quando": "2026-10-16T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-olhar.mp4"
-  ],
-  "legenda": "Duas pessoas que nunca se falaram se olham do outro lado do salão.\n\nNão precisa de mais nada — os dois já sabem, sem perguntar, que ali os dois são bem-vindes.\n\nIsso não devia ser sorte. Devia ser informação.\n\nJá teve esse olhar com um estranho, num lugar bom? Comenta. 🌈\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Acolhimento",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "arquivado": true,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-olhar.jpg"
- },
- {
-  "id": "carrossel-11",
-  "aprovado": true,
-  "quando": "2026-10-21T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/07.png"
-  ],
-  "legenda": "O que a Irisa não tem. De propósito.\n\nCinco coisas que todo mundo pediu e a gente decidiu não fazer:\n\nLista de lugar LGBT. Uma lista pública de onde a gente se reúne é um mapa pronto para quem quer nos achar. O selo vem do acolhimento, nunca de um rótulo na ficha.\n\nSelo de região tranquila. Sem relato não quer dizer sem violência. Quer dizer que ninguém registrou ainda — e dizer o contrário seria a falha mais perigosa que o app poderia cometer.\n\nCheck-in no feed. Você pode ganhar medalha e subir de nível avaliando — mas nenhuma delas mostra o lugar, a hora ou pra quem você foi. O que você fez fica com você.\n\nFiltro de bar por alerta. O relato acontece no beco, na praça, no ponto de ônibus. Filtrar bar por isso faria a violência parecer atributo do lugar e puniria quem só está perto.\n\nEstrela. Cinco estrelas num lugar onde a recepção te olha torto continuam sendo cinco estrelas. Cor é medida: quatro perguntas, respondidas por quem entrou.\n\nQual dessas cinco você não sabia? Comenta aqui — e salva este post para quando alguém perguntar por que o app não tem lista. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Anonimato",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "confirmado": true,
-  "publicado_em": "2026-10-22T00:29:52.364Z",
-  "media_id": "18038164325842388",
-  "confirmacao": {
-   "id": "18038164325842388",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/Dexsw-rjs2P/",
-   "timestamp": "2026-10-22T00:30:33+0000"
+  {
+    "id": "story-03",
+    "aprovado": true,
+    "quando": "2026-10-03T12:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/03.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "publicar_agora": true,
+    "nota": "Publicar agora (pedido dele, 03/10): furou a fila pro horário de hoje. STORY é sempre manual.",
+    "publicado_em": "2026-10-03T17:55:28.053Z",
+    "media_id": "18097785689356462",
+    "confirmacao": {
+      "id": "18097785689356462",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/3999940864180539225",
+      "timestamp": "2026-10-03T17:55:36+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-03T17:55:39.126Z"
   },
-  "confirmado_em": "2026-10-22T00:30:44.077Z"
- },
- {
-  "id": "reels-3",
-  "aprovado": true,
-  "quando": "2026-10-29T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-3.mp4"
-  ],
-  "legenda": "Aconteceu na esquina do bar. A culpa é do bar?\n\nNão. A violência foi na rua. Quem estava lá dentro sendo bem tratade não tem culpa.\n\nNa Irisa a regra é uma só:\no lugar recebe cor, a rua recebe aviso.\n\nRelatos num raio de 100 m viram nível da região:\nAtenção: 1 a 3 relatos em 180 dias.\nAlerta: 4 ou mais, ou um grave.\n\nO bar mantém a nota. Quem vai passar por ali recebe o aviso.\n\nE o mapa nunca vai dizer \"região tranquila\". Sem relato não é rua tranquila. É ninguém registrando.\n\nRegistrar leva um minuto. Sem nome, sem perfil, sem rastro.\n\nVocê já deixou de passar por algum lugar por medo? Comenta. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #LGBTfobia",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "publicado_em": "2026-10-30T01:43:37.246Z",
-  "media_id": "17939685387124498",
-  "confirmacao": {
-   "id": "17939685387124498",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DfGbhwGgIv3/",
-   "timestamp": "2026-10-30T01:44:22+0000"
+  {
+    "id": "carrossel-5",
+    "aprovado": true,
+    "quando": "2026-10-04T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-5/07.png"
+    ],
+    "legenda": "Uma dúvida que todo mundo tem: se rolou uma confusão perto de um bar, a culpa é do bar?\n\nNão. A violência acontece no beco, na praça, no ponto de ônibus — quem está perto não é culpado por ela.\n\nA regra da Irisa, em duas frases: o lugar recebe cor (quatro perguntas, respondidas por quem entrou — atendimento, afeto, banheiro, clientela) e a rua recebe aviso (relatos num raio de 100 m viram nível de atenção da região, visível no mapa e na ficha do bairro).\n\nA nota só cai quando o relato aponta o lugar. Fora disso, o bar aparece com o contexto da região — nunca com a punição. E sem relato não quer dizer sem violência: quer dizer que ninguém registrou ainda. Por isso a Irisa nunca diz \"aqui é tranquilo\".\n\nOs dois juntos fazem o mapa. Um sem o outro é metade da história.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #LGBTfobia",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "publicado_em": "2026-10-05T00:33:38.813Z",
+    "media_id": "18135341146642980",
+    "confirmacao": {
+      "id": "18135341146642980",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DeF7szZjN7V/",
+      "timestamp": "2026-10-05T00:34:28+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-05T00:34:37.565Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-30T01:44:34.000Z",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-3.jpg"
- },
- {
-  "id": "reels-4",
-  "aprovado": false,
-  "quando": "2026-10-30T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-4.mp4"
-  ],
-  "legenda": "Quem registra tem medo de uma coisa: ser identificade.\n\nPor isso a Irisa foi feita para não saber quem você é.\n\nSem nome: o relato aparece sem autor. A tabela pública nem tem a coluna.\nSem perfil: não existe página de usuário. Ninguém abre seu histórico.\nSem rastro: relato de hoje aparece com o ponto deslocado uns 100 metros.\n\nO que a gente guarda: um e-mail para a conta existir, a cidade e o bairro do relato. Nada mais. Não vazamos o que não existe.\n\nRegistrar leva um minuto. Onde e a que hora são opcionais: você conta o que conseguir contar.\n\nSe aconteceu, registra. Por quem vem depois. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Anonimato",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-4.jpg"
- },
- {
-  "id": "reels-5",
-  "aprovado": false,
-  "quando": "2026-10-26T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-5.mp4"
-  ],
-  "legenda": "Quantos relatos tem o seu bairro? Você não sabe. Ninguém sabe. Isso é o problema.\n\nE zero não quer dizer bairro tranquilo. Quer dizer que ninguém registrou. Por isso a Irisa nunca dá selo de \"região tranquila\".\n\nA ficha do bairro junta os dois lados:\nquantos relatos em 180 dias, quantos graves, de que tipo e a que hora;\ne os lugares do bairro, avaliados primeiro. Os sem nota esperam você irisar.\n\nCada relato é anônimo. Cada bairro ganha uma ficha.\n\nComece pelo seu bairro: um lugar irisado ou um relato, um minuto, e a ficha deixa de ser zero.\n\nQual é o seu bairro? Comenta que a gente conta quantos lugares já estão no mapa por lá. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #LGBTfobia",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-5.jpg"
- },
- {
-  "id": "carrossel-12",
-  "aprovado": false,
-  "quando": "2026-10-13T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/05.png"
-  ],
-  "legenda": "A Irisa ganhou um joguinho. Sem perder a seriedade.\n\nQuem usa continua fazendo a mesma coisa: avaliando lugar, registrando relato. Só que agora isso acende um gomo no seu anel — 48 ao todo, sem sequência diária: a semana conta inteira, não cada dia sozinho.\n\nTem nome novo pra cada fase (Curiose, Entendide, Irisade…) e 32 medalhas escondidas, uma pra cada jeito de usar o app.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Conquistas",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false
- },
- {
-  "id": "carrossel-15",
-  "aprovado": false,
-  "quando": "2026-10-17T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/07.png"
-  ],
-  "legenda": "De Curiose a Patrimônio LGBTQIA+.\n\nOito jeitos de chamar quem usa a Irisa, calculados pelo seu anel de 48 gomos. Sem corrida, sem ranking público — só a sua evolução, no seu Perfil.\n\nEm qual desses oito você já tá?\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Evolucao",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false
- },
- {
-  "id": "carrossel-13",
-  "aprovado": false,
-  "quando": "2026-10-15T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/07.png"
-  ],
-  "legenda": "32 medalhas. Nenhuma por sorte.\n\nCada uma vem de um jeito diferente de ajudar o mapa: primeira avaliação, acender o selo de um lugar, consultar a ficha do bairro antes de sair, abrir o app sem precisar ser todo dia, conhecer vários bairros.\n\nQual dessas seis você quer destravar primeiro? Comenta aqui.\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Medalhas",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false
- },
- {
-  "id": "carrossel-14",
-  "aprovado": false,
-  "quando": "2026-10-27T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/05.png"
-  ],
-  "legenda": "Ganhou uma medalha? Mostra.\n\nToda conquista nova tem um botão: compartilhar no seu story. O cartão já vem pronto — sem apelido, sem o lugar, sem relato, nunca. Um toque e cai direto no Instagram.\n\nDesbloqueou algo essa semana? Posta o seu e marca a gente.\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Compartilhe",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false
- },
- {
-  "id": "reels-10",
-  "aprovado": false,
-  "quando": "2026-10-14T19:00:00-03:00",
-  "tipo": "REELS",
-  "video": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-10.mp4",
-  "legenda": "A Irisa mal chegou e já vem novidade. 🌈\n\nConquistas, medalhas, uma evolução que cresce com você — já disponível pra todo mundo, iPhone e Android.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Conquistas",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false
- },
- {
-  "id": "reels-queroir",
-  "aprovado": false,
-  "quando": "2026-10-18T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-queroir.mp4"
-  ],
-  "legenda": "Aquele lugar que você guarda no print e nunca vai?\n\nAgora ele tem lugar: toca no coração e ele entra no seu Quero ir, com o caminho pronto e uma camada só sua no mapa. Foi lá e avaliou? Ele passa sozinho pra \"Já fui\".\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Nas duas lojas: App Store e Google Play.\n\nManda esse reels pra quem sai com você. 🌈\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #QueroIr",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-queroir.jpg"
- },
- {
-  "id": "reels-mural",
-  "aprovado": false,
-  "quando": "2026-10-22T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-mural.mp4"
-  ],
-  "legenda": "Tem dia que a gente só precisa de um \"tô contigo\".\n\nO mural da Irisa tem seis reações desenhadas pra gente — Te abraço, Arrasou, Tô contigo, Sinto muito, Acendeu, Mais cor — a pergunta da semana e o jeito Anônimo de publicar. Sem seguidor, sem mensagem direta.\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Na App Store e no Google Play.\n\nResponde aqui nos comentários: qual lugar te fez sentir em casa? 🌈\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Acolhimento",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-mural.jpg"
- },
- {
-  "id": "reels-suascores",
-  "aprovado": true,
-  "quando": "2026-10-27T22:59:08.000Z",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-suascores.mp4"
-  ],
-  "legenda": "Sabe quem lê a sua avaliação?\n\nVocê responde quatro perguntas em um minuto — e a avaliação fica acesa no mapa pra quem vem depois. Em Suas cores, no seu perfil, o app te mostra o rastro: os lugares que você coloriu, os bairros que alcançou e quem abriu a ficha depois de você.\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Na App Store e no Google Play.\n\nConta aqui: qual foi o último lugar que você coloriu? 🌈\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #SuasCores",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "publicado_em": "2026-10-27T23:00:12.077Z",
-  "media_id": "18021708425945074",
-  "confirmacao": {
-   "id": "18021708425945074",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DfA_NeWFMYu/",
-   "timestamp": "2026-10-27T23:00:43+0000"
+  {
+    "id": "story-04",
+    "aprovado": false,
+    "quando": "2026-10-16T12:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/04.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false
   },
-  "confirmado": true,
-  "confirmado_em": "2026-10-27T23:00:50.168Z",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-suascores.jpg"
- },
- {
-  "id": "reels-irises",
-  "aprovado": false,
-  "quando": "2026-11-01T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-irises.mp4"
-  ],
-  "legenda": "Andar pela cidade não precisa ser sozinhe.\n\nAs irises chegaram: oito personagens pra você escolher quem caminha com você. Ile mora no seu Início, traz a missão do dia, avisa quando falta pouco pra uma conquista e sugere lugar de verdade, do mapa — irise não inventa endereço.\n\nKai, Léo, Ali, Bento, Dante, Rafa, Yara e Dandara.\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Na App Store e no Google Play.\n\nComenta: qual é a sua? 🌈\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Irises",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-irises.jpg"
- },
- {
-  "id": "reels-anuncio-irises",
-  "aprovado": false,
-  "publicado": false,
-  "tipo": "REELS",
-  "quando": "2026-10-16T19:00:00-03:00",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-anuncio-irises.mp4"
-  ],
-  "legenda": "Andar pela cidade não precisa ser sozinhe. 🚶🌈\n\n✨ As irises chegaram: oito personagens pra você escolher quem caminha com você.\n\n📱 Fica na sua tela inicial, te esperando\n📬 Traz a missão do dia\n🏅 Avisa quando falta pouco pra uma conquista\n📍 Sugere lugar de verdade, do mapa — irise não inventa endereço\n\nKai, Léo, Ali, Bento, Dante, Rafa, Yara e Dandara. 💛\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. 🗺️\n🍎 App Store · 🤖 Google Play\n\n💬 Comenta: qual é a sua?\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Irises",
-  "primeiro_comentario": "appirisa.com.br",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-anuncio-irises.jpg"
- },
- {
-  "id": "post-cardapio",
-  "aprovado": true,
-  "quando": "2026-11-04T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-cardapio/01.png"
-  ],
-  "legenda": "Antes do cardápio, a pergunta de sempre.\nNa Irisa, quem esteve lá responde: atendimento, afeto, banheiro e clientela.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #BemVinde",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "publicado_em": "2026-11-04T22:48:04.211Z",
-  "media_id": "18024212252929332",
-  "confirmacao": {
-   "id": "18024212252929332",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/p/DfVkLZkjbCR/",
-   "timestamp": "2026-11-04T22:48:13+0000"
+  {
+    "id": "story-05",
+    "aprovado": true,
+    "quando": "2026-10-04T09:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-2/05-urna.jpg"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "nota": "Dia da eleição (pedido e aprovado por ele no chat, 03/10). Arte da urna com arco-íris, enviada por ele em 03/10 — substitui a lâmina gerada em stories-2.html. Sem citar partido/candidato. Sem adesivo, publicação automática pelo robô igual as outras stories-2.",
+    "publicado_em": "2026-10-04T13:17:18.452Z",
+    "media_id": "18040767230831938",
+    "confirmacao": {
+      "id": "18040767230831938",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/4000525629631885551",
+      "timestamp": "2026-10-04T13:17:23+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-04T13:17:27.075Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-04T22:48:17.374Z"
- },
- {
-  "id": "story-enquete-pesquisa",
-  "aprovado": false,
-  "arquivado": true,
-  "quando": "2026-11-04T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-03-enquete-pesquisa.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo ENQUETE (Sim, sempre / Só se for novo). A área tracejada é onde ele vai."
- },
- {
-  "id": "reels-quero-ir",
-  "aprovado": true,
-  "quando": "2026-11-05T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-quero-ir.mp4"
-  ],
-  "legenda": "Chegou o Quero ir.\nViu um lugar com cara de casa? Toca no coração e ele fica guardado.\nQuando você for e avaliar, ele vai pra Já fui sozinho.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Novidade",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "publicado_em": "2026-11-05T23:52:57.363Z",
-  "media_id": "18091703894248823",
-  "confirmacao": {
-   "id": "18091703894248823",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DfYQZocDWDC/",
-   "timestamp": "2026-11-05T23:53:24+0000"
+  {
+    "id": "reels-9",
+    "aprovado": false,
+    "quando": "2026-10-31T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-9.mp4"
+    ],
+    "legenda": "Sua cidade está no mapa?\n\nCuritiba, Recife, João Pessoa, Joinville, Natal, São Paulo e Rio já estão. A próxima sai dos comentários.\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Na App Store e no Google Play.\n\nComenta a sua cidade. 🌈\n\n#LGBTQIA #Orgulho #AppLGBT #Irisa #Curitiba",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-9.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-05T23:53:32.996Z",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-quero-ir.jpg"
- },
- {
-  "id": "story-quiz-quero-ir",
-  "aprovado": false,
-  "quando": "2026-11-05T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-05-quiz-quero-ir.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo QUIZ (Na ficha do lugar = certa / No mapa / No perfil) + adesivo de LINK. A área tracejada é onde ele vai."
- },
- {
-  "id": "reels-grupo-sexta",
-  "aprovado": true,
-  "quando": "2026-11-27T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-grupo-sexta.mp4"
-  ],
-  "legenda": "Todo grupo tem essa conversa na sexta.\nManda pro seu e resolve antes.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Sextou",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-grupo-sexta.jpg",
-  "publicado_em": "2026-11-28T01:53:54.044Z",
-  "media_id": "17971273143209360",
-  "confirmacao": {
-   "id": "17971273143209360",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DgRHu98B-3t/",
-   "timestamp": "2026-11-28T01:54:25+0000"
+  {
+    "id": "carrossel-6",
+    "aprovado": false,
+    "quando": "2026-10-23T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/07.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-6/08.png"
+    ],
+    "legenda": "O que perguntam no direct. Seis dúvidas sobre a Irisa, respondidas sem rodeio.\n\n\"Se eu registrar, o bar fica sabendo que fui eu.\" Mito. Ninguém vê quem registrou — nem o bar, nem outra pessoa, nem a gente.\n\n\"Preciso criar perfil, colocar foto, nome…\" Mito. Só um e-mail pra conta existir.\n\n\"Se um bairro não tem relato, ele é tranquilo.\" Mito. Sem relato quer dizer que ninguém registrou ainda — o app nunca diz \"região tranquila\", de propósito.\n\n\"Um lugar só ganha selo depois de cinco avaliações.\" Verdade. Antes disso ele mostra a nota que já tem, mas sem selo.\n\n\"Relato na esquina derruba a nota do bar.\" Mito. Na esquina, vira aviso da região.\n\n\"Só tem no iPhone.\" Mito: está nas duas lojas, App Store e Google Play, aberta pra todo mundo.\n\nManda nos comentários: qual mito você também já acreditou? A próxima rodada sai daqui. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #MitoOuVerdade",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-28T01:54:34.406Z"
- },
- {
-  "id": "story-enquete-role",
-  "aprovado": false,
-  "quando": "2026-11-06T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-06-enquete-role.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo ENQUETE (Rolê / Sofá). A área tracejada é onde ele vai."
- },
- {
-  "id": "reels-primeiro-lugar",
-  "aprovado": true,
-  "quando": "2026-11-11T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-primeiro-lugar.mp4"
-  ],
-  "legenda": "Todo mundo tem um primeiro lugar onde deu pra ser inteire.\nQual foi o seu? Conta aqui.\nNa Irisa, a gente ajuda alguém a achar o seu. O link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #BemVinde",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Irises atuais (Léo, Dandara, Luna) das fotos do painel. Fixar no 1º comentário: \"O meu foi um karaokê numa terça qualquer. E o seu?\"",
-  "publicado_em": "2026-11-12T00:16:02.031Z",
-  "media_id": "18140594746631511",
-  "confirmacao": {
-   "id": "18140594746631511",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/Dfnv3YqAJqY/",
-   "timestamp": "2026-11-12T00:16:58+0000"
+  {
+    "id": "reels-7",
+    "aprovado": false,
+    "quando": "2026-10-20T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-7.mp4"
+    ],
+    "legenda": "Mudei de calçada 4 vezes hoje.\n\nGrupo na esquina. Ponto de ônibus de noite. Um carro que diminuiu. A rua do bar, sempre a rua do bar.\n\nNinguém conta. Então ninguém sabe.\n\nUm app da comunidade está juntando essas ruas num mapa, sem nome e sem perfil. Quantas vezes você mudou hoje? 🌈\n\n#LGBTQIA #Orgulho #LGBTfobia #Irisa #Curitiba",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-7.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-12T00:17:06.704Z",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-primeiro-lugar.jpg"
- },
- {
-  "id": "story-caixinha-primeiro-lugar",
-  "aprovado": false,
-  "quando": "2026-11-07T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-02-caixinha-primeiro-lugar.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo CAIXA DE PERGUNTA (\"Conta qual e por quê\"). Respostas autorizadas viram o Reels do dia 15. A área tracejada é onde ele vai."
- },
- {
-  "id": "reels-intersexo",
-  "aprovado": false,
-  "quando": "2026-11-08T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-intersexo.mp4"
-  ],
-  "legenda": "8 de novembro, Dia da Solidariedade Intersexo.\nO I da sigla existe, e a gente fala dele.\nSe você não sabia, tudo bem. Agora sabe.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Intersexo",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "nota": "Antes de aprovar: pedir pra uma organização intersexo (ABRAI) ler o texto do vídeo.",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-intersexo.jpg"
- },
- {
-  "id": "story-quiz-intersexo",
-  "aprovado": false,
-  "quando": "2026-11-08T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-08-quiz-intersexo.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo QUIZ (Intersexo = certa / Indefinido / Independente). A área tracejada é onde ele vai."
- },
- {
-  "id": "reels-checklist",
-  "aprovado": true,
-  "quando": "2026-11-22T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-checklist.mp4"
-  ],
-  "legenda": "A checklist completa.\nO último item é o que mais importa.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Role",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Adiado de 14/11 para 21/11 a pedido do Leandro (14/11), para a semana ficar só na temática da Visibilidade Trans. Passou de 21/11 para 22/11 às 19h para dar o sábado ao carrossel Eu em novembro.",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-checklist.jpg",
-  "publicado_em": "2026-11-22T22:25:57.965Z",
-  "media_id": "17919386127497467",
-  "confirmacao": {
-   "id": "17919386127497467",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DgD3-iVgkZx/",
-   "timestamp": "2026-11-22T22:26:39+0000"
+  {
+    "id": "carrossel-7",
+    "aprovado": true,
+    "quando": "2026-11-12T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-7/07.png"
+    ],
+    "legenda": "Dá pra saber como é um bairro antes de chegar?\n\nA ficha do bairro é onde os dois lados do mapa se encontram: os lugares avaliados pela comunidade e os relatos registrados na região, numa tela só.\n\nEla mostra o total de relatos (e quantos foram graves), o tipo, onde e quando aconteceram, e o nível de atenção da área — atenção ou alerta, pelo peso dos relatos nos últimos 180 dias. Os lugares que já têm nota de acolhimento aparecem primeiro.\n\nUma coisa que ela nunca diz: que um bairro sem relato é um bairro seguro. Sem relato quer dizer que ninguém registrou ainda — dizer o contrário seria a falha mais perigosa que o app poderia cometer.\n\nJá testou a ficha do seu bairro? Abre o app, confere e comenta o que apareceu. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Curitiba",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "publicado_em": "2026-11-12T22:38:43.376Z",
+    "media_id": "18145186780606946",
+    "confirmacao": {
+      "id": "18145186780606946",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DfqJkcTmo4x/",
+      "timestamp": "2026-11-12T22:39:46+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-12T22:39:52.920Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-22T22:26:50.146Z"
- },
- {
-  "id": "story-caixinha-bolsa",
-  "aprovado": false,
-  "quando": "2026-11-09T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-09-caixinha-bolsa.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo CAIXA DE PERGUNTA. Repostar as respostas mais engraçadas no dia seguinte. A área tracejada é onde ele vai."
- },
- {
-  "id": "story-caixinha-bolsa-sem-adesivo",
-  "automatico": true,
-  "aprovado": false,
-  "quando": "2026-11-09T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-09-caixinha-bolsa-sem-adesivo.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "ALTERNATIVA SEM ADESIVO do story-caixinha-bolsa: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas."
- },
- {
-  "id": "carrossel-anonimato",
-  "aprovado": true,
-  "quando": "2026-11-10T16:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/06.png"
-  ],
-  "legenda": "Pergunta que a gente mais recebe.\nResposta curta: não.\nArrasta pra entender como.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Anonimato",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Teste de horário: 16h.",
-  "publicado_em": "2026-11-10T22:29:07.812Z",
-  "media_id": "18117924668115056",
-  "confirmacao": {
-   "id": "18117924668115056",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/Dfk-24djD0w/",
-   "timestamp": "2026-11-10T22:30:15+0000"
+  {
+    "id": "reels-8",
+    "aprovado": false,
+    "quando": "2026-10-24T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-8.mp4"
+    ],
+    "legenda": "A bandeira na porta não diz nada.\n\nO que diz é o garçom, o banheiro e a mesa ao lado. Quem te tratou bem, se deu para ficar à vontade, quem estava lá dentro.\n\nBandeira é promessa. Cor é medida. Um lugar só ganha cor quando quem esteve lá responde.\n\nConcorda, ou para você a bandeira já basta? Comenta. 🌈\n\n#LGBTQIA #Orgulho #BarLGBT #Irisa #Curitiba",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-8.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-10T22:30:20.177Z"
- },
- {
-  "id": "story-caixinha-relato",
-  "aprovado": false,
-  "quando": "2026-11-10T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-10-caixinha-relato.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo CAIXA DE PERGUNTA. As dúvidas viram conteúdo depois. A área tracejada é onde ele vai."
- },
- {
-  "id": "story-caixinha-relato-sem-adesivo",
-  "automatico": true,
-  "aprovado": true,
-  "quando": "2026-11-10T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-10-caixinha-relato-sem-adesivo.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "nota": "ALTERNATIVA SEM ADESIVO do story-caixinha-relato: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas.",
-  "publicado_em": "2026-11-11T01:03:59.609Z",
-  "media_id": "17922200517458897",
-  "confirmacao": {
-   "id": "17922200517458897",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/4027698024746888182",
-   "timestamp": "2026-11-11T01:04:09+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "carrossel-8",
+    "aprovado": true,
+    "quando": "2026-10-13T16:15:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-8/07.png"
+    ],
+    "legenda": "Sair do armário é um dia. Escolher onde ir de mão dada é todo fim de semana.\n\n11 de outubro é o Dia de Sair do Armário. E a Irisa quer falar do lado de fora da porta: o bar, o café, o hotel, o banheiro.\n\nNão é fase. É endereço.\n\nAntes, a pergunta ficava no grupo: \"aquele lugar é de boa pra gente?\". Agora quem esteve lá responde em quatro perguntas: atendimento, afeto, banheiro, clientela.\n\nNão é a bandeira na porta que diz. É a gente.\n\nE se hoje ainda não dá para sair do armário, você também conta: sem nome, sem perfil, ninguém sabe quem avaliou.\n\nQual foi o primeiro lugar onde você se sentiu bem-vinde depois de sair do armário? Conta aqui. 🌈\n\nO link está na bio. Na App Store. Android em fase de testes.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #DiaDeSairDoArmário",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "arquivado": true,
+    "publicado_em": "2026-10-13T21:26:46.012Z",
+    "media_id": "18135957799631676",
+    "confirmacao": {
+      "id": "18135957799631676",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DecxdxyDQpS/",
+      "timestamp": "2026-10-13T21:27:36+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-13T21:27:43.166Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-11T01:04:13.166Z"
- },
- {
-  "id": "post-nome",
-  "aprovado": true,
-  "quando": "2026-11-15T16:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-nome/01.png"
-  ],
-  "legenda": "Nome é a primeira coisa que um lugar aprende sobre você.\nÉ por isso que atendimento vale 30% da nota na Irisa.\nQual foi o último lugar que acertou o seu de primeira?\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #PessoasTrans",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Teste de horário: 16h. Abre a Semana de Conscientização Trans.",
-  "publicado_em": "2026-11-15T20:24:19.862Z",
-  "media_id": "18011735423781813",
-  "confirmacao": {
-   "id": "18011735423781813",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/p/DfxoeKuF1TO/",
-   "timestamp": "2026-11-15T20:24:26+0000"
+  {
+    "id": "reels-ombro",
+    "aprovado": false,
+    "quando": "2026-10-12T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-ombro.mp4"
+    ],
+    "legenda": "Tem um momento exato em que o corpo relaxa.\n\nNão é a bebida. É perceber que ali, naquela mesa, ninguém tá contando quantas vezes vocês se tocaram.\n\nIsso tem nome: acolhimento. E devia acontecer em qualquer lugar, não só naquele.\n\nOnde foi a última vez que seu ombro relaxou assim? Comenta. 🌈\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Acolhimento",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "arquivado": true,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-ombro.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-15T20:24:31.205Z"
- },
- {
-  "id": "story-enquete-nome",
-  "aprovado": false,
-  "quando": "2026-11-15T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-12-enquete-nome.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo ENQUETE (Já / Nunca). A área tracejada é onde ele vai."
- },
- {
-  "id": "story-enquete-nome-sem-adesivo",
-  "automatico": true,
-  "aprovado": false,
-  "quando": "2026-11-15T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-12-enquete-nome-sem-adesivo.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "ALTERNATIVA SEM ADESIVO do story-enquete-nome: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas."
- },
- {
-  "id": "reels-sexta13",
-  "aprovado": true,
-  "arquivado": true,
-  "quando": "2026-11-13T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-sexta13.mp4"
-  ],
-  "legenda": "Sexta-feira 13 e a lista de terror é outra.\nQual dá mais medo em você?\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Sextou",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "publicado_em": "2026-11-14T00:15:01.289Z",
-  "media_id": "18095287883202092",
-  "confirmacao": {
-   "id": "18095287883202092",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/Dfs5STrDWc1/",
-   "timestamp": "2026-11-14T00:15:32+0000"
+  {
+    "id": "carrossel-9",
+    "aprovado": false,
+    "quando": "2026-10-13T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-9/06.png"
+    ],
+    "legenda": "3 coisas que ninguém te conta sobre viajar em casal.\n\n1. A reserva. \"Cama de casal ou duas de solteiro?\" vem no check-in, na frente de todo mundo. Um hotel que insiste já respondeu por si.\n2. O café da manhã. Ninguém fala nada, mas todo mundo olha. Clientela é um dos quatro eixos da Irisa por isso.\n3. A rua do hotel. O hotel pode ser ótimo e a quadra, não. O lugar recebe cor, a rua recebe aviso: você olha os dois antes de reservar.\n\nQuem esteve lá responde: atendimento, afeto, banheiro, clientela.\n\nQual hotel te tratou como casal? Conta aqui e salva para quem vai viajar. 🌈\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #CasalLGBT #ViagemLGBT",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "arquivado": true
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-14T00:15:38.881Z",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-sexta13.jpg"
- },
- {
-  "id": "story-enquete-medo",
-  "aprovado": false,
-  "quando": "2026-11-13T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-13-enquete-medo.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo ENQUETE (Garçom errando o pronome / \"Ambiente família\"). A área tracejada é onde ele vai."
- },
- {
-  "id": "story-enquete-medo-sem-adesivo",
-  "automatico": true,
-  "aprovado": true,
-  "quando": "2026-11-13T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-13-enquete-medo-sem-adesivo.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "nota": "ALTERNATIVA SEM ADESIVO do story-enquete-medo: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas.",
-  "publicado_em": "2026-11-15T20:24:19.862Z",
-  "media_id": "18389460178229547",
-  "confirmacao": {
-   "id": "18389460178229547",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/4031181231916296606",
-   "timestamp": "2026-11-15T20:24:39+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "reels-nota",
+    "aprovado": false,
+    "quando": "2026-10-14T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-nota.mp4"
+    ],
+    "legenda": "Uma nota de cinco estrelas não muda a vida de ninguém.\n\nMas um \"atendimento\", um \"afeto\" bem marcado, numa sexta-feira — isso já é o \"pode ir\" que alguém precisava antes de sair de casa.\n\nSua nota de hoje é a coragem de alguém amanhã.\n\nJá avaliou o lugar que te acolheu? Comenta. 🌈\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Avaliacao",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "arquivado": true,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-nota.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-15T20:24:41.433Z"
- },
- {
-  "id": "reels-lugares-casa",
-  "aprovado": false,
-  "quando": "2026-11-16T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-lugares-casa.mp4"
-  ],
-  "legenda": "A gente perguntou, vocês responderam.\nCada lugar desses merece cor no mapa.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #BemVinde",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "nota": "VÍDEO FINAL PENDENTE: abertura e fecho em docs/reels-pecas/lugares-casa-*.mp4; no meio, 4 a 6 respostas reais da caixinha do dia 07 (só de quem autorizou, sem nome de bar sem permissão). Salvar como docs/Irisa-reels-lugares-casa.mp4.",
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-lugares-casa.jpg"
- },
- {
-  "id": "story-obrigade",
-  "aprovado": false,
-  "quando": "2026-11-16T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-15-obrigade.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Story manual: adesivo de LINK (\"Avalia o seu lugar\"). A área tracejada é onde ele vai."
- },
- {
-  "id": "story-obrigade-sem-adesivo",
-  "automatico": true,
-  "aprovado": false,
-  "quando": "2026-11-16T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-15-obrigade-sem-adesivo.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "ALTERNATIVA SEM ADESIVO do story-obrigade: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas."
- },
- {
-  "id": "reels-trans-banheiro",
-  "aprovado": true,
-  "quando": "2026-11-13T21:25:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/renderizar-reels-banheiro-ucv6n0/docs/Irisa-reels-trans-banheiro.mp4"
-  ],
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/renderizar-reels-banheiro-ucv6n0/docs/Irisa-reels-trans-banheiro-capa.jpg",
-  "legenda": "Pra muita gente, é só um banheiro.\nPra quem é trans, é a parte do rolê que se pensa antes de sair de casa.\nNa Irisa, quem já foi conta como foi. E quem vai depois lê antes de sair.\n\nConta pra gente: qual lugar te tratou pelo nome certo de primeira?\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Semana da Visibilidade Trans. Aprovado e mandado publicar na hora pelo Leandro no chat da sessão de 13/11/2026 (era 17/11 19h). Publicado pelo robô rodando na branch claude/renderizar-reels-banheiro-ucv6n0, com capa (campo capa -> cover_url). Som: áudio original dos clipes do Gemini + piano próprio (docs/reels-pecas/trans-banheiro/som.py e piano.py), sem música de terceiros.",
-  "publicado_em": "2026-11-14T00:25:23.465Z",
-  "media_id": "18103053995387609",
-  "confirmacao": {
-   "id": "18103053995387609",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/Dfs6egolfbV/",
-   "timestamp": "2026-11-14T00:26:11+0000"
+  {
+    "id": "carrossel-10",
+    "aprovado": true,
+    "quando": "2026-10-19T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-10/07.png"
+    ],
+    "legenda": "Por que banheiro pesa 25% da nota?\n\nPorque para muita gente é a parte do lugar que decide se dá para ficar.\n\nNa Irisa, quem esteve lá responde quatro perguntas — e cada uma pesa diferente:\n\nAtendimento, 30%. O garçom que trata vocês como casal, ou o que chama de \"amigos\". É a primeira coisa que acontece e a que mais pesa.\n\nAfeto, 30%. Se dá para dar a mão sem medir a sala antes. Pesa igual ao atendimento porque é por isso que a gente sai de casa.\n\nBanheiro, 25%. Para pessoa trans e não-binárie, escolher a porta é a parte mais tensa do lugar. Por isso vale um quarto da nota, não uma nota de rodapé.\n\nClientela, 15%. O bar pode treinar a equipe, mas não escolhe quem senta ali. Conta, mas não é culpa do lugar.\n\nAs quatro viram uma nota só. E a nota vira cor.\n\nQual desses quatro pesa mais pra você? Comenta aqui embaixo — a gente leva em conta na hora de ajustar os pesos. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Acolhimento",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "confirmado": true,
+    "publicado_em": "2026-10-20T00:58:14.645Z",
+    "media_id": "18116614357999524",
+    "confirmacao": {
+      "id": "18116614357999524",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Desmay2DhI8/",
+      "timestamp": "2026-10-20T00:58:52+0000"
+    },
+    "confirmado_em": "2026-10-20T00:59:01.951Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-14T00:26:22.420Z"
- },
- {
-  "id": "story-quiz-cartorio",
-  "aprovado": false,
-  "quando": "2026-11-17T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-17-quiz-cartorio.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": false,
-  "nota": "Semana da Visibilidade Trans. Story manual: adesivo QUIZ com 2009 / 2014 / 2018 / 2022, certa: 2018 (STF, ADI 4275, março de 2018). A área tracejada é onde ele vai."
- },
- {
-  "id": "story-quiz-cartorio-sem-adesivo",
-  "automatico": true,
-  "aprovado": true,
-  "quando": "2026-11-17T20:00:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-17-quiz-cartorio-sem-adesivo.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "nota": "ALTERNATIVA SEM ADESIVO do story-quiz-cartorio: as opções estão escritas na arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas.",
-  "publicado_em": "2026-11-18T03:39:24.239Z",
-  "media_id": "17886799821628347",
-  "confirmacao": {
-   "id": "17886799821628347",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/4032849668174484146",
-   "timestamp": "2026-11-18T03:39:33+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "reels-olhar",
+    "aprovado": false,
+    "quando": "2026-10-16T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-olhar.mp4"
+    ],
+    "legenda": "Duas pessoas que nunca se falaram se olham do outro lado do salão.\n\nNão precisa de mais nada — os dois já sabem, sem perguntar, que ali os dois são bem-vindes.\n\nIsso não devia ser sorte. Devia ser informação.\n\nJá teve esse olhar com um estranho, num lugar bom? Comenta. 🌈\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Acolhimento",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "arquivado": true,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-olhar.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-18T03:39:36.671Z"
- },
- {
-  "id": "story-quiz-cartorio-resposta",
-  "automatico": true,
-  "aprovado": true,
-  "quando": "2026-11-17T20:30:00-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-17-quiz-cartorio-resposta.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "nota": "A resposta do quiz (2018, STF). Imagem pura, sem adesivo: dá para o robô postar. Vai logo depois do quiz, qualquer que seja a versão aprovada.",
-  "publicado_em": "2026-11-18T03:39:24.239Z",
-  "media_id": "18139549390639580",
-  "confirmacao": {
-   "id": "18139549390639580",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/stories/appirisa/4032849773870956129",
-   "timestamp": "2026-11-18T03:39:44+0000",
-   "na_lista_de_stories_ativos": true
+  {
+    "id": "carrossel-11",
+    "aprovado": true,
+    "quando": "2026-10-21T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-11/07.png"
+    ],
+    "legenda": "O que a Irisa não tem. De propósito.\n\nCinco coisas que todo mundo pediu e a gente decidiu não fazer:\n\nLista de lugar LGBT. Uma lista pública de onde a gente se reúne é um mapa pronto para quem quer nos achar. O selo vem do acolhimento, nunca de um rótulo na ficha.\n\nSelo de região tranquila. Sem relato não quer dizer sem violência. Quer dizer que ninguém registrou ainda — e dizer o contrário seria a falha mais perigosa que o app poderia cometer.\n\nCheck-in no feed. Você pode ganhar medalha e subir de nível avaliando — mas nenhuma delas mostra o lugar, a hora ou pra quem você foi. O que você fez fica com você.\n\nFiltro de bar por alerta. O relato acontece no beco, na praça, no ponto de ônibus. Filtrar bar por isso faria a violência parecer atributo do lugar e puniria quem só está perto.\n\nEstrela. Cinco estrelas num lugar onde a recepção te olha torto continuam sendo cinco estrelas. Cor é medida: quatro perguntas, respondidas por quem entrou.\n\nQual dessas cinco você não sabia? Comenta aqui — e salva este post para quando alguém perguntar por que o app não tem lista. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Anonimato",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "confirmado": true,
+    "publicado_em": "2026-10-22T00:29:52.364Z",
+    "media_id": "18038164325842388",
+    "confirmacao": {
+      "id": "18038164325842388",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dexsw-rjs2P/",
+      "timestamp": "2026-10-22T00:30:33+0000"
+    },
+    "confirmado_em": "2026-10-22T00:30:44.077Z"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-18T03:39:46.841Z"
- },
- {
-  "id": "reels-nome-certo",
-  "aprovado": true,
-  "arquivado": true,
-  "quando": "2026-11-18T19:00:00-03:00",
-  "tipo": "REELS",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-nome-certo.mp4"
-  ],
-  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-nome-certo-capa.jpg",
-  "legenda": "O garçom perguntou meu nome. E usou.\nSem pedir documento, sem perguntar duas vezes, sem errar na hora da conta.\nNome certo de primeira é acolhimento, e entra na nota de atendimento da Irisa.\nComenta onde isso aconteceu com você. Se foi ruim, o lugar pra contar é a avaliação no app.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Semana da Visibilidade Trans. Reels de reconhecimento (18 s), pede comentário. As respostas viram o próximo Reels, sem citar lugar sem autorização. Aprovado pelo Leandro no chat em 14/11.",
-  "publicado_em": "2026-11-18T22:18:22.158Z",
-  "media_id": "18576470368077992",
-  "confirmacao": {
-   "id": "18576470368077992",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/Df5j6joFRqg/",
-   "timestamp": "2026-11-18T22:18:54+0000"
+  {
+    "id": "reels-3",
+    "aprovado": true,
+    "quando": "2026-10-29T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-3.mp4"
+    ],
+    "legenda": "Aconteceu na esquina do bar. A culpa é do bar?\n\nNão. A violência foi na rua. Quem estava lá dentro sendo bem tratade não tem culpa.\n\nNa Irisa a regra é uma só:\no lugar recebe cor, a rua recebe aviso.\n\nRelatos num raio de 100 m viram nível da região:\nAtenção: 1 a 3 relatos em 180 dias.\nAlerta: 4 ou mais, ou um grave.\n\nO bar mantém a nota. Quem vai passar por ali recebe o aviso.\n\nE o mapa nunca vai dizer \"região tranquila\". Sem relato não é rua tranquila. É ninguém registrando.\n\nRegistrar leva um minuto. Sem nome, sem perfil, sem rastro.\n\nVocê já deixou de passar por algum lugar por medo? Comenta. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #LGBTfobia",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "publicado_em": "2026-10-30T01:43:37.246Z",
+    "media_id": "17939685387124498",
+    "confirmacao": {
+      "id": "17939685387124498",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DfGbhwGgIv3/",
+      "timestamp": "2026-10-30T01:44:22+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-30T01:44:34.000Z",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-3.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-18T22:19:03.104Z"
- },
- {
-  "id": "carrossel-banheiro",
-  "aprovado": true,
-  "quando": "2026-11-14T17:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/07.png"
-  ],
-  "legenda": "“E o banheiro?” é uma das quatro perguntas da Irisa. E vale 25% da nota.\nEla não mede limpeza. Mede se você usou o banheiro que quis, sem ser questionade.\nDe 1 a 5: barraram é 1, ninguém reparou é 5.\nNão usou? Pode pular.\nSalva pra próxima avaliação e conta: em qual lugar você usou e ninguém reparou?\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Semana da Visibilidade Trans. Como responder a pergunta do banheiro (7 lâminas, capa escura). Adiantado de 17/11 para 14/11 às 17h (sábado) e aprovado pelo Leandro no chat em 14/11: continuação do Reels O banheiro de 13/11.",
-  "publicado_em": "2026-11-14T21:51:34.896Z",
-  "media_id": "18182323807440817",
-  "confirmacao": {
-   "id": "18182323807440817",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/DfvNwAMif8v/",
-   "timestamp": "2026-11-14T21:52:29+0000"
+  {
+    "id": "reels-4",
+    "aprovado": false,
+    "quando": "2026-10-30T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-4.mp4"
+    ],
+    "legenda": "Quem registra tem medo de uma coisa: ser identificade.\n\nPor isso a Irisa foi feita para não saber quem você é.\n\nSem nome: o relato aparece sem autor. A tabela pública nem tem a coluna.\nSem perfil: não existe página de usuário. Ninguém abre seu histórico.\nSem rastro: relato de hoje aparece com o ponto deslocado uns 100 metros.\n\nO que a gente guarda: um e-mail para a conta existir, a cidade e o bairro do relato. Nada mais. Não vazamos o que não existe.\n\nRegistrar leva um minuto. Onde e a que hora são opcionais: você conta o que conseguir contar.\n\nSe aconteceu, registra. Por quem vem depois. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Anonimato",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-4.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-14T21:52:34.916Z"
- },
- {
-  "id": "carrossel-mito-trans",
-  "aprovado": true,
-  "quando": "2026-11-17T16:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/07.png"
-  ],
-  "legenda": "Mito ou verdade, edição trans.\nCirurgia pra mudar o nome no cartório? Mito.\nNome social no SUS e na escola? É direito.\nTransfobia é crime? Verdade, desde 2019.\nMas direito no papel não garante o nome certo no balcão. É por isso que a gente avalia.\nQual dessas você não sabia? Comenta o número da lâmina.\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": true,
-  "nota": "Semana da Visibilidade Trans. Mito ou verdade, edição trans (7 lâminas, capa escura). Fontes conferidas em 14/11: STF ADI 4275 e Provimento CNJ 73/2018 (hoje arts. 516 a 523 do Provimento 149/2023); Portaria MS 1.820/2009; Resolução CNE/CP 1/2018 (arts. 3º e 4º); STF ADO 26 e MI 4733 (13/06/2019). A lâmina 2 não diz o ano de propósito: é a resposta do quiz do story das 20h. Aprovado pelo Leandro no chat em 14/11.",
-  "publicado_em": "2026-11-17T21:53:26.387Z",
-  "media_id": "18390304030238756",
-  "confirmacao": {
-   "id": "18390304030238756",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/Df28Xk0E6_M/",
-   "timestamp": "2026-11-17T21:54:32+0000"
+  {
+    "id": "reels-5",
+    "aprovado": false,
+    "quando": "2026-10-26T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-5.mp4"
+    ],
+    "legenda": "Quantos relatos tem o seu bairro? Você não sabe. Ninguém sabe. Isso é o problema.\n\nE zero não quer dizer bairro tranquilo. Quer dizer que ninguém registrou. Por isso a Irisa nunca dá selo de \"região tranquila\".\n\nA ficha do bairro junta os dois lados:\nquantos relatos em 180 dias, quantos graves, de que tipo e a que hora;\ne os lugares do bairro, avaliados primeiro. Os sem nota esperam você irisar.\n\nCada relato é anônimo. Cada bairro ganha uma ficha.\n\nComece pelo seu bairro: um lugar irisado ou um relato, um minuto, e a ficha deixa de ser zero.\n\nQual é o seu bairro? Comenta que a gente conta quantos lugares já estão no mapa por lá. 🌈\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #LGBTfobia",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-5.jpg"
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-17T21:54:39.862Z"
- },
- {
-  "id": "carrossel-eu-em-novembro",
-  "aprovado": false,
-  "quando": "2026-11-21T17:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/07.png"
-  ],
-  "legenda": "2026 ia ser meu ano. Ia.\nEu em janeiro: \"esse ano eu saio mais\".\nEu em novembro: ainda perguntando no grupo se o bar é de boa.\nAinda dá tempo de cumprir uma: avalia um lugar onde você foi bem recebide esse ano. Leva um minuto.\nQual promessa de janeiro você cumpriu? Vale contar a que não cumpriu também.\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #EuEmNovembro",
-  "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "nota": "Meme do momento (eu em janeiro × eu em novembro, \"2026 ia ser meu ano\"), 7 lâminas, capa clara. Sábado às 17h. Antes de aprovar, conferir no Instagram se o meme ainda está rodando. Aprovado pelo Leandro no chat em 14/11."
- },
- {
-  "id": "carrossel-lugar-acerta",
-  "quando": "2026-11-16T19:00:00-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/01.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/02.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/03.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/04.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/05.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/06.png",
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/07.png"
-  ],
-  "legenda": "Seu lugar favorito quer acolher gente trans? Manda isso pra ele.\nCinco coisas que custam zero:\nPerguntar o nome e usar.\nDocumento com outro nome? Vale o que a pessoa disse.\nNinguém fiscaliza a porta do banheiro.\nErrou o pronome? Corrige e segue.\nA equipe toda sabe, não só o dono.\nQual lugar já faz tudo isso? Marca aqui e avalia no app.\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
-  "primeiro_comentario": "appirisa.com.br",
-  "aprovado": true,
-  "publicado": true,
-  "nota": "Semana da Visibilidade Trans. Cinco coisas que um lugar pode fazer para acolher gente trans (7 lâminas, capa clara), feito para mandar para o estabelecimento. Criado em 16/11 a pedido do Leandro porque a enquete de 15/11 não rendeu. Aprovado no chat pelo Leandro em 16/11.",
-  "publicado_em": "2026-11-16T22:46:28.998Z",
-  "media_id": "17956158288341629",
-  "confirmacao": {
-   "id": "17956158288341629",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/Df0dnBwDaOV/",
-   "timestamp": "2026-11-16T22:47:15+0000"
+  {
+    "id": "carrossel-12",
+    "aprovado": false,
+    "quando": "2026-10-13T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-12/05.png"
+    ],
+    "legenda": "A Irisa ganhou um joguinho. Sem perder a seriedade.\n\nQuem usa continua fazendo a mesma coisa: avaliando lugar, registrando relato. Só que agora isso acende um gomo no seu anel — 48 ao todo, sem sequência diária: a semana conta inteira, não cada dia sozinho.\n\nTem nome novo pra cada fase (Curiose, Entendide, Irisade…) e 32 medalhas escondidas, uma pra cada jeito de usar o app.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Conquistas",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false
   },
-  "confirmado": true,
-  "confirmado_em": "2026-11-16T22:47:22.006Z"
- },
- {
-  "id": "post-hiv",
-  "quando": "2026-12-01T20:50:19-03:00",
-  "tipo": "POST",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-hiv/01.png"
-  ],
-  "legenda": "Indetectável = intransmissível.\n\nPessoa que vive com HIV, em tratamento e com carga viral indetectável, não transmite o vírus pelo sexo. Isso é consenso científico, reconhecido pelo Ministério da Saúde e pela UNAIDS.\n\nNo SUS, de graça:\n• teste de HIV, sem pedido médico\n• PrEP, pra prevenir antes\n• PEP, em até 72 h depois de uma exposição de risco\n• tratamento\n\nE discriminar alguém por viver com HIV é crime (Lei 12.984/2014).\n\nTodo mundo precisa saber. Compartilha.\n\nOnde testar e onde pegar PrEP ou PEP? Tá na aba Apoio da Irisa.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #DezembroVermelho",
-  "primeiro_comentario": "",
-  "aprovado": false,
-  "publicado": true,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\").",
-  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
- },
- {
-  "id": "story-pep-quiz",
-  "automatico": true,
-  "aprovado": false,
-  "quando": "2026-12-01T20:51:19-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-dezembro/story-01-pep-quiz.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo.",
-  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
- },
- {
-  "id": "story-pep-resposta",
-  "automatico": true,
-  "aprovado": false,
-  "quando": "2026-12-01T20:52:19-03:00",
-  "tipo": "STORY",
-  "midias": [
-   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-dezembro/story-01-pep-resposta.png"
-  ],
-  "legenda": "",
-  "primeiro_comentario": "",
-  "publicado": true,
-  "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz.",
-  "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
-  "tentativas": 2
- }
+  {
+    "id": "carrossel-15",
+    "aprovado": false,
+    "quando": "2026-10-17T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-15/07.png"
+    ],
+    "legenda": "De Curiose a Patrimônio LGBTQIA+.\n\nOito jeitos de chamar quem usa a Irisa, calculados pelo seu anel de 48 gomos. Sem corrida, sem ranking público — só a sua evolução, no seu Perfil.\n\nEm qual desses oito você já tá?\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Evolucao",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false
+  },
+  {
+    "id": "carrossel-13",
+    "aprovado": false,
+    "quando": "2026-10-15T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-13/07.png"
+    ],
+    "legenda": "32 medalhas. Nenhuma por sorte.\n\nCada uma vem de um jeito diferente de ajudar o mapa: primeira avaliação, acender o selo de um lugar, consultar a ficha do bairro antes de sair, abrir o app sem precisar ser todo dia, conhecer vários bairros.\n\nQual dessas seis você quer destravar primeiro? Comenta aqui.\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Medalhas",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false
+  },
+  {
+    "id": "carrossel-14",
+    "aprovado": false,
+    "quando": "2026-10-27T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-14/05.png"
+    ],
+    "legenda": "Ganhou uma medalha? Mostra.\n\nToda conquista nova tem um botão: compartilhar no seu story. O cartão já vem pronto — sem apelido, sem o lugar, sem relato, nunca. Um toque e cai direto no Instagram.\n\nDesbloqueou algo essa semana? Posta o seu e marca a gente.\n\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Compartilhe",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false
+  },
+  {
+    "id": "reels-10",
+    "aprovado": false,
+    "quando": "2026-10-14T19:00:00-03:00",
+    "tipo": "REELS",
+    "video": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-10.mp4",
+    "legenda": "A Irisa mal chegou e já vem novidade. 🌈\n\nConquistas, medalhas, uma evolução que cresce com você — já disponível pra todo mundo, iPhone e Android.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Conquistas",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false
+  },
+  {
+    "id": "reels-queroir",
+    "aprovado": false,
+    "quando": "2026-10-18T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-queroir.mp4"
+    ],
+    "legenda": "Aquele lugar que você guarda no print e nunca vai?\n\nAgora ele tem lugar: toca no coração e ele entra no seu Quero ir, com o caminho pronto e uma camada só sua no mapa. Foi lá e avaliou? Ele passa sozinho pra \"Já fui\".\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Nas duas lojas: App Store e Google Play.\n\nManda esse reels pra quem sai com você. 🌈\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #QueroIr",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-queroir.jpg"
+  },
+  {
+    "id": "reels-mural",
+    "aprovado": false,
+    "quando": "2026-10-22T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-mural.mp4"
+    ],
+    "legenda": "Tem dia que a gente só precisa de um \"tô contigo\".\n\nO mural da Irisa tem seis reações desenhadas pra gente — Te abraço, Arrasou, Tô contigo, Sinto muito, Acendeu, Mais cor — a pergunta da semana e o jeito Anônimo de publicar. Sem seguidor, sem mensagem direta.\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Na App Store e no Google Play.\n\nResponde aqui nos comentários: qual lugar te fez sentir em casa? 🌈\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Acolhimento",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-mural.jpg"
+  },
+  {
+    "id": "reels-suascores",
+    "aprovado": true,
+    "quando": "2026-10-27T22:59:08.000Z",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-suascores.mp4"
+    ],
+    "legenda": "Sabe quem lê a sua avaliação?\n\nVocê responde quatro perguntas em um minuto — e a avaliação fica acesa no mapa pra quem vem depois. Em Suas cores, no seu perfil, o app te mostra o rastro: os lugares que você coloriu, os bairros que alcançou e quem abriu a ficha depois de você.\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Na App Store e no Google Play.\n\nConta aqui: qual foi o último lugar que você coloriu? 🌈\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #SuasCores",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "publicado_em": "2026-10-27T23:00:12.077Z",
+    "media_id": "18021708425945074",
+    "confirmacao": {
+      "id": "18021708425945074",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DfA_NeWFMYu/",
+      "timestamp": "2026-10-27T23:00:43+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-10-27T23:00:50.168Z",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-suascores.jpg"
+  },
+  {
+    "id": "reels-irises",
+    "aprovado": false,
+    "quando": "2026-11-01T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-irises.mp4"
+    ],
+    "legenda": "Andar pela cidade não precisa ser sozinhe.\n\nAs irises chegaram: oito personagens pra você escolher quem caminha com você. Ile mora no seu Início, traz a missão do dia, avisa quando falta pouco pra uma conquista e sugere lugar de verdade, do mapa — irise não inventa endereço.\n\nKai, Léo, Ali, Bento, Dante, Rafa, Yara e Dandara.\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. Na App Store e no Google Play.\n\nComenta: qual é a sua? 🌈\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Irises",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-irises.jpg"
+  },
+  {
+    "id": "reels-anuncio-irises",
+    "aprovado": false,
+    "publicado": false,
+    "tipo": "REELS",
+    "quando": "2026-10-16T19:00:00-03:00",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-anuncio-irises.mp4"
+    ],
+    "legenda": "Andar pela cidade não precisa ser sozinhe. 🚶🌈\n\n✨ As irises chegaram: oito personagens pra você escolher quem caminha com você.\n\n📱 Fica na sua tela inicial, te esperando\n📬 Traz a missão do dia\n🏅 Avisa quando falta pouco pra uma conquista\n📍 Sugere lugar de verdade, do mapa — irise não inventa endereço\n\nKai, Léo, Ali, Bento, Dante, Rafa, Yara e Dandara. 💛\n\nIrisa: o mapa dos lugares onde a gente é bem-vinde, feito por nós. 🗺️\n🍎 App Store · 🤖 Google Play\n\n💬 Comenta: qual é a sua?\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Irises",
+    "primeiro_comentario": "appirisa.com.br",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-anuncio-irises.jpg"
+  },
+  {
+    "id": "post-cardapio",
+    "aprovado": true,
+    "quando": "2026-11-04T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-cardapio/01.png"
+    ],
+    "legenda": "Antes do cardápio, a pergunta de sempre.\nNa Irisa, quem esteve lá responde: atendimento, afeto, banheiro e clientela.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #BemVinde",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "publicado_em": "2026-11-04T22:48:04.211Z",
+    "media_id": "18024212252929332",
+    "confirmacao": {
+      "id": "18024212252929332",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DfVkLZkjbCR/",
+      "timestamp": "2026-11-04T22:48:13+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-04T22:48:17.374Z"
+  },
+  {
+    "id": "story-enquete-pesquisa",
+    "aprovado": false,
+    "arquivado": true,
+    "quando": "2026-11-04T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-03-enquete-pesquisa.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo ENQUETE (Sim, sempre / Só se for novo). A área tracejada é onde ele vai."
+  },
+  {
+    "id": "reels-quero-ir",
+    "aprovado": true,
+    "quando": "2026-11-05T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-quero-ir.mp4"
+    ],
+    "legenda": "Chegou o Quero ir.\nViu um lugar com cara de casa? Toca no coração e ele fica guardado.\nQuando você for e avaliar, ele vai pra Já fui sozinho.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Novidade",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "publicado_em": "2026-11-05T23:52:57.363Z",
+    "media_id": "18091703894248823",
+    "confirmacao": {
+      "id": "18091703894248823",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DfYQZocDWDC/",
+      "timestamp": "2026-11-05T23:53:24+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-05T23:53:32.996Z",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-quero-ir.jpg"
+  },
+  {
+    "id": "story-quiz-quero-ir",
+    "aprovado": false,
+    "quando": "2026-11-05T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-05-quiz-quero-ir.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo QUIZ (Na ficha do lugar = certa / No mapa / No perfil) + adesivo de LINK. A área tracejada é onde ele vai."
+  },
+  {
+    "id": "reels-grupo-sexta",
+    "aprovado": true,
+    "quando": "2026-11-27T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-grupo-sexta.mp4"
+    ],
+    "legenda": "Todo grupo tem essa conversa na sexta.\nManda pro seu e resolve antes.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Sextou",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-grupo-sexta.jpg",
+    "publicado_em": "2026-11-28T01:53:54.044Z",
+    "media_id": "17971273143209360",
+    "confirmacao": {
+      "id": "17971273143209360",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgRHu98B-3t/",
+      "timestamp": "2026-11-28T01:54:25+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-28T01:54:34.406Z"
+  },
+  {
+    "id": "story-enquete-role",
+    "aprovado": false,
+    "quando": "2026-11-06T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-06-enquete-role.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo ENQUETE (Rolê / Sofá). A área tracejada é onde ele vai."
+  },
+  {
+    "id": "reels-primeiro-lugar",
+    "aprovado": true,
+    "quando": "2026-11-11T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-primeiro-lugar.mp4"
+    ],
+    "legenda": "Todo mundo tem um primeiro lugar onde deu pra ser inteire.\nQual foi o seu? Conta aqui.\nNa Irisa, a gente ajuda alguém a achar o seu. O link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #BemVinde",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Irises atuais (Léo, Dandara, Luna) das fotos do painel. Fixar no 1º comentário: \"O meu foi um karaokê numa terça qualquer. E o seu?\"",
+    "publicado_em": "2026-11-12T00:16:02.031Z",
+    "media_id": "18140594746631511",
+    "confirmacao": {
+      "id": "18140594746631511",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dfnv3YqAJqY/",
+      "timestamp": "2026-11-12T00:16:58+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-12T00:17:06.704Z",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-primeiro-lugar.jpg"
+  },
+  {
+    "id": "story-caixinha-primeiro-lugar",
+    "aprovado": false,
+    "quando": "2026-11-07T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-02-caixinha-primeiro-lugar.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo CAIXA DE PERGUNTA (\"Conta qual e por quê\"). Respostas autorizadas viram o Reels do dia 15. A área tracejada é onde ele vai."
+  },
+  {
+    "id": "reels-intersexo",
+    "aprovado": false,
+    "quando": "2026-11-08T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-intersexo.mp4"
+    ],
+    "legenda": "8 de novembro, Dia da Solidariedade Intersexo.\nO I da sigla existe, e a gente fala dele.\nSe você não sabia, tudo bem. Agora sabe.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Intersexo",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "nota": "Antes de aprovar: pedir pra uma organização intersexo (ABRAI) ler o texto do vídeo.",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-intersexo.jpg"
+  },
+  {
+    "id": "story-quiz-intersexo",
+    "aprovado": false,
+    "quando": "2026-11-08T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-08-quiz-intersexo.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo QUIZ (Intersexo = certa / Indefinido / Independente). A área tracejada é onde ele vai."
+  },
+  {
+    "id": "reels-checklist",
+    "aprovado": true,
+    "quando": "2026-11-22T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-checklist.mp4"
+    ],
+    "legenda": "A checklist completa.\nO último item é o que mais importa.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Role",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Adiado de 14/11 para 21/11 a pedido do Leandro (14/11), para a semana ficar só na temática da Visibilidade Trans. Passou de 21/11 para 22/11 às 19h para dar o sábado ao carrossel Eu em novembro.",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-checklist.jpg",
+    "publicado_em": "2026-11-22T22:25:57.965Z",
+    "media_id": "17919386127497467",
+    "confirmacao": {
+      "id": "17919386127497467",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgD3-iVgkZx/",
+      "timestamp": "2026-11-22T22:26:39+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-22T22:26:50.146Z"
+  },
+  {
+    "id": "story-caixinha-bolsa",
+    "aprovado": false,
+    "quando": "2026-11-09T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-09-caixinha-bolsa.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo CAIXA DE PERGUNTA. Repostar as respostas mais engraçadas no dia seguinte. A área tracejada é onde ele vai."
+  },
+  {
+    "id": "story-caixinha-bolsa-sem-adesivo",
+    "automatico": true,
+    "aprovado": false,
+    "quando": "2026-11-09T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-09-caixinha-bolsa-sem-adesivo.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "ALTERNATIVA SEM ADESIVO do story-caixinha-bolsa: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas."
+  },
+  {
+    "id": "carrossel-anonimato",
+    "aprovado": true,
+    "quando": "2026-11-10T16:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-anonimato/06.png"
+    ],
+    "legenda": "Pergunta que a gente mais recebe.\nResposta curta: não.\nArrasta pra entender como.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Anonimato",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Teste de horário: 16h.",
+    "publicado_em": "2026-11-10T22:29:07.812Z",
+    "media_id": "18117924668115056",
+    "confirmacao": {
+      "id": "18117924668115056",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dfk-24djD0w/",
+      "timestamp": "2026-11-10T22:30:15+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-10T22:30:20.177Z"
+  },
+  {
+    "id": "story-caixinha-relato",
+    "aprovado": false,
+    "quando": "2026-11-10T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-10-caixinha-relato.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo CAIXA DE PERGUNTA. As dúvidas viram conteúdo depois. A área tracejada é onde ele vai."
+  },
+  {
+    "id": "story-caixinha-relato-sem-adesivo",
+    "automatico": true,
+    "aprovado": true,
+    "quando": "2026-11-10T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-10-caixinha-relato-sem-adesivo.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "nota": "ALTERNATIVA SEM ADESIVO do story-caixinha-relato: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas.",
+    "publicado_em": "2026-11-11T01:03:59.609Z",
+    "media_id": "17922200517458897",
+    "confirmacao": {
+      "id": "17922200517458897",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/4027698024746888182",
+      "timestamp": "2026-11-11T01:04:09+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-11T01:04:13.166Z"
+  },
+  {
+    "id": "post-nome",
+    "aprovado": true,
+    "quando": "2026-11-15T16:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-nome/01.png"
+    ],
+    "legenda": "Nome é a primeira coisa que um lugar aprende sobre você.\nÉ por isso que atendimento vale 30% da nota na Irisa.\nQual foi o último lugar que acertou o seu de primeira?\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #PessoasTrans",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Teste de horário: 16h. Abre a Semana de Conscientização Trans.",
+    "publicado_em": "2026-11-15T20:24:19.862Z",
+    "media_id": "18011735423781813",
+    "confirmacao": {
+      "id": "18011735423781813",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DfxoeKuF1TO/",
+      "timestamp": "2026-11-15T20:24:26+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-15T20:24:31.205Z"
+  },
+  {
+    "id": "story-enquete-nome",
+    "aprovado": false,
+    "quando": "2026-11-15T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-12-enquete-nome.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo ENQUETE (Já / Nunca). A área tracejada é onde ele vai."
+  },
+  {
+    "id": "story-enquete-nome-sem-adesivo",
+    "automatico": true,
+    "aprovado": false,
+    "quando": "2026-11-15T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-12-enquete-nome-sem-adesivo.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "ALTERNATIVA SEM ADESIVO do story-enquete-nome: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas."
+  },
+  {
+    "id": "reels-sexta13",
+    "aprovado": true,
+    "arquivado": true,
+    "quando": "2026-11-13T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-sexta13.mp4"
+    ],
+    "legenda": "Sexta-feira 13 e a lista de terror é outra.\nQual dá mais medo em você?\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Sextou",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "publicado_em": "2026-11-14T00:15:01.289Z",
+    "media_id": "18095287883202092",
+    "confirmacao": {
+      "id": "18095287883202092",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dfs5STrDWc1/",
+      "timestamp": "2026-11-14T00:15:32+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-14T00:15:38.881Z",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-sexta13.jpg"
+  },
+  {
+    "id": "story-enquete-medo",
+    "aprovado": false,
+    "quando": "2026-11-13T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-13-enquete-medo.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo ENQUETE (Garçom errando o pronome / \"Ambiente família\"). A área tracejada é onde ele vai."
+  },
+  {
+    "id": "story-enquete-medo-sem-adesivo",
+    "automatico": true,
+    "aprovado": true,
+    "quando": "2026-11-13T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-13-enquete-medo-sem-adesivo.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "nota": "ALTERNATIVA SEM ADESIVO do story-enquete-medo: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas.",
+    "publicado_em": "2026-11-15T20:24:19.862Z",
+    "media_id": "18389460178229547",
+    "confirmacao": {
+      "id": "18389460178229547",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/4031181231916296606",
+      "timestamp": "2026-11-15T20:24:39+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-15T20:24:41.433Z"
+  },
+  {
+    "id": "reels-lugares-casa",
+    "aprovado": false,
+    "quando": "2026-11-16T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-lugares-casa.mp4"
+    ],
+    "legenda": "A gente perguntou, vocês responderam.\nCada lugar desses merece cor no mapa.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #BemVinde",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "nota": "VÍDEO FINAL PENDENTE: abertura e fecho em docs/reels-pecas/lugares-casa-*.mp4; no meio, 4 a 6 respostas reais da caixinha do dia 07 (só de quem autorizou, sem nome de bar sem permissão). Salvar como docs/Irisa-reels-lugares-casa.mp4.",
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-lugares-casa.jpg"
+  },
+  {
+    "id": "story-obrigade",
+    "aprovado": false,
+    "quando": "2026-11-16T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-15-obrigade.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Story manual: adesivo de LINK (\"Avalia o seu lugar\"). A área tracejada é onde ele vai."
+  },
+  {
+    "id": "story-obrigade-sem-adesivo",
+    "automatico": true,
+    "aprovado": false,
+    "quando": "2026-11-16T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-15-obrigade-sem-adesivo.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "ALTERNATIVA SEM ADESIVO do story-obrigade: a pergunta está escrita na própria arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas."
+  },
+  {
+    "id": "reels-trans-banheiro",
+    "aprovado": true,
+    "quando": "2026-11-13T21:25:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/renderizar-reels-banheiro-ucv6n0/docs/Irisa-reels-trans-banheiro.mp4"
+    ],
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/renderizar-reels-banheiro-ucv6n0/docs/Irisa-reels-trans-banheiro-capa.jpg",
+    "legenda": "Pra muita gente, é só um banheiro.\nPra quem é trans, é a parte do rolê que se pensa antes de sair de casa.\nNa Irisa, quem já foi conta como foi. E quem vai depois lê antes de sair.\n\nConta pra gente: qual lugar te tratou pelo nome certo de primeira?\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Semana da Visibilidade Trans. Aprovado e mandado publicar na hora pelo Leandro no chat da sessão de 13/11/2026 (era 17/11 19h). Publicado pelo robô rodando na branch claude/renderizar-reels-banheiro-ucv6n0, com capa (campo capa -> cover_url). Som: áudio original dos clipes do Gemini + piano próprio (docs/reels-pecas/trans-banheiro/som.py e piano.py), sem música de terceiros.",
+    "publicado_em": "2026-11-14T00:25:23.465Z",
+    "media_id": "18103053995387609",
+    "confirmacao": {
+      "id": "18103053995387609",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dfs6egolfbV/",
+      "timestamp": "2026-11-14T00:26:11+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-14T00:26:22.420Z"
+  },
+  {
+    "id": "story-quiz-cartorio",
+    "aprovado": false,
+    "quando": "2026-11-17T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-17-quiz-cartorio.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": false,
+    "nota": "Semana da Visibilidade Trans. Story manual: adesivo QUIZ com 2009 / 2014 / 2018 / 2022, certa: 2018 (STF, ADI 4275, março de 2018). A área tracejada é onde ele vai."
+  },
+  {
+    "id": "story-quiz-cartorio-sem-adesivo",
+    "automatico": true,
+    "aprovado": true,
+    "quando": "2026-11-17T20:00:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-17-quiz-cartorio-sem-adesivo.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "nota": "ALTERNATIVA SEM ADESIVO do story-quiz-cartorio: as opções estão escritas na arte e pede para responder no story. Dá para o robô postar (imagem pura). Aprovar esta OU a original (manual com adesivo), nunca as duas.",
+    "publicado_em": "2026-11-18T03:39:24.239Z",
+    "media_id": "17886799821628347",
+    "confirmacao": {
+      "id": "17886799821628347",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/4032849668174484146",
+      "timestamp": "2026-11-18T03:39:33+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-18T03:39:36.671Z"
+  },
+  {
+    "id": "story-quiz-cartorio-resposta",
+    "automatico": true,
+    "aprovado": true,
+    "quando": "2026-11-17T20:30:00-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-novembro/story-17-quiz-cartorio-resposta.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "nota": "A resposta do quiz (2018, STF). Imagem pura, sem adesivo: dá para o robô postar. Vai logo depois do quiz, qualquer que seja a versão aprovada.",
+    "publicado_em": "2026-11-18T03:39:24.239Z",
+    "media_id": "18139549390639580",
+    "confirmacao": {
+      "id": "18139549390639580",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/stories/appirisa/4032849773870956129",
+      "timestamp": "2026-11-18T03:39:44+0000",
+      "na_lista_de_stories_ativos": true
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-18T03:39:46.841Z"
+  },
+  {
+    "id": "reels-nome-certo",
+    "aprovado": true,
+    "arquivado": true,
+    "quando": "2026-11-18T19:00:00-03:00",
+    "tipo": "REELS",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-nome-certo.mp4"
+    ],
+    "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-nome-certo-capa.jpg",
+    "legenda": "O garçom perguntou meu nome. E usou.\nSem pedir documento, sem perguntar duas vezes, sem errar na hora da conta.\nNome certo de primeira é acolhimento, e entra na nota de atendimento da Irisa.\nComenta onde isso aconteceu com você. Se foi ruim, o lugar pra contar é a avaliação no app.\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Semana da Visibilidade Trans. Reels de reconhecimento (18 s), pede comentário. As respostas viram o próximo Reels, sem citar lugar sem autorização. Aprovado pelo Leandro no chat em 14/11.",
+    "publicado_em": "2026-11-18T22:18:22.158Z",
+    "media_id": "18576470368077992",
+    "confirmacao": {
+      "id": "18576470368077992",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Df5j6joFRqg/",
+      "timestamp": "2026-11-18T22:18:54+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-18T22:19:03.104Z"
+  },
+  {
+    "id": "carrossel-banheiro",
+    "aprovado": true,
+    "quando": "2026-11-14T17:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-banheiro/07.png"
+    ],
+    "legenda": "“E o banheiro?” é uma das quatro perguntas da Irisa. E vale 25% da nota.\nEla não mede limpeza. Mede se você usou o banheiro que quis, sem ser questionade.\nDe 1 a 5: barraram é 1, ninguém reparou é 5.\nNão usou? Pode pular.\nSalva pra próxima avaliação e conta: em qual lugar você usou e ninguém reparou?\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Semana da Visibilidade Trans. Como responder a pergunta do banheiro (7 lâminas, capa escura). Adiantado de 17/11 para 14/11 às 17h (sábado) e aprovado pelo Leandro no chat em 14/11: continuação do Reels O banheiro de 13/11.",
+    "publicado_em": "2026-11-14T21:51:34.896Z",
+    "media_id": "18182323807440817",
+    "confirmacao": {
+      "id": "18182323807440817",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DfvNwAMif8v/",
+      "timestamp": "2026-11-14T21:52:29+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-14T21:52:34.916Z"
+  },
+  {
+    "id": "carrossel-mito-trans",
+    "aprovado": true,
+    "quando": "2026-11-17T16:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-mito-trans/07.png"
+    ],
+    "legenda": "Mito ou verdade, edição trans.\nCirurgia pra mudar o nome no cartório? Mito.\nNome social no SUS e na escola? É direito.\nTransfobia é crime? Verdade, desde 2019.\nMas direito no papel não garante o nome certo no balcão. É por isso que a gente avalia.\nQual dessas você não sabia? Comenta o número da lâmina.\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": true,
+    "nota": "Semana da Visibilidade Trans. Mito ou verdade, edição trans (7 lâminas, capa escura). Fontes conferidas em 14/11: STF ADI 4275 e Provimento CNJ 73/2018 (hoje arts. 516 a 523 do Provimento 149/2023); Portaria MS 1.820/2009; Resolução CNE/CP 1/2018 (arts. 3º e 4º); STF ADO 26 e MI 4733 (13/06/2019). A lâmina 2 não diz o ano de propósito: é a resposta do quiz do story das 20h. Aprovado pelo Leandro no chat em 14/11.",
+    "publicado_em": "2026-11-17T21:53:26.387Z",
+    "media_id": "18390304030238756",
+    "confirmacao": {
+      "id": "18390304030238756",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Df28Xk0E6_M/",
+      "timestamp": "2026-11-17T21:54:32+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-17T21:54:39.862Z"
+  },
+  {
+    "id": "carrossel-eu-em-novembro",
+    "aprovado": false,
+    "quando": "2026-11-21T17:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-eu-em-novembro/07.png"
+    ],
+    "legenda": "2026 ia ser meu ano. Ia.\nEu em janeiro: \"esse ano eu saio mais\".\nEu em novembro: ainda perguntando no grupo se o bar é de boa.\nAinda dá tempo de cumprir uma: avalia um lugar onde você foi bem recebide esse ano. Leva um minuto.\nQual promessa de janeiro você cumpriu? Vale contar a que não cumpriu também.\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #EuEmNovembro",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "nota": "Meme do momento (eu em janeiro × eu em novembro, \"2026 ia ser meu ano\"), 7 lâminas, capa clara. Sábado às 17h. Antes de aprovar, conferir no Instagram se o meme ainda está rodando. Aprovado pelo Leandro no chat em 14/11."
+  },
+  {
+    "id": "carrossel-lugar-acerta",
+    "quando": "2026-11-16T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/05.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/06.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-lugar-acerta/07.png"
+    ],
+    "legenda": "Seu lugar favorito quer acolher gente trans? Manda isso pra ele.\nCinco coisas que custam zero:\nPerguntar o nome e usar.\nDocumento com outro nome? Vale o que a pessoa disse.\nNinguém fiscaliza a porta do banheiro.\nErrou o pronome? Corrige e segue.\nA equipe toda sabe, não só o dono.\nQual lugar já faz tudo isso? Marca aqui e avalia no app.\nO link está na bio. Na App Store e no Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #VisibilidadeTrans",
+    "primeiro_comentario": "appirisa.com.br",
+    "aprovado": true,
+    "publicado": true,
+    "nota": "Semana da Visibilidade Trans. Cinco coisas que um lugar pode fazer para acolher gente trans (7 lâminas, capa clara), feito para mandar para o estabelecimento. Criado em 16/11 a pedido do Leandro porque a enquete de 15/11 não rendeu. Aprovado no chat pelo Leandro em 16/11.",
+    "publicado_em": "2026-11-16T22:46:28.998Z",
+    "media_id": "17956158288341629",
+    "confirmacao": {
+      "id": "17956158288341629",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Df0dnBwDaOV/",
+      "timestamp": "2026-11-16T22:47:15+0000"
+    },
+    "confirmado": true,
+    "confirmado_em": "2026-11-16T22:47:22.006Z"
+  },
+  {
+    "id": "post-hiv",
+    "quando": "2026-12-01T20:50:19-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/post-hiv/01.png"
+    ],
+    "legenda": "Indetectável = intransmissível.\n\nPessoa que vive com HIV, em tratamento e com carga viral indetectável, não transmite o vírus pelo sexo. Isso é consenso científico, reconhecido pelo Ministério da Saúde e pela UNAIDS.\n\nNo SUS, de graça:\n• teste de HIV, sem pedido médico\n• PrEP, pra prevenir antes\n• PEP, em até 72 h depois de uma exposição de risco\n• tratamento\n\nE discriminar alguém por viver com HIV é crime (Lei 12.984/2014).\n\nTodo mundo precisa saber. Compartilha.\n\nOnde testar e onde pegar PrEP ou PEP? Tá na aba Apoio da Irisa.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #DezembroVermelho",
+    "primeiro_comentario": "",
+    "aprovado": false,
+    "publicado": true,
+    "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\").",
+    "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
+    "tentativas": 2
+  },
+  {
+    "id": "story-pep-quiz",
+    "automatico": true,
+    "aprovado": false,
+    "quando": "2026-12-01T20:51:19-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-dezembro/story-01-pep-quiz.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sem adesivo.",
+    "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
+    "tentativas": 2
+  },
+  {
+    "id": "story-pep-resposta",
+    "automatico": true,
+    "aprovado": false,
+    "quando": "2026-12-01T20:52:19-03:00",
+    "tipo": "STORY",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/stories-dezembro/story-01-pep-resposta.png"
+    ],
+    "legenda": "",
+    "primeiro_comentario": "",
+    "publicado": true,
+    "nota": "Dia Mundial de Luta contra a Aids (01/12). Aprovado pelo Leandro no chat de outra sessão (\"publica no insta\"). Imagem pura, sai depois do quiz.",
+    "ultimo_erro": "17841429721624871/media: Error validating access token: Session has expired on Sunday, 29-Nov-26 13:47:38 PST. The current time is Tuesday, 01-Dec-26 20:18:46 PST. (código 190, subcódigo 463)",
+    "tentativas": 2
+  },
+  {
+    "id": "carrossel-retrospectiva",
+    "aprovado": false,
+    "quando": "2026-12-04T19:00:00-03:00",
+    "tipo": "POST",
+    "midias": [
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/01.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/02.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/03.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/04.png",
+      "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/carrossel-retrospectiva/05.png"
+    ],
+    "legenda": "Seu ano em cor. 🌈\n\nA retrospectiva da Irisa chegou. Em um toque, o app monta um story com o seu 2026:\n\n• quantos lugares você irisou e a cidade onde mais deu cor\n• quantas pessoas abriram a ficha depois da sua avaliação\n• suas três conquistas mais recentes, com o seu irise junto\n\nSem seu apelido e sem nenhum endereço. O mapa é desenho. Os números são seus.\n\nComo gerar: abre a Irisa, toca em \"Ver minha retrospectiva\" no Início (ou no Perfil) e depois em \"Story do Instagram\". Se o cartão não aparecer, fecha o app e abre de novo. Aparece pra quem irisou pelo menos um lugar em 2026, até janeiro.\n\nQuantos lugares você irisou esse ano? Posta o seu e marca a @appirisa que a gente reposta.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Retrospectiva2026",
+    "primeiro_comentario": "appirisa.com.br",
+    "publicado": false,
+    "nota": "Anúncio da retrospectiva no app (update de 03/12). 5 lâminas, capa clara (depois do post-hiv escuro). Story de exemplo com números fictícios na capa."
+  }
 ]
