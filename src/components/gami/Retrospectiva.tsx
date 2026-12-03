@@ -9,9 +9,10 @@ import Animated, {
   useReducedMotion,
   useSharedValue,
   withDelay,
+  withRepeat,
   withTiming,
 } from "react-native-reanimated";
-import Svg, { Circle, Defs, G, LinearGradient, Mask, Path, Rect, Stop, Text as SvgText } from "react-native-svg";
+import Svg, { Circle, Defs, G, LinearGradient, Mask, Path, RadialGradient, Rect, Stop, Text as SvgText } from "react-native-svg";
 
 import { Counter } from "@/components/gami/Anim";
 import { CompartilharSheet, podeCompartilhar, type Compartilhavel } from "@/components/gami/Compartilhar";
@@ -55,7 +56,17 @@ function Mapinha() {
     if (reduce) return;
     k.set(withDelay(300, withTiming(1, { duration: 1400, easing: Easing.out(Easing.cubic) })));
   }, [k, reduce]);
+  // Depois de traçado, um brilho corre pelo caminho sem parar (pedido dele: o trajeto vivo o tempo todo).
+  const loop = useSharedValue(0);
+  useEffect(() => {
+    if (reduce) return;
+    loop.set(withDelay(1900, withRepeat(withTiming(1, { duration: 3200, easing: Easing.linear }), -1, false)));
+  }, [loop, reduce]);
   const traco = useAnimatedProps(() => ({ strokeDashoffset: ROTA_LEN * (1 - k.get()) }));
+  const brilho = useAnimatedProps(() => ({
+    opacity: k.get() < 1 || reduce ? 0 : 0.85,
+    strokeDashoffset: ROTA_LEN * 0.16 + ROTA_LEN - loop.get() * (ROTA_LEN * 2.16),
+  }));
   return (
     <Svg width={MW} height={MH} style={{ position: "absolute", right: 0, top: 0 }}>
       <Defs>
@@ -81,17 +92,21 @@ function Mapinha() {
       </G>
       <APath d={ROTA} stroke="url(#rhRota)" strokeWidth={7} strokeLinecap="round" fill="none" opacity={0.25} strokeDasharray={[ROTA_LEN, ROTA_LEN]} animatedProps={traco} />
       <APath d={ROTA} stroke="url(#rhRota)" strokeWidth={3} strokeLinecap="round" fill="none" strokeDasharray={[ROTA_LEN, ROTA_LEN]} animatedProps={traco} />
+      <APath d={ROTA} stroke="#fff" strokeWidth={3} strokeLinecap="round" fill="none" strokeDasharray={[ROTA_LEN * 0.16, ROTA_LEN * 2]} animatedProps={brilho} />
       {PONTOS.map(([x, y, c], i) => (
-        <Ponto key={i} k={k} limiar={0.1 + i * 0.4} cx={x} cy={y} fill={c} />
+        <Ponto key={i} k={k} loop={loop} limiar={0.1 + i * 0.4} cx={x} cy={y} fill={c} />
       ))}
     </Svg>
   );
 }
 
-function Ponto({ k, limiar, cx, cy, fill }: { k: SharedValue<number>; limiar: number; cx: number; cy: number; fill: string }) {
+function Ponto({ k, loop, limiar, cx, cy, fill }: { k: SharedValue<number>; loop: SharedValue<number>; limiar: number; cx: number; cy: number; fill: string }) {
   const ap = useAnimatedProps(() => {
     const p = Math.min(1, Math.max(0, (k.get() - limiar) / 0.25));
-    return { r: 5 * (0.3 + 0.7 * p), opacity: p };
+    // o ponto incha de leve quando o brilho passa por ele
+    const d = Math.abs(loop.get() - limiar / 1.1);
+    const pulso = p >= 1 ? 1 + 0.35 * Math.max(0, 1 - d / 0.08) : 1;
+    return { r: 5 * (0.3 + 0.7 * p) * pulso, opacity: p };
   });
   return <ACircle cx={cx} cy={cy} fill={fill} stroke="#fff" strokeWidth={2} animatedProps={ap} />;
 }
@@ -129,6 +144,33 @@ function Irise() {
   );
 }
 
+/** As mesmas manchas de cor do cartão do story, para o vidro não ler como branco (retorno dele, 03/12). */
+function Manchas({ w, h }: { w: number; h: number }) {
+  const m: [string, number, number, number][] = [
+    [colors.coral, 0, 0, 0.26],
+    [colors.yellow, w * 0.45, h, 0.26],
+    [colors.turquoise, w, h * 0.3, 0.22],
+    [colors.lilac, w, h, 0.3],
+    ["#FF9BD1", w * 0.3, h * 0.5, 0.14],
+  ];
+  return (
+    <Svg width={w} height={h} style={{ position: "absolute", top: 0, left: 0 }}>
+      <Defs>
+        {m.map(([c, , , o], i) => (
+          <RadialGradient key={i} id={`rhm${i}`} cx="50%" cy="50%" r="50%">
+            <Stop offset="0" stopColor={c} stopOpacity={o} />
+            <Stop offset="1" stopColor={c} stopOpacity={0} />
+          </RadialGradient>
+        ))}
+      </Defs>
+      <Rect width={w} height={h} fill="rgba(255,255,255,0.55)" />
+      {m.map(([, x, y], i) => (
+        <Rect key={i} x={x - 200} y={y - 200} width={400} height={400} fill={`url(#rhm${i})`} />
+      ))}
+    </Svg>
+  );
+}
+
 function TituloCor() {
   return (
     <Svg width={200} height={70}>
@@ -142,8 +184,12 @@ function TituloCor() {
       <SvgText x={0} y={26} fontSize={28} fontFamily={fonts.bodyBold} letterSpacing={-1} fill={colors.ink}>
         Seu ano
       </SvgText>
+      {/* "cor." em texto próprio: degradê em texto aninhado sai deslocado no iOS */}
       <SvgText x={0} y={60} fontSize={28} fontFamily={fonts.bodyBold} letterSpacing={-1} fill={colors.ink}>
-        em <SvgText fill="url(#rhCor)">cor.</SvgText>
+        em
+      </SvgText>
+      <SvgText x={46} y={60} fontSize={28} fontFamily={fonts.bodyBold} letterSpacing={-1} fill="url(#rhCor)">
+        cor.
       </SvgText>
     </Svg>
   );
@@ -152,6 +198,7 @@ function TituloCor() {
 export function RetrospectivaCard({ compacto = false }: { compacto?: boolean }) {
   const { data: r } = useRetrospectiva();
   const [c, setC] = useState<Compartilhavel | null>(null);
+  const [tam, setTam] = useState({ w: 0, h: 0 });
   if (!r || r.lugares < 1 || !podeCompartilhar()) return null;
   const abrir = () => setC({ tipo: "retrospectiva", r });
 
@@ -177,10 +224,12 @@ export function RetrospectivaCard({ compacto = false }: { compacto?: boolean }) 
       ) : (
         <Pressable
           onPress={abrir}
-          className="overflow-hidden rounded-3xl bg-surface active:opacity-90"
-          style={[shadow.card, { minHeight: 196 }]}
+          className="overflow-hidden rounded-3xl active:opacity-90"
+          style={[shadow.card, { minHeight: 196, borderWidth: 1, borderColor: "rgba(255,255,255,0.8)" }]}
           accessibilityRole="button"
+          onLayout={(e) => setTam({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}
         >
+          {tam.w > 0 && <Manchas w={tam.w} h={tam.h} />}
           <Mapinha />
           <Irise />
           <View className="p-4" style={{ width: "100%", paddingRight: MW - 20 }}>
