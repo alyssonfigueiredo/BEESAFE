@@ -348,26 +348,28 @@ export function RetroCartao({
       </View>
       {/* número do ano */}
       <Sobe rel={rel} a={T.numeros} style={{ position: "absolute", top: 210, left: 26, right: 26 }}>
-        {/* o número fica em Text próprio: aninhado num Text de lineHeight menor, o iOS corta o glifo em cima */}
-        <View style={{ flexDirection: "row", alignItems: "baseline", gap: 8 }}>
+        {/* Space Grotesk Bold precisa de entrelinha ≥ 1,3 × o corpo: com menos, o iOS corta o topo do
+            glifo (o "200" saiu sem cabeça em 03/12). Sem alignItems baseline, que no RN não alinha de
+            verdade: a palavra fica em flex-end com uma folga medida. */}
+        <View style={{ flexDirection: "row", alignItems: "flex-end", gap: 8 }}>
           {animado ? (
             <Counter
               value={r.lugares}
               delay={T.numeros + 100}
               duration={2200}
               className="font-body-bold text-ink"
-              style={{ fontSize: 60, lineHeight: 64, letterSpacing: -3 }}
+              style={{ fontSize: 60, lineHeight: 78, letterSpacing: -3 }}
             />
           ) : (
-            <Text className="font-body-bold text-ink" style={{ fontSize: 60, lineHeight: 64, letterSpacing: -3 }}>
+            <Text className="font-body-bold text-ink" style={{ fontSize: 60, lineHeight: 78, letterSpacing: -3 }}>
               {r.lugares}
             </Text>
           )}
-          <Text className="font-body-bold text-ink" style={{ fontSize: 30, lineHeight: 36, letterSpacing: -1.2 }}>
+          <Text className="font-body-bold text-ink" style={{ fontSize: 30, lineHeight: 40, letterSpacing: -1.2, marginBottom: 8 }}>
             {r.lugares === 1 ? "lugar" : "lugares"}
           </Text>
         </View>
-        <Text className="font-body-bold text-ink" style={{ fontSize: 40, lineHeight: 44, letterSpacing: -1.6, marginTop: -10 }}>
+        <Text className="font-body-bold text-ink" style={{ fontSize: 40, lineHeight: 52, letterSpacing: -1.6, marginTop: -14 }}>
           {r.lugares === 1 ? "irisado" : "irisados"}
         </Text>
         {lugar && (

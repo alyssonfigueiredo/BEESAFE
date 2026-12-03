@@ -245,7 +245,7 @@ export function RetrospectivaCard({ compacto = false }: { compacto?: boolean }) 
                 delay={500}
                 duration={1400}
                 className="font-display text-ink"
-                style={{ fontSize: 44, lineHeight: 50, letterSpacing: -1 }}
+                style={{ fontSize: 44, lineHeight: 54, letterSpacing: -1 }}
               />
               <Text className="font-body-medium text-[13px] leading-[16px] text-muted" style={{ flexShrink: 1 }}>
                 {r.lugares === 1 ? "lugar\nirisado" : "lugares\nirisados"}
