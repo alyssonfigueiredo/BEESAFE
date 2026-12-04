@@ -994,6 +994,9 @@ O smoke usa stubs de pg_net (`supabase/dev/pg_net/`), storage, vault e pgcrypto 
 - **Capa de Reels (14/11/2026):** todo Reels da fila com vídeo no repositório ganhou `capa` em `docs/capas/<id>.jpg`
   (quadro do fim do vídeo; no reels-checklist, o gancho "Antes de sair"). A `capa` é a que o robô manda como capa
   no Instagram (`cover_url`) e a que a grade do painel mostra. Sem capa: reels-apple e reels-10 (sem vídeo na fila).
+- **Horário oficial de feed (POST/REELS): 18h, não 19h (decisão dele, 04/12/2026).** Peça nova de feed entra em
+  `fila.json` com `quando` às 18h (stories seguem como estavam, 12h ou 20h). Não precisa corrigir peça antiga já
+  publicada; só vale pra daqui pra frente.
 
 - **Robô não cumpria o horário (14/11/2026):** o `schedule` do GitHub rodou 4 vezes no dia e o post das 17h só saiu
   disparado à mão. Migration 85: o banco chama o workflow pela API do GitHub a cada 15 min (`ig_disparar_robo`, pg_cron
