@@ -98,15 +98,15 @@ IRISES.forEach(([n,nome,classe,pron,bio,cor,clip,off,zoom],i)=>{
    <div class="tags"><span class="cl" style="background:var(${cor})">${classe}</span><span class="pr">${pron}</span></div></div>`;
   box.appendChild(d);
 });
-const INI=3600, DUR=4500, FIM=INI+8*DUR, TOTAL=FIM+6500;
+const INI=4300, DUR=5800, FIM=INI+8*DUR, TOTAL=FIM+7500; // 04/12: mais lento (retorno do Leandro: estava acelerado)
 A($("#brand"),[{opacity:0},{opacity:1}],400,600,"linear");
 // marca em branco em cima dos vídeos
 A($("#brand"),[{color:"#141829"},{color:"#141829",offset:(INI-200)/TOTAL},{color:"#fff",offset:INI/TOTAL},{color:"#fff",offset:(FIM-100)/TOTAL},{color:"#141829",offset:FIM/TOTAL},{color:"#141829"}],0,TOTAL,"linear");
 // gancho
 scene("#s0",0,INI);
 A($("#e0"),IN_BLUR,100,600);
-words("#h0",350,900,900);
-A($("#b0"),IN_BLUR,1900,800);
+words("#h0",350,1000,900);
+A($("#b0"),IN_BLUR,2300,800);
 // desfile: vídeo cheio, frase em cima, nome entra aos 2,4 s
 IRISES.forEach((p,i)=>{
   const t=INI+i*DUR, d=$("#bt"+i), R=t+2400;
@@ -119,9 +119,9 @@ IRISES.forEach((p,i)=>{
 });
 // fecho
 scene("#s9",FIM,TOTAL+1000);
-words("#t9",FIM+200,700,800);
-A($("#b9"),IN_BLUR,FIM+2300,800);
-A($("#c9"),IN_BLUR,FIM+3000,700);
+words("#t9",FIM+200,800,800);
+A($("#b9"),IN_BLUR,FIM+2700,800);
+A($("#c9"),IN_BLUR,FIM+3500,700);
 // relógio: posiciona o vídeo do beat ativo no tempo certo
 window.__setT=function(t){
   document.getAnimations().forEach(a=>{a.pause();a.currentTime=t});
