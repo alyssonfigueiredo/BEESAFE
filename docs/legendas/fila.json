@@ -1517,7 +1517,7 @@
   {
     "id": "reels-retrospectiva",
     "aprovado": false,
-    "quando": "2026-12-04T19:00:00-03:00",
+    "quando": "2026-12-04T18:00:00-03:00",
     "tipo": "REELS",
     "midias": [
       "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-retrospectiva.mp4"
