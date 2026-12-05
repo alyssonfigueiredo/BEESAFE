@@ -1538,7 +1538,18 @@
   "primeiro_comentario": "appirisa.com.br",
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-confra.jpg",
-  "nota": "Criado em 02/12 (plano de dezembro). Reels de reconhecimento com o clipe da cadeira vazia (Gemini, gerado pelo Leandro em 02/12). Análise: reels emocional com época foi o formato que mais gerou envio na conta; pede envio por DM. Esperando o ok dele. Aprovado no chat pelo Leandro em 02/12 (publicar 03/12 às 18h)."
+  "nota": "Criado em 02/12 (plano de dezembro). Reels de reconhecimento com o clipe da cadeira vazia (Gemini, gerado pelo Leandro em 02/12). Análise: reels emocional com época foi o formato que mais gerou envio na conta; pede envio por DM. Esperando o ok dele. Aprovado no chat pelo Leandro em 02/12 (publicar 03/12 às 18h).",
+  "publicado": true,
+  "publicado_em": "2026-12-03T21:02:38.844Z",
+  "media_id": "17924732283543965",
+  "confirmacao": {
+   "id": "17924732283543965",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DggDRLXBG_2/",
+   "timestamp": "2026-12-03T21:03:56+0000"
+  },
+  "confirmado": true,
+  "confirmado_em": "2026-12-03T21:04:04.283Z"
  },
  {
   "id": "carrossel-retrospectiva",
@@ -1559,8 +1570,8 @@
  },
  {
   "id": "reels-retrospectiva",
-  "aprovado": false,
-  "quando": "2026-12-04T19:00:00-03:00",
+  "aprovado": true,
+  "quando": "2026-12-04T18:00:00-03:00",
   "tipo": "REELS",
   "midias": [
    "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-retrospectiva.mp4"
@@ -1568,20 +1579,31 @@
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/reels-retrospectiva/capa.jpg",
   "legenda": "Quantos lugares você irisou em 2026? 🌈\n\nA retrospectiva chegou na Irisa. O app monta um story com o seu ano em cor: os lugares que você irisou, quantas pessoas abriram a ficha depois da sua avaliação e as suas conquistas.\n\nSem nome. Sem endereço. O mapa é desenho. Os números são seus.\n\nAbre a Irisa e toca em \"Ver minha retrospectiva\". Posta o seu e marca a @appirisa.\n\nO link está na bio.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #Retrospectiva2026",
   "primeiro_comentario": "appirisa.com.br",
-  "publicado": false,
-  "nota": "Reels de 21 s anunciando a retrospectiva (números de exemplo no story mostrado). Vai antes do carrossel-retrospectiva (06/12)."
+  "publicado": true,
+  "nota": "Reels de 21 s anunciando a retrospectiva (números de exemplo no story mostrado). Vai antes do carrossel-retrospectiva (06/12).",
+  "publicado_em": "2026-12-05T12:34:28.160Z",
+  "media_id": "18118969412464380",
+  "confirmacao": {
+   "id": "18118969412464380",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgkSmrrNSoB/",
+   "timestamp": "2026-12-05T12:35:00+0000"
+  },
+  "confirmado": true,
+  "confirmado_em": "2026-12-05T12:35:12.018Z"
  },
  {
   "id": "reels-qual-irise",
-  "quando": "2026-12-05T18:00:00-03:00",
+  "quando": "2026-12-07T18:00:00-03:00",
   "tipo": "REELS",
   "midias": [
    "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-qual-irise.mp4"
   ],
-  "legenda": "Qual irise é você? 🌈\n\nKai sabe a playlist de cada balada. Léo avisa antes: \"lá é furado\". Ali não resolve sua vida, mas fica do lado. Bento chega e já conhece metade do bar. Dante acompanha até a porta sem drama. Rafa sabe a nota de cada bairro. Yara vive achando lugar novo. Dandara cobra água e pergunta se você chegou bem.\n\nNa Irisa, o irise que você escolhe anda com você: missão do dia, lugar de verdade do mapa, aviso quando falta pouco pra uma conquista.\n\nComenta o seu. E marca quem é o Bento da sua turma.\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #QualVoceE",
+  "legenda": "Qual irise é você? 🌈\n\nKai sabe a playlist de cada balada. Léo avisa antes: \"lá é furado\". Ali não resolve sua vida, mas fica do lado. Bento chega e já conhece metade do bar. Dante acompanha até a porta sem drama. Rafa sabe a nota de cada bairro. Yara vive achando lugar novo. Dandara cobra água e pergunta se você chegou bem.\n\nNa Irisa, o irise que você escolhe anda com você: missão do dia, lugar de verdade do mapa, aviso quando falta pouco pra uma conquista.\n\nComenta o seu. E marca quem é o Bento da sua turma.\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n🎵 Wallpaper · Kevin MacLeod (incompetech.com) · CC BY 4.0\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #QualVoceE",
   "primeiro_comentario": "appirisa.com.br",
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-qual-irise.jpg",
-  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). v2 em 03/12: a v1 em letreiro + poses estáticas ficou rápida demais (retorno dele); agora são 8 clipes gerados no Gemini (docs/clipes/irise-*.mp4), 4,5 s por irise, frase-gatilho em cima e nome no final, 46 s. Kai com zoom para esconder o logo do equipamento. Análise: formato 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Aprovado no chat em 03/12 pelo Leandro para sábado 05/12 18h."
+  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). v2 em 03/12: a v1 em letreiro + poses estáticas ficou rápida demais (retorno dele); agora são 8 clipes gerados no Gemini (docs/clipes/irise-*.mp4), 4,5 s por irise, frase-gatilho em cima e nome no final, 46 s. Kai com zoom para esconder o logo do equipamento. Análise: formato 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Aprovado no chat em 03/12 pelo Leandro para sábado 05/12 18h. Publicado em 05/12 e apagado pelo Alysson (já tinha saído outro reels no dia); reagendado para 07/12 18h, aprovação mantida. 04/12: ritmo mais lento (5,8 s por irise, 58 s). 05/12: publicado 18h03 e apagado pelo Alysson (a retrospectiva tinha saído atrasada); reagendado 07/12 18h. Ganhou áudio: trilha CC BY + ambiente dos clipes sem fala (scripts/reels-qual-irise-audio.sh); crédito da música na legenda é obrigatório.",
+  "publicado": false
  }
 ]
