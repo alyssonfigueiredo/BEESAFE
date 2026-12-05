@@ -1594,7 +1594,7 @@
  },
  {
   "id": "reels-qual-irise",
-  "quando": "2026-12-05T18:00:00-03:00",
+  "quando": "2026-12-07T18:00:00-03:00",
   "tipo": "REELS",
   "midias": [
    "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-qual-irise.mp4"
@@ -1603,17 +1603,7 @@
   "primeiro_comentario": "appirisa.com.br",
   "aprovado": true,
   "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-qual-irise.jpg",
-  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). v2 em 03/12: a v1 em letreiro + poses estáticas ficou rápida demais (retorno dele); agora são 8 clipes gerados no Gemini (docs/clipes/irise-*.mp4), 4,5 s por irise, frase-gatilho em cima e nome no final, 46 s. Kai com zoom para esconder o logo do equipamento. Análise: formato 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Aprovado no chat em 03/12 pelo Leandro para sábado 05/12 18h.",
-  "publicado": true,
-  "publicado_em": "2026-12-05T21:02:58.125Z",
-  "media_id": "17937161670423970",
-  "confirmacao": {
-   "id": "17937161670423970",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DglMzzGBdjN/",
-   "timestamp": "2026-12-05T21:03:51+0000"
-  },
-  "confirmado": true,
-  "confirmado_em": "2026-12-05T21:04:00.220Z"
+  "nota": "Criado em 02/12 (plano de dezembro, pedido do Leandro para sábado). v2 em 03/12: a v1 em letreiro + poses estáticas ficou rápida demais (retorno dele); agora são 8 clipes gerados no Gemini (docs/clipes/irise-*.mp4), 4,5 s por irise, frase-gatilho em cima e nome no final, 46 s. Kai com zoom para esconder o logo do equipamento. Análise: formato 'qual você é' é o que mais gera marcação de amigo e comentário; os irises são o ativo visual próprio da conta. Aprovado no chat em 03/12 pelo Leandro para sábado 05/12 18h. Publicado em 05/12 e apagado pelo Alysson (já tinha saído outro reels no dia); reagendado para 07/12 18h, aprovação mantida.",
+  "publicado": false
  }
 ]
