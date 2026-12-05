@@ -137,6 +137,8 @@ async function main() {
     }
   }
 
+  // Tolerância de atraso: até 90 min depois do `quando` ainda sai; depois disso só reagendando.
+  const JANELA_MS = 90 * 60 * 1000;
   for (const item of fila) {
     if (item.publicado) continue;
     if (!item.aprovado) continue; // nunca publica sem "aprovado": true marcado à mão
@@ -145,6 +147,10 @@ async function main() {
     // Story com adesivo (link, enquete, caixinha) a API não posta: segue manual.
     if (item.tipo === "STORY" && !item.automatico) continue;
     if (new Date(item.quando) > agora) continue;
+    // Hora passou faz mais de JANELA_MS: NÃO publica. Aconteceu em 04/12/2026 (reels-retrospectiva aprovado
+    // só no dia seguinte saiu 18 h depois da hora e o Alysson teve que apagar). Reagendar na fila ou
+    // "Publicar agora" no painel (puxa o `quando` pra agora) é o que libera.
+    if (agora - new Date(item.quando) > JANELA_MS) continue;
     console.log(`publicando ${item.id} (${item.tipo})...`);
     try {
       const mediaId =
@@ -181,7 +187,14 @@ async function main() {
     if (item.publicado || !item.aprovado || item.arquivado) continue;
     if (item.tipo === "STORY" && !item.automatico) continue;
     const atraso = agora - new Date(item.quando);
-    if (atraso > ATRASO_MS && !falhas.some((f) => f.startsWith(`${item.id} `))) {
+    if (atraso > JANELA_MS) {
+      if (!item.atrasada) {
+        item.atrasada = true;
+        item.ultimo_erro = `Hora passou há ${Math.round(atraso / 60000)} min: não publiquei (janela de ${JANELA_MS / 60000} min). Reagende ou use "Publicar agora" no painel.`;
+        mudou = true;
+      }
+      if (!falhas.some((f) => f.startsWith(`${item.id} `))) falhas.push(`${item.id} (${item.tipo}, ${item.quando}): ${item.ultimo_erro}`);
+    } else if (atraso > ATRASO_MS && !falhas.some((f) => f.startsWith(`${item.id} `))) {
       falhas.push(`${item.id} (${item.tipo}, ${item.quando}): aprovado e atrasado ${Math.round(atraso / 60000)} min, sem publicar.`);
     }
   }
