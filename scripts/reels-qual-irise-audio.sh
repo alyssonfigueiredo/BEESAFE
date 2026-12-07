@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Põe áudio no reel "Qual irise é você?" (docs/Irisa-reels-qual-irise.mp4), que o story-video.mjs grava mudo.
-# - Trilha: "Wallpaper", Kevin MacLeod (incompetech.com), CC BY 4.0 — crédito obrigatório na legenda.
+# - Trilha: "Cheery Monday", Kevin MacLeod (incompetech.com), CC BY 4.0 — crédito obrigatório na legenda.
 # - Ambiente dos clipes do Gemini só onde não tem fala: Léo (1), Dante (4), Yara (6), Dandara (7).
 #   Bento e Rafa falam em inglês (fora); Kai e Ali não têm áudio.
 # Tempos = INI + i*DUR do html (INI 4300, DUR 5800); o clipe começa no offset p[7] do html (1,0 s nesses quatro).
@@ -9,10 +9,10 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 FF=${FFMPEG:-ffmpeg}
 IN=docs/Irisa-reels-qual-irise.mp4
-TRILHA=${TRILHA:-/tmp/claude-0/trilha/Wallpaper.mp3}
+TRILHA=${TRILHA:-/tmp/claude-0/trilha/Cheery Monday.mp3}
 if [ ! -s "$TRILHA" ]; then
   mkdir -p "$(dirname "$TRILHA")"
-  curl -sL -o "$TRILHA" "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3"
+  curl -sL -o "$TRILHA" "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cheery%20Monday.mp3"
 fi
 TOTAL=58.2
 amb() { # entrada, início do beat em ms, ganho
