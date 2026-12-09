@@ -1717,5 +1717,19 @@
   "legenda": "",
   "automatico": true,
   "nota": "Versão sem adesivo (o robô publica sozinho se aprovada). Nunca aprovar as duas. Criado em 07/12."
+ },
+ {
+  "id": "reels-familia",
+  "quando": "2026-12-09T18:00:00-03:00",
+  "tipo": "REELS",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-familia.mp4"
+  ],
+  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-familia.jpg",
+  "legenda": "\"Vem sozinho esse ano.\" 🏠\n\nEle foi. A cadeira do lado ficou vazia. Saiu antes da sobremesa.\n\nE aí bateu em outra porta: a da casa que chama pela gente pelo nome.\n\nPra muita gente da comunidade, dezembro é isso: escolher entre a mesa onde nasceu e a mesa onde cabe inteire. Família é quem fica.\n\nMarca a sua família escolhida aqui embaixo. 💛\n\nSe dezembro pesa: a aba Apoio da Irisa tem gente que entende, e o CVV atende no 188, de graça, a qualquer hora.\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n🎵 Touching Moments One - Pulse · Kevin MacLeod (incompetech.com) · CC BY 4.0\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #FamiliaEscolhida",
+  "primeiro_comentario": "appirisa.com.br",
+  "aprovado": false,
+  "publicado": false,
+  "nota": "Criado em 09/12 a pedido do Leandro no lugar do carrossel-familia (arquivado). Três clipes do Gemini gerados por ele (celular, mesa com cadeira vazia, porta e abraço do Dante); o protagonista é um personagem novo que o Gemini criou no lugar do Bento (decisão de aproveitar, sem gastar cota). 36,5 s, cor contida até a porta abrir; trilha CC BY + ambiente dos clipes. Tema de fim de ano sem data: pode ir em qualquer dia até o Natal. Esperando o ok dele."
  }
 ]
