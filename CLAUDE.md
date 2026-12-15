@@ -1010,6 +1010,15 @@ O smoke usa stubs de pg_net (`supabase/dev/pg_net/`), storage, vault e pgcrypto 
   antes. `overall` deixou de ser coluna gerada e é preenchida pelo gatilho `fill_rating_stars`; a nota de banheiro
   do lugar é a média só de quem respondeu. Na ficha: "Não usou? Pode deixar em branco." e o link "Não usei o
   banheiro" para apagar a resposta. Versão antiga do app continua exigindo as quatro (sem problema).
+- **Robô não publica peça atrasada (05/12/2026, pedido do Leandro):** o reels-retrospectiva de 04/12 18h foi aprovado
+  só na manhã seguinte e o robô publicou na hora, 18 h atrasado; o Alysson apagou. Agora `publicar-instagram.mjs` só
+  publica até 90 min depois do `quando` (`JANELA_MS`); passou disso, marca `atrasada: true` + `ultimo_erro` e avisa.
+  Libera: reagendar o `quando` ou "Publicar agora" no painel (os dois limpam a marca). Aprovar depois da hora NÃO
+  publica mais. Pendente: o disparo pelo banco (migration 85) não está chamando o workflow (só `schedule`, ~3x/dia,
+  e disparos à mão aparecem em Actions) — conferir `cron.job_run_details` do job `ig-disparar-robo` e o token do Vault.
+  **Áudio no reels-qual-irise:** o story-video.mjs grava mudo; `scripts/reels-qual-irise-audio.sh` põe trilha
+  (Wallpaper, Kevin MacLeod, CC BY 4.0: crédito na legenda) + ambiente dos clipes do Gemini sem fala (Bento e Rafa
+  falam inglês, ficam fora). Rodar de novo depois de re-renderizar o vídeo.
 - **Peça reagendada: reler tudo o que cita data (16/11/2026, bronca do Leandro: saiu peça reagendada dizendo
   "sexta-feira 13" em outro dia).** Ao mudar o `quando` de uma peça, conferir legenda, primeiro comentário, arte e
   vídeo atrás de dia da semana, dia do mês, "hoje", "amanhã", "essa semana" e data comemorativa; se citar, corrigir
@@ -1054,6 +1063,12 @@ nem "só iPhone". Fecho certo: "Nas duas lojas · App Store e Google Play". Ante
 lâmina (a `carrossel-anonimato` saiu com "Android em fase de testes" em 10/11 e já não dá para trocar a imagem de um post publicado).
 
 ### Como republicar o artefato (para a sessão da conta dele)
+
+**Automatizar a transcrição artefato → fila (02/12/2026, pedido do Leandro):** o sandbox do artefato
+bloqueia fetch e mídia de fora (CSP), então a página não consegue ler o GitHub nem gravar na Supabase —
+uma tentativa de "fila ao vivo" foi feita e desfeita no mesmo dia. O caminho que funciona é uma tarefa
+agendada criada pela conta do Alysson, roteiro em `docs/legendas/SINCRONIZAR-ARTEFATO.md`. Alternativa
+sem trabalho novo: aprovar pelo painel (`#instagram`), que já é automático.
 
 **Regra dele (10/11/2026): republicar NA HORA.** Toda vez que a sessão da conta dele mudar `docs/legendas/fila.json`
 (data, legenda, peça nova, aprovação), no mesmo turno ela gera a página e republica o artefato, sem esperar

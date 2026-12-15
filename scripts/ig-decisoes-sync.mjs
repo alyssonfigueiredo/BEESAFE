@@ -74,6 +74,7 @@ for (const d of decisoes) {
     else {
       item.aprovado = true;
       if (d.acao === "publicar_agora") item.quando = agoraBR();
+      delete item.atrasada;
       mudou = true;
     }
   } else if (d.acao === "desaprovar") {
