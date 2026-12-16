@@ -1688,7 +1688,7 @@
   "nota": "Story manual: adesivo ENQUETE (Já / Nunca) na área tracejada + adesivo de LINK. Criado em 07/12. Reagendado em 14/12 (plano das próximas semanas); peça sem citação de data."
  },
  {
-  "aprovado": false,
+  "aprovado": true,
   "primeiro_comentario": "",
   "publicado": false,
   "id": "story-enquete-confra-sem-adesivo",
@@ -1699,7 +1699,7 @@
   ],
   "legenda": "",
   "automatico": true,
-  "nota": "Versão sem adesivo (o robô publica sozinho se aprovada). Nunca aprovar as duas. Criado em 07/12. Reagendado em 14/12 (plano das próximas semanas); peça sem citação de data."
+  "nota": "Versão sem adesivo (o robô publica sozinho se aprovada). Nunca aprovar as duas. Criado em 07/12. Reagendado em 14/12 (plano das próximas semanas); peça sem citação de data. Aprovado no artefato em 15/12/2026."
  },
  {
   "aprovado": false,
