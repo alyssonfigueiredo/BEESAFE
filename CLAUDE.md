@@ -1051,8 +1051,6 @@ mais uma passada às 23h05 BRT. Sempre que uma sessão criar ou mudar um `quando
 não tem passada (`HH:05` do horário + 1 h), no mesmo turno ela atualiza o `cron` desse workflow na branch padrão e avisa
 o Alysson em uma linha. Hoje: 09h, 16h, 18h e 19h BRT → `5 13,20,22,23,2 * * *`.
 
-**Aprovação de story sem adesivo vai para a fila na hora (17/11/2026, pedido dele):** quando ele aprova no artefato (ou mostra a aprovação no chat) um story `*-sem-adesivo` com `"automatico": true`, a sessão da conta dele copia `aprovado: true` para o `fila.json` das duas branches no mesmo turno, sem pedir "marca" (a rotina das 8h/16h também faz isso). Story com adesivo continua nunca, sem ok no chat. Para aprovar com urgência: painel https://appirisa.com.br/admin/#instagram (vai para a fila em até 15 min). Edite o `fila.json` por substituição de texto, sem reserializar, para não apagar campos do robô.
-
 **Story automático (10/11/2026, pedido dele):** só as versões `*-sem-adesivo` (imagem pura, `"automatico": true` na fila)
 o robô publica sozinho quando `aprovado: true` e a hora vence; a conferência também cobre esses stories (pelo `publicado`/`confirmado`
 gravado pelo robô, já que story não aparece em `/media`). Story com adesivo segue manual: sem `automatico`, o robô ignora mesmo aprovado.
@@ -1164,7 +1162,7 @@ quando o repositório passa a trazer `publicado: true`. A aba "Lista, dia a dia"
   "API access blocked". Desde 30/09 o script passa todo erro por `semSegredo()`. O token segue no
   histórico do git: tem que ser revogado e trocado, não basta apagar do arquivo. `post-bemvinde`
   ficou com `aprovado: false` até o token novo entrar. **Token novo (usuário, longo, app Irisa
-  2296597601132815) gravado e testado em 30/09/2026; venceu em 29/11/2026 e o robô ficou parado até 02/12/2026. Token renovado pelo Alysson em 02/12/2026 (validade ~60 dias: vence por volta de 31/01/2027; renovar uma semana antes — Graph API Explorer → estender no Debug de token → secret `META_ACCESS_TOKEN`).** Para testar sem
+  2296597601132815) gravado e testado em 30/09/2026; vence por volta de 29/11/2026.** Para testar sem
   publicar: Actions → Publicar Instagram → Run workflow com "Só testar o token" marcado.
 - O aviso "Security Definer View" do linter da Supabase nas views `public_*` é proposital, não bug:
   as tabelas-base não têm policy de leitura para usuário comum, e a view é o único caminho — ela
