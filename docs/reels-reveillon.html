@@ -101,7 +101,7 @@ const A=(el,kf,start,dur,ease=EO,extra={})=>el&&el.animate(kf,Object.assign({del
 const IN_BLUR=[{opacity:0,transform:"translateY(28px)",filter:"blur(5px)"},{opacity:1,transform:"none",filter:"blur(0)"}];
 const words=(sel,start,step=110,dur=800)=>$$(sel+" .w").forEach((w,i)=>A(w,IN_BLUR,start+i*step,dur));
 const scene=(id,a,b,ex=450)=>{const s=$(id);A(s,[{opacity:0},{opacity:1}],a,350,"linear");A(s,[{opacity:1,transform:"none",filter:"blur(0)"},{opacity:0,transform:"translateY(-60px) scale(.98)",filter:"blur(14px)"}],b-ex/K,ex,"ease-in")};
-const SC=[["s0", "reveillon-1-hotel", 0.2, 0, 9600, 3], ["s1", "reveillon-2-orla", 0.2, 9600, 19200, 3], ["s2", "reveillon-4-pulseira", 0.2, 19200, 28800, 3], ["s3", "reveillon-3-luna", 0.2, 28800, 38400, 3], ["s4", "reveillon-5-chegada", 0.4, 38400, 41600, 1], ["s5", "reveillon-6-meia-noite", 0.2, 41600, 51200, 2]], F=51200, TOTAL=59700;
+const SC=[["s0", "reveillon-1-hotel", 0.2, 0, 12800, 3], ["s1", "reveillon-2-orla", 0.2, 12800, 25600, 3], ["s2", "reveillon-4-pulseira", 0.2, 25600, 38400, 3], ["s3", "reveillon-3-luna", 0.2, 38400, 51200, 3], ["s4", "reveillon-5-chegada", 0.4, 51200, 55467, 1], ["s5", "reveillon-6-meia-noite", 0.2, 55467, 68267, 2]], F=68267, TOTAL=76767, R=0.75;
 A($(".h1"),[{transform:"translate(0,0) rotate(0)"},{transform:"translate(6%,-5%) rotate(10deg)"}],0,9000,"ease-in-out",{iterations:Infinity,direction:"alternate"});
 A($(".h2"),[{transform:"translate(0,0) rotate(0)"},{transform:"translate(-6%,4%) rotate(-8deg)"}],0,11000,"ease-in-out",{iterations:Infinity,direction:"alternate"});
 A($("#col"),[{filter:"grayscale(.6) brightness(.92)"},{filter:"grayscale(.6) brightness(.92)",offset:(SC[4][3]+300)/(SC[4][3]+2300)},{filter:"grayscale(0) brightness(1)"}],0,SC[4][3]+2300,"linear",{composite:"add"});
@@ -113,13 +113,13 @@ SC.forEach((c,i)=>{const [id,clip,off,t0,t1,n]=c; const L=t1-t0+500;
   scene("#"+id,t0,t1,500);
   const seg=(t1-t0)/n;
   for(let j=0;j<n;j++){const el=$("#"+id+"_"+j), a=t0+j*seg, b=a+seg;
-    A(el,[{opacity:0},{opacity:1,offset:Math.min(1,250/seg)},{opacity:1,offset:(seg-320)/seg},{opacity:0,transform:"translateY(-14px)"}],a,seg,"linear");
-    words("#"+id+"_"+j,a+200,260,600);}
+    A(el,[{opacity:0},{opacity:1,offset:Math.min(1,250/seg)},{opacity:1,offset:(seg-650)/seg},{opacity:0,transform:"translateY(-18px)",filter:"blur(4px)"}],a,seg,"linear");
+    words("#"+id+"_"+j,a+150,220,650);}
 });
 scene("#s9",F,TOTAL+1000);
 words("#h9",F+200,700,800);A($("#b9"),IN_BLUR,F+1700,700);A($("#c9"),IN_BLUR,F+3000,700);A($("#f9"),IN_BLUR,F+4000,700);
 window.__setT=function(t){document.getAnimations().forEach(a=>{a.pause();a.currentTime=t});const tt=t/K,ps=[];
-  SC.forEach((c,i)=>{const [id,clip,off,t0,t1]=c; if(tt<t0-300||tt>t1+300) return; const v=$("#v"+i),ct=Math.max(0,Math.min(9.9,off+(tt-t0)/1000)); if(Math.abs(v.currentTime-ct)>0.01) ps.push(new Promise(r=>{v.onseeked=()=>r();v.currentTime=ct}))});
+  SC.forEach((c,i)=>{const [id,clip,off,t0,t1]=c; if(tt<t0-300||tt>t1+300) return; const v=$("#v"+i),ct=Math.max(0,Math.min(9.9,off+(tt-t0)/1000*R)); if(Math.abs(v.currentTime-ct)>0.01) ps.push(new Promise(r=>{v.onseeked=()=>r();v.currentTime=ct}))});
   return Promise.all(ps)};
 window.__TOTAL=TOTAL*K;
 const fit=()=>{const k=Math.min(innerWidth/1080,innerHeight/1920);$("#stage").style.transform="scale("+k+")"};
