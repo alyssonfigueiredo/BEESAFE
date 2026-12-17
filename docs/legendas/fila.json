@@ -1699,7 +1699,9 @@
   ],
   "legenda": "",
   "automatico": true,
-  "nota": "Versão sem adesivo (o robô publica sozinho se aprovada). Nunca aprovar as duas. Criado em 07/12. Reagendado em 14/12 (plano das próximas semanas); peça sem citação de data. Aprovado no artefato em 15/12/2026."
+  "nota": "Versão sem adesivo (o robô publica sozinho se aprovada). Nunca aprovar as duas. Criado em 07/12. Reagendado em 14/12 (plano das próximas semanas); peça sem citação de data. Aprovado no artefato em 15/12/2026.",
+  "atrasada": true,
+  "ultimo_erro": "Hora passou há 677 min: não publiquei (janela de 90 min). Reagende ou use \"Publicar agora\" no painel."
  },
  {
   "aprovado": false,
