@@ -1016,6 +1016,9 @@ O smoke usa stubs de pg_net (`supabase/dev/pg_net/`), storage, vault e pgcrypto 
   Libera: reagendar o `quando` ou "Publicar agora" no painel (os dois limpam a marca). Aprovar depois da hora NÃO
   publica mais. Pendente: o disparo pelo banco (migration 85) não está chamando o workflow (só `schedule`, ~3x/dia,
   e disparos à mão aparecem em Actions) — conferir `cron.job_run_details` do job `ig-disparar-robo` e o token do Vault.
+  **22/12/2026:** conferido no banco: o job roda a cada 15 min, mas não há `github_dispatch_token` no Vault, então
+  não chama nada. Foi isso que perdeu a story de 16/12 12h (nenhuma rodada entre 12:51 e 21:39 UTC). Peça atrasada
+  agora avisa uma vez só (na rodada que marca `atrasada`), não deixa mais o workflow vermelho em toda rodada.
   **Áudio no reels-qual-irise:** o story-video.mjs grava mudo; `scripts/reels-qual-irise-audio.sh` põe trilha
   (Wallpaper, Kevin MacLeod, CC BY 4.0: crédito na legenda) + ambiente dos clipes do Gemini sem fala (Bento e Rafa
   falam inglês, ficam fora). Rodar de novo depois de re-renderizar o vídeo.
