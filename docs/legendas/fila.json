@@ -1709,9 +1709,10 @@
   ],
   "legenda": "",
   "automatico": true,
-  "nota": "Versão sem adesivo (o robô publica sozinho se aprovada). Nunca aprovar as duas. Criado em 07/12. Reagendado em 14/12 (plano das próximas semanas); peça sem citação de data. Aprovado no artefato em 15/12/2026.",
+  "nota": "Versão sem adesivo (o robô publica sozinho se aprovada). Nunca aprovar as duas. Criado em 07/12. Reagendado em 14/12 (plano das próximas semanas); peça sem citação de data. Aprovado no artefato em 15/12/2026. Arquivada em 22/12/2026 (decisão do Alysson pelo canal): passou da hora em 16/12 sem sair.",
   "atrasada": true,
-  "ultimo_erro": "Hora passou há 677 min: não publiquei (janela de 90 min). Reagende ou use \"Publicar agora\" no painel."
+  "ultimo_erro": "Hora passou há 677 min: não publiquei (janela de 90 min). Reagende ou use \"Publicar agora\" no painel.",
+  "arquivado": true
  },
  {
   "aprovado": false,
