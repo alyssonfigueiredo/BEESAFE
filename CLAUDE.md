@@ -834,6 +834,11 @@ Nome: **Irisa** (INPI livre; @appirisa livre). Bundle id Android `br.com.irisa.a
   diferente do resto do conjunto) e um Storage desatualizado nas 6 poses de busto — se mexer de
   novo nas fotos do Ali, confira que o Storage bate com o repositório antes de dar como certo.
 
+- **Fotos do Ali trocadas de novo (22/12/2026, zip "poses melhoradas" do Leandro):** as 7 poses, fontes e
+  mapeamento em `assets/irise-personagens/originais/ali-v10/LEIA-ME.txt` (o zip veio fora de ordem: 06 = mão no
+  peito, 01 = dois polegares). Repositório, docs/admin e Storage (workflow Subir foto do irise, `:raw`) iguais.
+  App: só EAS Update.
+
 - **Semana da Visibilidade Trans no app (14/11/2026, pedido do Leandro; protótipo
   https://claude.ai/artifact/4x4yJqGXR2D9fNRJZSzdCc):** `src/components/SemanaTrans.tsx` liga sozinho pela data
   do aparelho: de 13 a 19/11 cartão no Início ("Banheiro também é acolhimento", Avaliar um lugar / Seu pronome),

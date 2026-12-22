@@ -1,0 +1,20 @@
+Leva "poses melhoradas" do Ali (22/12/2026, zip poses_melhoradas enviado pelo Leandro) — substitui a v9
+nas 7 poses do painel e do app.
+
+com-fundo/ = os 7 arquivos como vieram (WebP 1136 × 2080, fundo papel #F6F4F0). Os .webp soltos aqui são
+sem fundo, WebP lossless, resolução original: fundo tirado por cor (distância ≤ 18 da mediana da borda),
+só o componente ligado à borda (erosão de 2 px antes de rotular, pra não comer o tênis branco), borda com
+alfa suave + descontaminação, e só o maior pedaço fica (um pontinho de sombra perto do pé esquerdo da
+piscadinha alargava o recorte e jogava a cabeça pra fora do centro).
+
+Mapeamento (conferido foto a foto):
+  00_primeira_aprovada → corpo-inteiro (pose 0)   04_pose → mao-estendida / Acolhendo (4)
+  06_pose → mao-no-peito (1)                       03_pose → piscadinha (5)   ← atenção: zip fora de ordem
+  05_pose → comemorando (2)                        01_pose → dois-polegares / Apoio (6)
+  02_pose → preocupado (3)
+
+Processado pelo script do scratchpad (mesma `escalas()`/`busto()`/`cartao()` do irise-poses-refazer.py,
+uma escala só pras 6 poses, em 3× = 900 × 1380): p1-12.webp (corpo inteiro, recorte na resolução
+original, 653 × 2059), b1..b6-12.webp, -escuro, avatar-card-b*-12.png e os espelhos em docs/admin/.
+Storage (bucket irise/12/0..6.webp) subido pelo workflow "Subir foto do irise" com :raw (os mesmos
+arquivos do repositório, sem reprocessar).
