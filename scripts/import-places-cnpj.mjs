@@ -12,6 +12,7 @@
 // --partes   quais arquivos 0–9 processar (padrão todos; útil para retomar)
 // --simular  mostra quantos candidatos encontraria por município, sem gravar
 
+import { Buffer } from "node:buffer";
 import { createWriteStream, existsSync } from "node:fs";
 import { createInterface } from "node:readline";
 import { spawn } from "node:child_process";
