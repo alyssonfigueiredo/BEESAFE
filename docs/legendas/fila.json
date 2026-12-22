@@ -1824,5 +1824,19 @@
   "aprovado": false,
   "automatico": true,
   "nota": "Criado em 14/12 (plano das próximas semanas). Story sóbrio de véspera de Natal: CVV 188 + aba Apoio, sem pedir avaliação. Sem adesivo: o robô publica sozinho se aprovado. Não tem versão com adesivo de propósito (o link não cabe no tom)."
+ },
+ {
+  "id": "reels-amigo-secreto",
+  "quando": "2026-12-23T18:00:00-03:00",
+  "tipo": "REELS",
+  "midias": [
+   "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/Irisa-reels-amigo-secreto.mp4"
+  ],
+  "capa": "https://raw.githubusercontent.com/alyssonfigueiredo/BEESAFE/claude/ecstatic-darwin-cmf7sw/docs/capas/reels-amigo-secreto.jpg",
+  "legenda": "Amigo secreto dos irises. Regra: ninguém entrega quem tirou. 🎁\n\nBento ganhou camiseta de urso e o Dante durou 4 segundos. Kai deu uma plantinha que o Léo vai matar em uma semana, com carinho. Luna ganhou batom vermelho e o Rafa, como sempre, acertou. Dois globos de neve na mesma roda: Yara comprou no atacado. E na caixa grande do Ali, só um bilhete: “Reservei a mesa. Lugar irisado.”\n\nNinguém acertou quem tirou quem. Todo mundo acertou o lugar.\n\nO melhor presente é saber onde a gente pode ser a gente. Antes de marcar a confra, salva o lugar no Quero ir: quem esteve lá já contou quanta cor ele tem. 🌈\n\nMarca quem sempre entrega quem tirou.\n\nO link está na bio. Nas duas lojas: App Store e Google Play.\n\n🎵 Happy Alley · Kevin MacLeod (incompetech.com) · CC BY 4.0\n\n#Irisa #LGBTQIA #Orgulho #AppLGBT #AmigoSecreto",
+  "primeiro_comentario": "appirisa.com.br",
+  "aprovado": false,
+  "publicado": false,
+  "nota": "Criado em 22/12 (pedido do Leandro: reels descontraído com os irises em amigo secreto). 8 clipes do Gemini gerados por ele: Ali chacoalhando, Bento e Dante (camiseta de urso), Kai e Léo (plantinha), Luna e Rafa (batom), Léo e Kai com globos de neve, Ali com o bilhete (Dandara atrás), abraço dos 9. De fora: Rafa sozinho, Dante sozinho e Dandara com a estrela (não cabiam). 66,5 s, trilha Happy Alley CC BY só (sem som dos clipes), cada letreiro 4 s. Peça sem citação de data. Esperando o ok do Leandro."
  }
 ]
