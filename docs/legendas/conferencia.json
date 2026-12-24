@@ -1,7 +1,7 @@
 {
  "alertas": {
   "story-enquete-confra-sem-adesivo": {
-   "em": "2026-12-18T18:04:05.892Z",
+   "em": "2026-12-22T19:53:52.417Z",
    "motivo": "nao-saiu"
   }
  },
@@ -125,6 +125,21 @@
    "permalink": "https://www.instagram.com/reel/Dg0phKCBcq7/",
    "timestamp": "2026-12-11T21:03:02+0000",
    "conferido_em": "2026-12-18T18:04:05.892Z"
+  },
+  "reels-natal": {
+   "permalink": "https://www.instagram.com/reel/DhGrF71Tmv-/",
+   "timestamp": "2026-12-18T21:03:07+0000",
+   "conferido_em": "2026-12-24T08:43:43.990Z"
+  },
+  "reels-reveillon": {
+   "permalink": "https://www.instagram.com/reel/DhL02cWBFd5/",
+   "timestamp": "2026-12-20T21:04:55+0000",
+   "conferido_em": "2026-12-24T08:43:43.990Z"
+  },
+  "reels-amigo-secreto": {
+   "permalink": "https://www.instagram.com/reel/DhQ-To7BkK_/",
+   "timestamp": "2026-12-22T21:03:46+0000",
+   "conferido_em": "2026-12-24T08:43:43.990Z"
   }
  }
 }

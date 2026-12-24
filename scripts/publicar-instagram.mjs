@@ -188,12 +188,15 @@ async function main() {
     if (item.tipo === "STORY" && !item.automatico) continue;
     const atraso = agora - new Date(item.quando);
     if (atraso > JANELA_MS) {
+      // Avisa uma vez só, na rodada que marca `atrasada`. Antes avisava em toda rodada: a story de
+      // 16/12/2026 deixou o workflow vermelho por 6 dias e pôs 30 comentários iguais na issue.
+      // A marca fica no fila.json e no painel até reagendar, "Publicar agora" ou arquivar.
       if (!item.atrasada) {
         item.atrasada = true;
         item.ultimo_erro = `Hora passou há ${Math.round(atraso / 60000)} min: não publiquei (janela de ${JANELA_MS / 60000} min). Reagende ou use "Publicar agora" no painel.`;
         mudou = true;
+        if (!falhas.some((f) => f.startsWith(`${item.id} `))) falhas.push(`${item.id} (${item.tipo}, ${item.quando}): ${item.ultimo_erro}`);
       }
-      if (!falhas.some((f) => f.startsWith(`${item.id} `))) falhas.push(`${item.id} (${item.tipo}, ${item.quando}): ${item.ultimo_erro}`);
     } else if (atraso > ATRASO_MS && !falhas.some((f) => f.startsWith(`${item.id} `))) {
       falhas.push(`${item.id} (${item.tipo}, ${item.quando}): aprovado e atrasado ${Math.round(atraso / 60000)} min, sem publicar.`);
     }
